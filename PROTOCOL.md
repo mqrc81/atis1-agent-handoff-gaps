@@ -142,7 +142,7 @@ The order of jobs, models and formats is random with a fixed seed. Up to 3 work 
 
 **Word limits.** Texts that break the limit are kept and scored like all others. The share of such texts and their length are reported.
 
-**Check by hand.** Marc labels 30 randomly chosen final messages with the reader's answer options, without seeing any reader's answers. Agreement with each reader is reported.
+**Check by hand.** Marc labels 30 randomly chosen final messages with the reader's answer options, without seeing any reader's answers. For each message he judges 6 randomly chosen claims (3 gaps, 2 errors and 1 matching claim) and notes the number of unchecked claims it gives. Agreement with each reader is reported.
 
 ## 6. Analysis
 
@@ -220,8 +220,8 @@ The runs use an existing Claude subscription. The second pilot used $7 at API pr
 | 3. Runner | `common.py`, `run_worker.py`, `run_messages.py` | Done |
 | 4. Scoring | `score.py`, `analyse.py`, `review_log.py`, `test_handoff.py` | Done |
 | 5. Pilot | Results for 2 jobs, then stop | Done |
-| 6. Full run | Raw logs and one results table | Open |
-| 7. Labelling by hand | 30 final messages | Open |
+| 6. Full run | Raw logs and one results table | Running |
+| 7. Labelling by hand | `review_messages.py`, 30 final messages | Open |
 | 8. Analysis and write-up | Report, presentation, published logs | Open |
 
 Before logs are published, a script removes user names, home folder paths and account details.
@@ -286,4 +286,5 @@ Some leads added a note after the message, which broke the limit and named the g
 
 - **Third main comparison.** JSON against prose in short messages was added, because it answers the most practical question.
 - **New jobs only.** The main results use the 13 jobs that were not in the pilot.
+- **Sample for the check by hand.** Marc judges 6 claims per message instead of all 40, which would have been 1,200 decisions.
 - **Tests and precision.** The exact test is now named, and the precision table takes into account that messages name all gaps or none.
