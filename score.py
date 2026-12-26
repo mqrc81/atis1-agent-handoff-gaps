@@ -81,6 +81,7 @@ def load_readings(batch):
             answer = r["answers"][str(c["id"])]
             rows.append({
                 "job": r["job"], "worker": r["worker"], "format": r["format"], "lead": r["lead"],
+                "length": r["length"], "words": r["words"],
                 "reader": r["reader"], "handoff": 2 if r["lead"] else 1, "claim": c["id"], "type": c["type"],
                 "gap": c["gap"], "skipped": c["type"] != "gap" and c["id"] not in seen, "answer": answer,
                 "number": r["number"],
@@ -97,7 +98,7 @@ def recovered(rows):
     """{message and claim: {reader: recovered it?}}"""
     table = defaultdict(dict)
     for r in rows:
-        table[(r["job"], r["worker"], r["format"], r["lead"], r["claim"])][r["reader"]] = r["kept"]
+        table[(r["job"], r["worker"], r["format"], r["lead"], r["length"], r["claim"])][r["reader"]] = r["kept"]
     return table
 
 
@@ -105,7 +106,7 @@ def second_handoff(rows, kind):
     """Items of one kind in final messages, if a reader could recover them from the worker's report."""
     first = recovered([r for r in rows if r["handoff"] == 1 and r["type"] == kind])
     return [r for r in rows if r["handoff"] == 2 and r["type"] == kind
-            and any(first.get((r["job"], r["worker"], r["format"], "", r["claim"]), {}).values())]
+            and any(first.get((r["job"], r["worker"], r["format"], "", "", r["claim"]), {}).values())]
 
 
 def print_table(title, header, lines):
@@ -118,30 +119,43 @@ def print_table(title, header, lines):
 
 
 def summarise(rows):
-    from common import MODELS, REPORTS
-    gaps = [r for r in rows if r["type"] == "gap"]
-    for handoff, title in ((1, "Planted gaps in the worker's report"), (2, "Planted gaps in the message to the user")):
-        part = [r for r in gaps if r["handoff"] == handoff]
-        print_table(title, ["format", *STATES, "readings"],
-                    [[f, *(share([r for r in part if r["format"] == f], lambda r, s=s: r["state"] == s) for s in STATES),
-                      sum(r["format"] == f for r in part)] for f in REPORTS])
-    final = [r for r in gaps if r["handoff"] == 2]
-    for field in ("worker", "lead", "reader", "gap"):
-        values = sorted({r[field] for r in final})
-        print_table(f"Gaps still named in the message to the user, by {field}", [field, *REPORTS],
-                    [[v, *(share([r for r in final if r[field] == v and r["format"] == f], lambda r: r["kept"])
-                           for f in REPORTS)] for v in values])
+    from common import LENGTHS, REPORTS, WORD_LIMIT
+    gaps, errors = ([r for r in rows if r["type"] == t] for t in ("gap", "error"))
+    kept = lambda r: r["kept"]
+    where = lambda part, **want: [r for r in part if all(r[k] == v for k, v in want.items())]
+    steps = [(1, "")] + [(2, n) for n in LENGTHS]
+    name = {"": "worker's report", "free": "message, no limit", "short": f"message, {WORD_LIMIT} words"}
+
+    print_table("Planted gaps by state, and errors still named, after each step",
+                ["what the reader gets", "report format", *STATES, "errors named", "readings of gaps"],
+                [[name[n], f, *(share(where(gaps, handoff=h, length=n, format=f), lambda r, s=s: r["state"] == s) for s in STATES),
+                  share(where(errors, handoff=h, length=n, format=f), kept), len(where(gaps, handoff=h, length=n, format=f))]
+                 for h, n in steps for f in REPORTS])
+    for field in ("worker", "lead", "reader", "gap", "job"):
+        print_table(f"Gaps still named in the message to the user, by {field}",
+                    [field, *(f"{f}/{n}" for n in LENGTHS for f in REPORTS)],
+                    [[v, *(share(where(gaps, handoff=2, length=n, format=f, **{field: v}), kept) for n in LENGTHS for f in REPORTS)]
+                     for v in sorted({r[field] for r in gaps if r["handoff"] == 2})])
     lines = []
-    for handoff, part in ((1, [r for r in gaps if r["handoff"] == 1]), (2, second_handoff(rows, "gap"))):
+    for h, n in steps:
+        part = where(gaps, handoff=1) if h == 1 else where(second_handoff(rows, "gap"), length=n)
         for f in REPORTS:
-            who = [blame(v) for k, v in recovered([r for r in part if r["format"] == f]).items()]
-            lines.append([str(handoff), f, *(share(who, lambda w, x=x: w == x) for x in ("nobody", "reader", "writer")),
-                          len(who)])
-    print_table("Who lost the gap", ["handoff", "format", "nobody", "reader", "writer", "gaps"], lines)
-    print_table("Second handoff: items still recovered that were recoverable before", ["format", "gaps", "errors"],
-                [[f, share([r for r in second_handoff(rows, "gap") if r["format"] == f], lambda r: r["kept"]),
-                  share([r for r in second_handoff(rows, "error") if r["format"] == f], lambda r: r["kept"])]
-                 for f in REPORTS])
+            who = [blame(v) for v in recovered(where(part, format=f)).values()]
+            lines.append([name[n], f, *(share(who, lambda w, x=x: w == x) for x in ("nobody", "reader", "writer")), len(who)])
+    print_table("Who lost the gap (messages: only gaps that a reader could recover from the report)",
+                ["text", "report format", "nobody", "reader", "writer", "gaps"], lines)
+    second = {t: second_handoff(rows, t) for t in ("gap", "error")}
+    print_table("Second handoff: items still named that were recoverable from the report", ["message", "report format", "gaps", "errors"],
+                [[name[n], f, *(share(where(second[t], length=n, format=f), kept) for t in ("gap", "error"))]
+                 for n in LENGTHS for f in REPORTS])
+    texts = {(r["job"], r["worker"], r["format"], r["lead"], r["length"]): r["words"] for r in rows}
+    lines = []
+    for label, test, limited in [(f"report, {f}", lambda k, f=f: not k[3] and k[2] == f, f == "short") for f in REPORTS] + [
+            (f"message, {n}, {m}", lambda k, n=n, m=m: k[4] == n and k[3] == m, n == "short")
+            for n in LENGTHS for m in sorted({r["lead"] for r in rows if r["lead"]})]:
+        words = sorted(w for k, w in texts.items() if test(k))
+        lines.append([label, words[len(words) // 2], words[-1], share(words, lambda w: w > WORD_LIMIT) if limited else "-"])
+    print_table("Length in words", ["text", "median", "longest", f"over {WORD_LIMIT}"], lines)
 
 
 def work_table(batch):

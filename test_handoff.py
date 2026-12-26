@@ -86,6 +86,16 @@ class Readings(unittest.TestCase):
                          ["nobody", "reader", "writer"])
 
 
+class Prompts(unittest.TestCase):
+    def test_prompts_match_the_protocol(self):
+        protocol = (common.ROOT / "PROTOCOL.md").read_text()
+        quoted = "\n".join(l[2:] if l.startswith("> ") else l[1:] if l.startswith(">") else l for l in protocol.splitlines())
+        for prompt in (common.WORK, common.READER, common.CONTROL_LINE.split("{")[0], *common.REPORT.values(), *common.LEAD.values()):
+            self.assertIn(prompt, quoted)
+        self.assertIn(f"at most {common.WORD_LIMIT} words", common.LEAD["short"])
+        self.assertIn(f"at most {common.WORD_LIMIT} words", common.REPORT["short"])
+
+
 class Jobs(unittest.TestCase):
     def test_plan(self):
         slots = make_jobs.plan(1)

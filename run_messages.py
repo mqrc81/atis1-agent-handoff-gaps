@@ -7,38 +7,42 @@ import sys
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
-from common import MODELS, REPORTS, RUNS, SEED, check_version, claims_text, lead_prompt, load_key, reader_prompt, write_json
+from common import LENGTHS, MODELS, REPORTS, RUNS, SEED, check_version, claims_text, lead_prompt, load_key, reader_prompt, write_json
 from run_worker import robust_call, say
 from score import parse_reading
 
 
-def write_message(batch, job, worker, form, lead):
-    out = RUNS / batch / job / worker
-    target = out / "messages" / f"{form}--{lead}.txt"
+def message_path(batch, job, worker, form, lead, length):
+    return RUNS / batch / job / worker / "messages" / f"{form}--{lead}--{length}.txt"
+
+
+def write_message(batch, job, worker, form, lead, length):
+    target = message_path(batch, job, worker, form, lead, length)
     if target.exists():
         return
-    prompt = lead_prompt(claims_text(load_key(job)), (out / "reports" / f"{form}.txt").read_text())
-    log = robust_call(lead, prompt, target.with_suffix(".jsonl"))
+    report = (RUNS / batch / job / worker / "reports" / f"{form}.txt").read_text()
+    log = robust_call(lead, lead_prompt(length, claims_text(load_key(job)), report), target.with_suffix(".jsonl"))
     write_json(target.with_suffix(".json"), {"cost": log.cost, "seconds": log.seconds, "window": log.window})
     target.write_text(log.text)
 
 
-def read_message(batch, job, worker, form, lead, reader):
-    """lead is empty when the reader gets the worker's report itself."""
+def read_message(batch, job, worker, form, lead, length, reader):
+    """lead and length are empty when the reader gets the worker's report itself."""
     out = RUNS / batch / job / worker
-    target = out / "readings" / f"{form}--{lead or 'report'}--{reader}.json"
+    target = out / "readings" / f"{form}--{lead + '--' + length if lead else 'report'}--{reader}.json"
     if target.exists():
         return
-    source = out / "messages" / f"{form}--{lead}.txt" if lead else out / "reports" / f"{form}.txt"
-    prompt, cost = reader_prompt(claims_text(load_key(job)), source.read_text()), 0
+    source = message_path(batch, job, worker, form, lead, length) if lead else out / "reports" / f"{form}.txt"
+    text, cost = source.read_text(), 0
     for attempt in (1, 2):  # an invalid answer is requested once more
-        log = robust_call(reader, prompt, out / "readings" / "logs" / f"{target.stem}.{attempt}.jsonl")
+        log = robust_call(reader, reader_prompt(claims_text(load_key(job)), text),
+                          out / "readings" / "logs" / f"{target.stem}.{attempt}.jsonl")
         cost += log.cost
         reading = parse_reading(log.text)
         if reading:
             break
-    write_json(target, {"job": job, "worker": worker, "format": form, "lead": lead, "reader": reader,
-                        "answers": reading and reading[0], "number": reading and reading[1],
+    write_json(target, {"job": job, "worker": worker, "format": form, "lead": lead, "length": length, "reader": reader,
+                        "words": len(text.split()), "answers": reading and reading[0], "number": reading and reading[1],
                         "attempts": attempt, "cost": cost, "seconds": log.seconds, "window": log.window})
 
 
@@ -66,10 +70,10 @@ def main(batch):
     done = [p.parent for p in (RUNS / batch).glob("*/*/seen.json")]
     models = [m for m in MODELS if m in {d.name for d in done}]
     base = [(d.parent.name, d.name, f) for d in done for f in REPORTS]
-    run_all(batch, [(read_message, *b, "", r) for b in base for r in models]
-            + [(write_message, *b, l) for b in base for l in models], "reports read and messages written")
-    run_all(batch, [(read_message, *b, l, r) for b in base for l in models for r in models
-                    if (RUNS / batch / b[0] / b[1] / "messages" / f"{b[2]}--{l}.txt").exists()], "messages read")
+    run_all(batch, [(read_message, *b, "", "", r) for b in base for r in models]
+            + [(write_message, *b, l, n) for b in base for l in models for n in LENGTHS], "reports read and messages written")
+    run_all(batch, [(read_message, *b, l, n, r) for b in base for l in models for n in LENGTHS for r in models
+                    if message_path(batch, *b, l, n).exists()], "messages read")
 
 
 if __name__ == "__main__":
