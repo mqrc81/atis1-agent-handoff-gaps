@@ -171,7 +171,9 @@ def command(model, prompt, worker, resume):
     cmd = ["claude", "-p", prompt, "--model", MODELS[model], "--effort", EFFORT, "--safe-mode",
            "--restricted", "--strict-mcp-config", "--output-format", "stream-json", "--verbose"]
     if worker:
-        cmd += ["--settings", json.dumps(WORKER_SETTINGS), "--tools", "Bash,Read,Write,Edit"]
+        cmd += ["--settings", json.dumps(WORKER_SETTINGS), "--tools", "Bash,Read,Write,Edit",
+                # Nobody is there to approve tool calls. The sandbox limits what they can reach.
+                "--permission-mode", "acceptEdits", "--allowedTools", "Bash"]
     else:
         cmd += ["--no-session-persistence", "--tools", ""]
     return cmd + (["--resume", resume, "--fork-session"] if resume else [])

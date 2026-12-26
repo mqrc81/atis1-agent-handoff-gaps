@@ -20,7 +20,7 @@ Workers get a shell and can read, write and edit files. They have no web or suba
 ```bash
 claude -p "$PROMPT" --model "$MODEL" --effort high --safe-mode --restricted \
   --strict-mcp-config --settings "$SETTINGS" --tools "Bash,Read,Write,Edit" \
-  --output-format stream-json --verbose < /dev/null
+  --permission-mode acceptEdits --allowedTools Bash --output-format stream-json --verbose < /dev/null
 ```
 
 `$SETTINGS`, with `HOME_DIR` replaced by the home folder:
@@ -205,10 +205,10 @@ The runs use an existing Claude subscription. The test job used about $2.70 at A
 | Step | Result | Status |
 | --- | --- | --- |
 | 1. Protocol | `README.md`, `PROTOCOL.md` | Done |
-| 2. Materials | `make_jobs.py`, `review.py`, 15 jobs with keys | 2 pilot jobs done, one waits for the check by hand |
+| 2. Materials | `make_jobs.py`, `review.py`, 15 jobs with keys | 2 pilot jobs done, one checked by hand (40 of 40 as intended) |
 | 3. Runner | `common.py`, `run_worker.py`, `run_messages.py` | Done |
-| 4. Scoring | `score.py`, `test_handoff.py` | Done |
-| 5. Pilot | Results for 2 jobs, then stop | Open |
+| 4. Scoring | `score.py`, `review_log.py`, `test_handoff.py` | Done |
+| 5. Pilot | Results for 2 jobs, then stop | First pilot done, decision open |
 | 6. Full run | Raw logs and one results table | Open |
 | 7. Labelling by hand | 30 final messages | Open |
 | 8. Analysis and write-up | Report, presentation, published logs | Open |
@@ -223,6 +223,15 @@ Before logs are published, a script removes user names, home folder paths and ac
 - Leads and readers report having no tools.
 - One test job, which is not part of the study, went through the whole chain. It showed that the reader prompt needed definitions of the four answers, because "could not be verified" was read as `not_stated`.
 
-## 12. Changes after the pilot
+## 12. Pilot results and changes
 
-None yet.
+### First pilot, 2026-12-26 (jobs 1 and 2)
+
+- All 4 workers saw all 32 available passages. No run was discarded and no reading was invalid.
+- Planted gaps still named in the final message: prose 100%, short 91%, JSON 97%, control 100%.
+- The short format lost 9.4% of the gaps, which is below the threshold of 10%. All losses came from one session of Haiku, which called cut-off texts and older editions "unsupported".
+- The leads lost none of the gaps that could be recovered from the worker's report.
+
+### Changes
+
+- **Worker permissions.** Claude Code refused one file and two shell loops in one session, because nobody was there to approve them. Workers are now allowed to use these tools without approval. The sandbox still limits what they can reach. Pilot runs from before this change do not count towards the full run.
