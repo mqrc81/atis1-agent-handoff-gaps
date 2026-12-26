@@ -206,7 +206,7 @@ Pilot runs count towards the full run only if nothing has changed.
 | Messages from leads | 64 | 480 |
 | Readings of lead messages | 128 | 960 |
 
-The runs use an existing Claude subscription. The first pilot, with 60% of these short calls, used $5.30 at API prices. This suggests about $60 for the full run. The second pilot will replace this estimate.
+The runs use an existing Claude subscription. The second pilot used $7 at API prices for 2 jobs, which means about $45 for the 13 remaining jobs.
 
 ## 10. Work plan
 
@@ -216,7 +216,7 @@ The runs use an existing Claude subscription. The first pilot, with 60% of these
 | 2. Materials | `make_jobs.py`, `review.py`, 15 jobs with keys | 2 pilot jobs done, one checked by hand (40 of 40 as intended) |
 | 3. Runner | `common.py`, `run_worker.py`, `run_messages.py` | Done |
 | 4. Scoring | `score.py`, `review_log.py`, `test_handoff.py` | Done |
-| 5. Pilot | Results for 2 jobs, then stop | First pilot done, second running |
+| 5. Pilot | Results for 2 jobs, then stop | Two pilots done, decision open |
 | 6. Full run | Raw logs and one results table | Open |
 | 7. Labelling by hand | 30 final messages | Open |
 | 8. Analysis and write-up | Report, presentation, published logs | Open |
@@ -254,7 +254,25 @@ These used existing reports and are not part of the study.
 
 Some leads added a note after the message, which broke the limit and named the gaps.
 
-### Changes
+### Second pilot, 2026-12-26 (jobs 1 and 2, with the changes below)
+
+- All 4 workers saw all 32 available passages. No run was discarded, no tool call was refused and no reading was invalid.
+- Share of planted gaps that readers still found named:
+
+| Report format | In the worker's report | In the message without a limit | In the message of 50 words |
+| --- | --- | --- | --- |
+| Prose | 100% | 100% | 0% |
+| Short | 94% | 94% | 47% |
+| JSON | 97% | 98% | 75% |
+| JSON with log | 98% | 100% | 75% |
+
+- In the limited messages, 51% of the gaps were lost. This is within the range of 10% to 90%, so the pilot rule is met.
+- Nearly all lost gaps were still counted ("8 could not be checked"), but without saying which claims they were.
+- Errors were lost about as often as gaps: they were still named in 3%, 50%, 88% and 75% of the readings of limited messages.
+- A message usually named all gaps or none. The unit for judging precision is therefore the message, not the single gap.
+- A second, separate count from the raw logs gave the same shares.
+
+### Changes after the first pilot
 
 - **Worker permissions.** Claude Code refused one file and two shell loops in one session, because nobody was there to approve them. Workers are now allowed to use these tools without approval. The sandbox still limits what they can reach. Pilot runs from before this change do not count towards the full run.
 - **Word limits.** The short report changes from three sentences to 50 words, because Opus fitted everything into three very long sentences. Leads now write a second message of at most 50 words.
