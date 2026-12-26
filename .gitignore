@@ -1,0 +1,4 @@
+# Materials, answer keys and raw logs are published only after the last run
+data/
+__pycache__/
+.DS_Store
