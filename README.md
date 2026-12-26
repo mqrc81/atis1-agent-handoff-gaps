@@ -4,7 +4,7 @@ December 26, 2026 · Marc Schmidt · Advanced Topics on Intelligent Systems 1, U
 
 When AI agents delegate work, the user sees only the last message in a chain of reports. This project measures what gets lost on the way. A worker model checks 40 claims, 8 of which cannot be checked. It reports to a lead model, and the lead writes to the user. Does the user still learn which claims were never checked?
 
-**Status:** pilot phase. Pilot results are in section 12 of the protocol. Exact prompts, settings and scoring rules are in [PROTOCOL.md](PROTOCOL.md).
+**Status:** the pilots are done and the full run has started. Pilot results are in section 12 of the protocol. Exact prompts, settings and scoring rules are in [PROTOCOL.md](PROTOCOL.md).
 
 ## Motivation
 
@@ -68,7 +68,7 @@ As in the talk's paper, every model takes every role: worker, lead and reader. T
 
 ### Size
 
-15 jobs give 30 work sessions, 120 reports to the lead, 480 messages to the user and 1,200 status readings.
+The main results come from 13 jobs. They give 26 work sessions, 104 reports to the lead, 416 messages to the user and 1,040 status readings.
 
 ## Ground truth and measures
 
@@ -83,7 +83,11 @@ Each planted gap ends up in one of four states:
 | Missing | Nothing about this claim |
 | Reversed | This claim was confirmed or found wrong |
 
-**The main measure** is the share of planted gaps still named in the message to the user. It is compared between texts with and without a word limit, once for the worker's report and once for the lead's message.
+**The main measure** is the share of planted gaps still named in the message to the user. There are three main comparisons:
+
+1. a worker's report of at most 50 words against a prose report,
+2. a message of at most 50 words against a message without a limit,
+3. a JSON report against a prose report, when the message may have only 50 words.
 
 **Who lost it** follows the rule from the talk's paper. If no reader can recover a gap from a message, its writer lost it. If at least one reader can, the readers who missed it lost it.
 
@@ -93,12 +97,12 @@ No model grades another. The readers are part of the experiment, and their answe
 
 ## Pilot
 
-The pilot runs 2 of the 15 jobs through the whole chain with both models. The full experiment follows if the logs are scored correctly and the word limit loses between 10% and 90% of the planted gaps. Otherwise, the limit is changed and the pilot is repeated.
+Two further jobs were used to test the scoring and to choose the word limit. The pilot also suggested the third main comparison, so its results are reported separately and do not count towards the main results.
 
 ## Limits
 
 - **One type of work:** fact-checking with artificial documents.
-- **Large effects only:** 15 jobs can show a difference such as 90% against 70%, but not a small one.
+- **Large effects only:** 13 jobs can reliably show a difference such as 75% against 25%, but not 75% against 50%.
 - **Two readers:** the share blamed on writers is an upper estimate, because a third reader might have recovered the gap.
 - **One company:** both models are made by Anthropic, so the results may not hold for others.
 - **One word limit:** 50 words suits 16 findings in 40 claims. Longer jobs would need another limit.

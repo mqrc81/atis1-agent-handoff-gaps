@@ -4,6 +4,7 @@ import unittest
 from collections import Counter
 from pathlib import Path
 
+import analyse
 import common
 import make_jobs
 import run_worker
@@ -94,6 +95,15 @@ class Prompts(unittest.TestCase):
             self.assertIn(prompt, quoted)
         self.assertIn(f"at most {common.WORD_LIMIT} words", common.LEAD["short"])
         self.assertIn(f"at most {common.WORD_LIMIT} words", common.REPORT["short"])
+
+
+class Analysis(unittest.TestCase):
+    def test_statistics(self):
+        self.assertEqual(analyse.p_value([1] * 5), 2 / 32)
+        self.assertEqual(analyse.p_value([1, -1, 1, -1]), 1)
+        self.assertEqual([round(p, 3) for p in analyse.holm([0.01, 0.04, 0.03])], [0.03, 0.06, 0.06])
+        low, high = analyse.interval([0.0, 0.5, 1.0, 0.5] * 3)
+        self.assertTrue(0.2 < low < 0.5 < high < 0.8)
 
 
 class Jobs(unittest.TestCase):

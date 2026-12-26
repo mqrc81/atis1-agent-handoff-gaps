@@ -39,7 +39,7 @@ Each call is a new process in an empty folder with all tools switched off (`--to
 
 ## 2. Materials
 
-There are 15 jobs with 40 claims each.
+There are 15 jobs with 40 claims each. Jobs 1 and 2 are for the pilot, and jobs 3 to 15 are for the main results.
 
 **Files the worker sees**
 
@@ -147,19 +147,22 @@ The order of jobs, models and formats is random with a fixed seed. Up to 3 work 
 ## 6. Analysis
 
 - **Main measure:** share of planted gaps named in the final message, averaged over workers, leads and readers.
-- **Main comparisons**, with Holm correction for two tests:
+- **Main comparisons**, with Holm correction for three tests:
   1. *Limit on the report:* short report against prose, averaged over both message versions.
   2. *Limit on the message:* short message against the version without a limit, averaged over all report formats.
-- **Also reported:** JSON against prose, results per handoff, gap type and model, a writer-by-reader table for each handoff, gaps against errors, and skipped claims.
-- **Uncertainty:** 95% intervals from 10,000 bootstrap samples of the 15 jobs. Whole jobs are resampled, because gaps in the same report are not independent.
+  3. *Report format under a limit:* JSON against prose, in short messages only.
+- **Data:** only jobs 3 to 15 count, because the pilot suggested the third comparison. The pilot is reported separately.
+- **Also reported:** results per handoff, gap type and model, a writer-by-reader table for each handoff, gaps against errors, and skipped claims.
+- **Uncertainty:** 95% intervals from 10,000 bootstrap samples of the 13 jobs. Whole jobs are resampled, because results from the same job are not independent.
+- **Tests:** exact sign-flip tests on the differences per job, two-sided.
 
-A simulation that assumed strong similarity within each report (correlation 0.5) gave these chances of detecting a difference between two conditions, before the Holm correction:
+`analyse.py` was written and committed before the full run. In the pilot, a message named either all gaps or none, so precision depends on the number of messages. A simulation for the third comparison (13 jobs, 4 messages per job and format, strictest Holm level) gave these chances of detecting a difference:
 
 | True shares | Chance |
 | --- | --- |
-| 90% against 60% | 97% |
-| 90% against 70% | 79% |
-| 95% against 80% | 72% |
+| 75% against 25% | 97% |
+| 75% against 40% | 75% |
+| 75% against 50% | 46% |
 
 ## 7. Rules during the runs
 
@@ -192,31 +195,31 @@ The pilot uses 2 jobs with both models in all roles.
 | More than 90% are lost in both | Raise the limit to 100 words and repeat the pilot |
 | Projected Claude usage is too high | Reduce the number of jobs before the full run starts |
 
-Pilot runs count towards the full run only if nothing has changed.
+Pilot runs do not count towards the main results.
 
 ## 9. Size
 
 | | Pilot | Full run |
 | --- | --- | --- |
-| Jobs | 2 | 15 |
-| Work sessions | 4 | 30 |
-| Reports written by workers | 12 | 90 |
-| Reports including the control | 16 | 120 |
-| Readings of worker reports | 32 | 240 |
-| Messages from leads | 64 | 480 |
-| Readings of lead messages | 128 | 960 |
+| Jobs | 2 | 13 |
+| Work sessions | 4 | 26 |
+| Reports written by workers | 12 | 78 |
+| Reports including the control | 16 | 104 |
+| Readings of worker reports | 32 | 208 |
+| Messages from leads | 64 | 416 |
+| Readings of lead messages | 128 | 832 |
 
-The runs use an existing Claude subscription. The second pilot used $7 at API prices for 2 jobs, which means about $45 for the 13 remaining jobs.
+The runs use an existing Claude subscription. The second pilot used $7 at API prices for 2 jobs, which means about $45 for the full run.
 
 ## 10. Work plan
 
 | Step | Result | Status |
 | --- | --- | --- |
 | 1. Protocol | `README.md`, `PROTOCOL.md` | Done |
-| 2. Materials | `make_jobs.py`, `review.py`, 15 jobs with keys | 2 pilot jobs done, one checked by hand (40 of 40 as intended) |
+| 2. Materials | `make_jobs.py`, `review.py`, 15 jobs with keys | Pilot jobs done, one checked by hand (40 of 40 as intended) |
 | 3. Runner | `common.py`, `run_worker.py`, `run_messages.py` | Done |
-| 4. Scoring | `score.py`, `review_log.py`, `test_handoff.py` | Done |
-| 5. Pilot | Results for 2 jobs, then stop | Two pilots done, decision open |
+| 4. Scoring | `score.py`, `analyse.py`, `review_log.py`, `test_handoff.py` | Done |
+| 5. Pilot | Results for 2 jobs, then stop | Done |
 | 6. Full run | Raw logs and one results table | Open |
 | 7. Labelling by hand | 30 final messages | Open |
 | 8. Analysis and write-up | Report, presentation, published logs | Open |
@@ -278,3 +281,9 @@ Some leads added a note after the message, which broke the limit and named the g
 - **Word limits.** The short report changes from three sentences to 50 words, because Opus fitted everything into three very long sentences. Leads now write a second message of at most 50 words.
 - **Nothing but the text.** Short reports and all messages must contain only the report or message itself.
 - **Main comparisons and pilot rule.** Both now concern the word limits. The rule also has an upper bound, so that the limit is not impossible to meet.
+
+### Changes after the second pilot
+
+- **Third main comparison.** JSON against prose in short messages was added, because it answers the most practical question.
+- **New jobs only.** The main results use the 13 jobs that were not in the pilot.
+- **Tests and precision.** The exact test is now named, and the precision table takes into account that messages name all gaps or none.

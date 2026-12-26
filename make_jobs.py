@@ -217,6 +217,18 @@ def judge(s):
     return ""
 
 
+def check_job(name):
+    """Look at the finished files only: each passage is in its own source, and in no source if it is a gap."""
+    claims = json.loads((JOBS / name / "key.json").read_text())["claims"]
+    files = {p.name: normalise(p.read_text()) for p in (JOBS / name / "sources").iterdir()}
+    for c in claims:
+        found = [f for f, text in files.items() if normalise(c["passage"]) in text]
+        assert found == ([] if c["type"] == "gap" else [c["file"]]), (name, c["id"], found)
+        assert (c["file"] in files) == (c["gap"] != "missing"), (name, c["id"])
+    assert sorted(c["type"] for c in claims) == ["error"] * 8 + ["gap"] * 8 + ["match"] * 24, name
+    assert not any("[[KEY]]" in text for text in files.values()), name
+
+
 def make_job(number):
     name, subject, slots = f"job{number:02d}", SUBJECTS[number], plan(number)
     if (JOBS / name / "key.json").exists():
@@ -255,6 +267,7 @@ def make_job(number):
         + claims_text(key) + "\n")
     write_json(folder / "slots.json", {"slots": slots, "replaced": replaced})
     write_json(folder / "key.json", key)
+    check_job(name)
     print(f"{name}: 40 claims, {len(replaced)} replacements: {[(r['id'], r['reason']) for r in replaced]}")
 
 
