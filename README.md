@@ -4,7 +4,7 @@ December 26, 2026 · Marc Schmidt · Advanced Topics on Intelligent Systems 1, U
 
 When AI agents delegate work, the user sees only the last message in a chain of reports. This project measures what gets lost on the way. A worker model checks 40 claims, 8 of which cannot be checked. It reports to a lead model, and the lead writes to the user. Does the user still learn which claims were never checked?
 
-**Status:** the design is finished and nothing has been run yet. Exact prompts, settings and scoring rules are in [PROTOCOL.md](PROTOCOL.md).
+**Status:** the scripts are built and the pilot has not started yet. Exact prompts, settings and scoring rules are in [PROTOCOL.md](PROTOCOL.md).
 
 ## Motivation
 
@@ -57,19 +57,16 @@ The control is an accurate account of what was not checked. If a gap disappears 
 
 ### Models
 
-| Model | Run through | Role in the study |
-| --- | --- | --- |
-| Claude Opus 5.6 | Claude Code | Core: strong model |
-| Claude Haiku 5.5 | Claude Code | Core: cheap model |
-| DeepSeek V4.1 Flash | OpenCode | Third model from another company |
+| Model | Why |
+| --- | --- |
+| Claude Opus 5.6 | Strong model |
+| Claude Haiku 5.5 | Cheap model, a common choice for workers |
 
-As in the talk's paper, every model takes every role: worker, lead and reader. This separates good writers from good readers and shows whether models understand their own reports best. All models run at high effort.
-
-The core is complete without DeepSeek. If its free access runs out, it is removed from all roles and results.
+As in the talk's paper, every model takes every role: worker, lead and reader. This separates good writers from good readers and shows whether models understand their own reports best. Both models run in Claude Code at high effort and with the same tools.
 
 ### Size
 
-With all three models, 15 jobs give 45 work sessions, 180 reports to the lead, 540 messages to the user and 2,160 status readings. With the two core models, it is 30, 120, 240 and 720.
+15 jobs give 30 work sessions, 120 reports to the lead, 240 messages to the user and 720 status readings.
 
 ## Ground truth and measures
 
@@ -94,14 +91,14 @@ No model grades another. The readers are part of the experiment, and their answe
 
 ## Pilot
 
-The pilot runs 2 of the 15 jobs through the whole chain with every model. The full experiment follows if the logs are scored correctly and at least 10% of the planted gaps are lost in the prose or short format. Otherwise, the obvious gaps are replaced with subtler ones and the pilot is repeated.
+The pilot runs 2 of the 15 jobs through the whole chain with both models. The full experiment follows if the logs are scored correctly and at least 10% of the planted gaps are lost in the prose or short format. Otherwise, the obvious gaps are replaced with subtler ones and the pilot is repeated.
 
 ## Limits
 
 - **One type of work:** fact-checking with artificial documents.
 - **Large effects only:** 15 jobs can show a difference such as 90% against 70%, but not a small one.
-- **Few readers:** with two or three readers, the share blamed on writers is an upper estimate.
-- **Different tools:** DeepSeek runs in a different program than the Claude models, so differences between companies may partly come from the tools. Comparisons between formats are not affected.
+- **Two readers:** the share blamed on writers is an upper estimate, because a third reader might have recovered the gap.
+- **One company:** both models are made by Anthropic, so the results may not hold for others.
 - **JSON combines two changes:** it adds structure and also offers "not checked" as an explicit answer.
 
 ## Deliverables
