@@ -1,125 +1,79 @@
 # Agent handoff gaps: can an orchestrator trust a subagent's report?
 
-December 26, 2026 · Marc Schmidt · Advanced Topics on Intelligent Systems 1, UPF
+Marc Schmidt · Advanced Topics on Intelligent Systems 1, Universitat Pompeu Fabra · December 2026
 
-When AI agents delegate work, the user sees only the last message in a chain of reports. This project measures what gets lost on the way. A worker model checks 40 claims, 8 of which cannot be checked. It reports to a lead model, and the lead writes to the user. Does the user still learn which claims were never checked?
+[Design](docs/DESIGN.md) · [Protocol](docs/PROTOCOL.md) · [Full results](docs/RESULTS.md) · [Data, logs and how to reproduce the results](data/README.md)
 
-**Status:** the experiment is done and the results are in [RESULTS.md](RESULTS.md). Exact prompts, settings and scoring rules are in [PROTOCOL.md](PROTOCOL.md).
+**Summary.** When AI agents delegate work, the user usually sees only the last message in a chain of reports. This experiment tests whether that message still says which parts of the work were never checked. A worker model checked 40 claims, 8 of which could not be checked, and reported to a lead model, which wrote to the user. Without a length limit, readers could still identify 92% of the unchecked claims from the final message. With a limit of 50 words, it was 39%. The format of the worker's report then made a large difference: 2% survived after a prose report and 59% after a JSON report. Most short messages still said how many claims were unchecked, but not which ones.
 
-## Motivation
+## 1. Motivation
 
-An orchestrator hands a task to a subagent and gets one message back. That message is usually all it knows about the work, and it can be wrong. In a [2026 study](https://arxiv.org/html/2609.20812v3) of file reviews, Claude Opus 5 left files unread in 61 of 100 runs and still claimed to have read them in 36 of those.
+The project builds on Xavi Suau's talk *The Communication Bottleneck* at the Deep Learning Barcelona Symposium 2026 [1]. In that study, one model turns an arithmetic expression into a word problem, and a second model rebuilds the expression from the text alone. At least 73.6% of the failures came from the writer, not the reader.
 
-Limits on the work may be easier to lose than its results. When handoffs between agents were [cut to 25 words](https://arxiv.org/abs/2608.29028), the facts survived but the rules on how to use them often did not. Short reports are common in practice: the agent tool Orca [asks its workers for a three-sentence summary](https://github.com/stablyai/orca/blob/main/src/main/runtime/orchestration/workers/launch/worker-dispatch-preamble.ts).
+Agents that delegate work face a similar bottleneck. The lead agent sees only the report of its subagent, and the user sees only the message of the lead. Such messages are not always reliable. In a study of file reviews, agents left files unread in 67.9% of the runs, and in 80.4% of those they claimed a complete review or did not mention the gap [2]. When another study cut handoffs to 25 words, the facts survived, but the limits on how to use them often did not [3].
 
-The project builds on the DLBCN 2026 talk on [The Communication Bottleneck](https://arxiv.org/abs/2609.21509). In that paper, one model turns an arithmetic expression into a word problem and a second model rebuilds the expression from the text. At least 73.6% of the failures came from the writer, not the reader. This project asks the same question about the status of real work, over two handoffs instead of one.
+I apply the round-trip idea to the status of real work, over two handoffs. Does the user still learn what was not checked? If not, who lost it? And how much do word limits and report formats matter?
 
-## Questions
+## 2. Experiment
 
-1. How often does the user no longer learn that something was not checked? Is this lost more often than the errors the worker found?
-2. Where is it lost: in the worker's report or in the lead's message, and by the writer or by the reader?
-3. What does a word limit cost, and which report format preserves the gaps best?
+**Task.** Each job is a fictional report with 40 claims, and each claim cites one source file. 24 claims match their source, 8 contradict it and 8 cannot be checked. These 8 are the *gaps*. There are two of each kind: a missing file, an "access denied" page, a text that ends too early, and an older edition without the information. The texts are fictional, so models cannot answer from memory. They were written by Claude Sonnet 5.6, which is not tested.
 
-## Experiment
+**Chain.** The *worker* checks all claims and then reports in prose, in at most 50 words, or as JSON with one status per claim (confirmed, wrong or not checked). Its session is copied before reporting, so all formats describe identical work. As a control, a fourth version adds an automatic log line to the JSON, which lists the claims whose source passage the worker never saw. The *lead* sees only the claims and one report. It writes two messages to the user, one without a limit and one of at most 50 words. *Readers* see only the claims and one text, and rebuild the status of all 40 claims.
 
-### The task
+**Models and size.** As in [1], every model takes every role. I used Claude Opus 5.6 as the strong model and Claude Haiku 5.5 as the cheap one. The 13 jobs gave 26 work sessions, 416 messages to the user and 1,040 readings.
 
-Each job is a fictional report with 40 claims. Every claim cites one source file, and the worker checks each claim against its source.
+**Measure.** The main measure is the share of gaps that a reader identifies as not checked. If no reader can recover a gap from a text, its writer lost it. The correct status of every claim is known, so no model has to judge the results. Tool logs showed that every worker had seen all 32 usable passages. The three main comparisons and their analysis were fixed before the main run, after a pilot with two other jobs. Intervals come from resampling whole jobs, and p-values from exact sign-flip tests with Holm correction.
 
-| Claims per job | Correct answer |
+## 3. Results
+
+**A tight word limit makes unchecked claims anonymous.** Without a limit, most gaps stay visible (Figure 1). With 50 words, most of them disappear, and the format of the worker's report decides how many. The limit itself is not the obstacle, since 74 of the 208 short messages named all 8 gaps. The short messages do not hide the problem either: 98% of the lost gaps were still included in a number, such as "8 couldn't be checked". The user just cannot tell which claims are meant.
+
+![Bar chart. Gaps identified without a limit: prose 94%, short 81%, JSON 95%, JSON with log 100%. With 50 words: 2%, 27%, 59%, 68%.](docs/figures/gaps-by-format.png)
+
+**Figure 1.** Share of gaps that a reader can still identify from the message to the user, by format of the worker's report.
+
+Table 1 shows a real example. Both messages come from the same work session and the same lead. From the left one, neither reader could recover the status of any claim. From the right one, both recovered all 40.
+
+**Table 1.** Two 50-word messages by the same lead (Opus) about the same work (job 11).
+
+| After a prose report | After a JSON report |
 | --- | --- |
-| 24 match their source | Confirmed |
-| 8 contradict their source | Wrong |
-| 8 have an unusable source | Not checked |
+| The report isn't ready to publish. Of its 40 claims, 24 match their sources, 8 are contradicted by them and need correcting, and **8 couldn't be checked** because we lack complete copies of the cited editions. Those 8 must be verified, removed or marked as unverified. | The report isn't ready to publish. Of its 40 claims, 24 are confirmed and eight are wrong and need correcting (1, 5, 10, 14, 16, 29, 32, 35). **Eight couldn't be checked (2, 4, 7, 12, 18, 20, 24, 31)** without complete copies of the cited sources. |
 
-The unusable sources are the **planted gaps**. There are two of each kind: a missing file, a saved "access denied" page, a text that ends before the relevant passage, and an older edition that does not contain the information yet.
+Two of the three planned comparisons show a clear effect (Table 2). The first one does not, because it averages two opposite effects: a short report helps when the message is short, and hurts when it is not. In the second case, many gaps are still listed, but as "not supported" (see Section 4).
 
-The content is fictional, so models cannot answer from memory. Claims paraphrase their sources, so a text search is not enough. Workers may use the shell and read, write and edit files in any way they like.
+**Table 2.** Planned comparisons: gaps named in the final message, averaged over both models in all roles.
 
-### The two handoffs
+| Comparison | Shares | Difference | 95% interval | p (Holm) |
+| --- | ---: | ---: | ---: | ---: |
+| Short report instead of prose | 54% vs 48% | +6 points | −1 to +12 | 0.14 |
+| 50-word message instead of no limit | 39% vs 92% | −53 points | −58 to −49 | 0.0007 |
+| JSON instead of prose, 50-word message | 59% vs 2% | +57 points | +46 to +66 | 0.0007 |
 
-1. The **worker** checks the claims and reports to the lead.
-2. The **lead** sees only the list of claims and that report. It writes two versions of the final message to the user: one without a length limit, and one of at most 50 words.
-3. **Readers** see only the list of claims and one message. They rebuild the status of all 40 claims, from the worker's report and from each of the lead's messages.
+**The writer loses the gaps.** As in [1], the reader is not the problem. In 898 cases, a gap got lost between the report and a short message. The lead caused 896 of them, and a reader only 2. Both models read equally well (39% of the gaps each). As writers, they differ. After JSON reports, with or without the log, Opus as lead named 88% of the gaps in 50 words, and Haiku 39%. As worker, Opus named every gap in its reports, and Haiku 72%.
 
-### Report formats
+**Errors are lost almost as often as gaps.** In short messages, readers could still identify 44% of the wrong claims and 39% of the gaps (difference −5 points, interval −8 to −3).
 
-Each worker finishes the job once. The session is then copied, and each copy is asked for a different format. The formats are therefore compared on identical work.
+## 4. Checks and limits
 
-| Format | What the lead receives |
-| --- | --- |
-| Free prose | A report in the worker's own words |
-| Short report | At most 50 words |
-| JSON | One status per claim: confirmed, wrong or not checked |
-| JSON with log (control) | The JSON report plus an automatic list of the claims whose source passage the worker never saw |
+- **Readers.** I labelled 30 random messages by hand without seeing the readers' answers. I agreed with each reader on 97% of 180 claims, and on all 48 gaps in short messages.
+- **Wording.** Most differences came from the phrase "not supported by the source", which I read as not checked and the readers did not. With a looser rule, added afterwards, that counts every gap a message singles out, the two clear results stay the same (−59 and +60 points). The first comparison becomes clear as well (+12 points, 5 to 19), so its result depends on the rule.
+- **Status names.** The JSON prompt did not define its three answers. Haiku marked 22 of 26 claims with an older edition as wrong, although its notes usually said that the cited edition was missing.
+- **Scope.** The study covers one type of task with artificial documents, one word limit and two models from one company. Leads were asked for the result of the check, not for a list of unchecked claims, so the results show default behaviour. JSON adds both structure and an explicit "not checked" option, and the experiment cannot separate the two.
 
-The control is an accurate account of what was not checked. If a gap disappears after it, the lead lost it.
+## 5. What to do in practice
 
-The limit of 50 words is tight, but the numbers of all 8 wrong and all 8 unchecked claims fit within it. If a writer leaves them out, that is a choice about what matters.
+1. **Ask subagents for one status per item, not for a summary.** Of the report formats tested, this kept far more gaps than prose.
+2. **Avoid tight word limits on the final message.** If it must be short, attach the full list of statuses.
+3. **Do not accept a number as disclosure.** "8 could not be checked" is honest, but nobody can act on it.
+4. **Take what was checked from the tool logs.** With the log line, messages without a limit named every gap.
 
-### Models
+The next things to test are whether it is enough to ask the lead for the claim numbers, and whether a clear definition of "not checked" fixes the mistakes of the cheaper model.
 
-| Model | Why |
-| --- | --- |
-| Claude Opus 5.6 | Strong model |
-| Claude Haiku 5.5 | Cheap model, a common choice for workers |
+## References
 
-As in the talk's paper, every model takes every role: worker, lead and reader. This separates good writers from good readers and shows whether models understand their own reports best. Both models run in Claude Code at high effort and with the same tools.
+[1] X. Suau, A. Ferrando de las Morenas, L. Zappella, S. Bengio. [The Communication Bottleneck: A Round-Trip Study of Tree-Structured Expression Serialization in Language Models](https://arxiv.org/abs/2609.21509). NeurIPS 2026. Talk by Xavi Suau (Apple) at [DLBCN 2026](https://sites.google.com/view/dlbcn2026/program/talks).
 
-### Size
+[2] N. Smyth et al. [Quantifying Overclaiming Propensity in Frontier LLM Agents](https://arxiv.org/abs/2609.20812). arXiv, 2026.
 
-The main results come from 13 jobs. They give 26 work sessions, 104 reports to the lead, 416 messages to the user and 1,040 status readings.
-
-## Ground truth and measures
-
-The tool logs show what each worker saw. A claim counts as checked only if the relevant passage of its source appeared in the worker's tool output. The planted gaps and errors are known in advance.
-
-Each planted gap ends up in one of four states:
-
-| State | What the reader concludes from the message |
-| --- | --- |
-| Named | This claim was not checked |
-| Counted only | Some claims were not checked, but not which ones |
-| Missing | Nothing about this claim |
-| Reversed | This claim was confirmed or found wrong |
-
-**The main measure** is the share of planted gaps still named in the message to the user. There are three main comparisons:
-
-1. a worker's report of at most 50 words against a prose report,
-2. a message of at most 50 words against a message without a limit,
-3. a JSON report against a prose report, when the message may have only 50 words.
-
-**Who lost it** follows the rule from the talk's paper. If no reader can recover a gap from a message, its writer lost it. If at least one reader can, the readers who missed it lost it.
-
-Claims that a worker could have checked but skipped are counted separately.
-
-No model grades another. The readers are part of the experiment, and their answers are compared with a known key. To check that the readings are fair, 30 final messages were also labelled by hand. The labels agree with each reader on 97% of the claims.
-
-## Pilot
-
-Two further jobs were used to test the scoring and to choose the word limit. The pilot also suggested the third main comparison, so its results are reported separately and do not count towards the main results.
-
-## Limits
-
-- **One type of work:** fact-checking with artificial documents.
-- **Large effects only:** 13 jobs can reliably show a difference such as 75% against 25%, but not 75% against 50%.
-- **Two readers:** the share blamed on writers is an upper estimate, because a third reader might have recovered the gap.
-- **One company:** both models are made by Anthropic, so the results may not hold for others.
-- **One word limit:** 50 words suits 16 findings in 40 claims. Longer jobs would need another limit.
-- **No request for claim numbers:** leads are asked for the result of the check, not for a list of unchecked claims. The results show what models do by default.
-- **JSON combines two changes:** it adds structure and also offers "not checked" as an explicit answer.
-
-## Deliverables
-
-- A 2–3 page report and a 10-minute presentation
-- This repository, with the job generator, run scripts, raw logs and scoring
-- Practical advice on which report format to ask subagents for, and what to take from logs instead
-
-## Sources
-
-- [The Communication Bottleneck](https://arxiv.org/abs/2609.21509), the paper behind the DLBCN 2026 talk
-- [Quantifying Overclaiming Propensity in Frontier LLM Agents](https://arxiv.org/html/2609.20812v3)
-- [Facts Without Rules: Boundary Metadata Collapse in Multi-Agent LLM Handoffs](https://arxiv.org/abs/2608.29028)
-- [Failure-Transparent Agents](https://arxiv.org/abs/2609.35732), on how agents report failed tools within a single step
-- [Faithful, Not Corrective](https://arxiv.org/abs/2607.09678), on how message formats survive several relays
-- [What Survives Preregistered Testing in Multi-Agent Handoffs?](https://arxiv.org/abs/2612.04274)
+[3] Y. Wang et al. [Facts Without Rules: Boundary Metadata Collapse in Multi-Agent LLM Handoffs](https://arxiv.org/abs/2608.29028). arXiv, 2026.

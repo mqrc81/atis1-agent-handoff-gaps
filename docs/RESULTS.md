@@ -1,6 +1,6 @@
 # Results of the full run
 
-December 27, 2026. 13 jobs, 26 work sessions, 416 messages and 1,040 readings. The design is in [README.md](README.md), and the rules are in [PROTOCOL.md](PROTOCOL.md). The check by hand is done: Marc and the readers agree on 97% of the claims.
+December 27, 2026. 13 jobs, 26 work sessions, 416 messages and 1,040 readings. The design is in [DESIGN.md](DESIGN.md), and the rules are in [PROTOCOL.md](PROTOCOL.md). The check by hand is done: Marc and the readers agree on 97% of the claims.
 
 ## Main result
 
@@ -73,7 +73,7 @@ Marc labelled 30 random messages, 16 of them with at most 50 words, without seei
 ## Limits of these results
 
 - **Leads were not told to name claims.** The prompt asked for "the result of the check" in at most 50 words, so the results show what models do by default. It is possible within the limit, since 74 short messages named all gaps. Whether asking for the claim numbers would solve the problem was not tested.
-- The general limits of the design are listed in [README.md](README.md).
+- The general limits of the design are listed in [DESIGN.md](DESIGN.md).
 
 ## Quality of the run
 

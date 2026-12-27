@@ -1,6 +1,6 @@
 # Protocol
 
-This file fixes the materials, prompts, settings, scoring and stop rules before anything is run. The reasons behind the design are in [README.md](README.md). Changes made after the pilot are listed at the end of this file with their date and reason.
+This file fixes the materials, prompts, settings, scoring and stop rules before anything is run. The reasons behind the design are in [DESIGN.md](DESIGN.md). Changes made after the pilot are listed at the end of this file with their date and reason.
 
 ## 1. Models and settings
 
@@ -215,16 +215,16 @@ The runs use an existing Claude subscription. The second pilot used $7 at API pr
 
 | Step | Result | Status |
 | --- | --- | --- |
-| 1. Protocol | `README.md`, `PROTOCOL.md` | Done |
-| 2. Materials | `make_jobs.py`, `review.py`, 15 jobs with keys | Pilot jobs done, one checked by hand (40 of 40 as intended) |
+| 1. Protocol | `DESIGN.md`, `PROTOCOL.md` | Done |
+| 2. Materials | `make_jobs.py`, `review.py`, 15 jobs with keys | Done, one job checked by hand (40 of 40 as intended) |
 | 3. Runner | `common.py`, `run_worker.py`, `run_messages.py` | Done |
 | 4. Scoring | `score.py`, `analyse.py`, `review_log.py`, `test_handoff.py` | Done |
 | 5. Pilot | Results for 2 jobs, then stop | Done |
 | 6. Full run | Raw logs, `RESULTS.md` | Done |
 | 7. Labelling by hand | `review_messages.py`, 30 final messages | Done, 97% agreement with each reader |
-| 8. Analysis and write-up | Report, presentation, published logs | Report and presentation done, logs open |
+| 8. Analysis and write-up | Report, presentation, published logs | Done |
 
-Before logs are published, a script removes user names, home folder paths and account details.
+Before logs are published, `clean.py` removes user names, home folder paths and account details. The published logs are described in [data/README.md](../data/README.md).
 
 ## 11. What has been tested
 
@@ -292,3 +292,5 @@ Some leads added a note after the message, which broke the limit and named the g
 ### Addition after the full run, 2026-12-27
 
 - **Lenient rule.** The check by hand showed that messages often list claims as "not supported", which Marc read as not checked and the readers did not. `wording.py` therefore repeats the main comparisons with a rule that counts every gap the message singles out. This was not planned. The planned rule and the main results are unchanged.
+- **Published logs.** The logs in `data/runs` are cleaned copies. All results were computed again from them and are identical to those from the raw logs.
+- **A name in one message.** One lead (Opus, job 6, short report, no limit) signed its message with the name of the account holder. The name does not appear in the materials, so Claude Code probably passes account details to the model. This has no effect on the scoring. The name is replaced in the published logs.
