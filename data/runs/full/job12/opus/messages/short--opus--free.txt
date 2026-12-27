@@ -1,0 +1,41 @@
+Subject: Result of the source check on your report
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and it is not ready to publish. 24 claims match their sources, 8 are contradicted by them, and 8 could not be checked.
+
+**Contradicted by the source**
+
+These need correcting before publication. The report currently says:
+
+- **Claim 5:** more than half of the surveyed north wall needed its mortar joints renewed before winter.
+- **Claim 8:** the Saltings gate was considerably harder to wind than the one at Miller's Cut.
+- **Claim 14:** waves breaking over the quay were a much larger cause of the flooded cellars than water coming back up the old drain.
+- **Claim 18:** Trethewey said the wall was curved to preserve the Customs House garden.
+- **Claim 19:** Ridgeway Marine put in the cheaper bid and also promised to finish ahead of Pascoe Brothers.
+- **Claim 24:** the outfall overran by only about two weeks, because pipes arrived late.
+- **Claim 25:** the clerk could spend up to £500 on materials at any time, whether or not a flood warning had been issued.
+- **Claim 26:** water spilling over the top eroded the crest first, which then undermined the slope and the toe stones.
+
+**Could not be checked**
+
+These claims may be right or wrong; we did not have what we needed to tell.
+
+- **We were denied access to the source:**
+  - Claim 1: the order of works at Eel Stairs (contract annex)
+  - Claim 29: the cleaning condition on the impeller warranty (supplier's letter)
+- **The source was missing:**
+  - Claim 10: the wear on the west and east valve seals (maintenance log)
+  - Claim 34: Vyvyan's reasons for favouring the chapel site (interview notes)
+- **We were given edition 1, but the report cites edition 2:**
+  - Claim 11: the ten-week gap in automatic tide data (internal memo)
+  - Claim 32: the order of the wardens' tasks, from Harbour Cottages to the school call (training guide)
+- **Our copy of the source was cut off:**
+  - Claim 28: Crago on when a solitary night visit to the sluice was allowed (interview notes)
+  - Claim 40: the supplier's comparison of the two fabrics (supplier's letter)
+
+**What happens next**
+
+The eight contradicted claims need to be corrected to agree with their sources, and the other eight need to be checked once we have complete copies of the cited editions. If you hold any of those documents, or can arrange access to them, please send them to us. Any claim that still cannot be checked should be removed or clearly marked as unverified before the report is published.
+
+Kind regards

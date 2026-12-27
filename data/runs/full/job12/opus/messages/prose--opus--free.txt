@@ -1,0 +1,43 @@
+**Subject: Result of the source check: report not yet ready to publish**
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and it should not be published yet. The sources support 24 claims and contradict 8. We could not check the other 8 because we did not have a usable copy of the right source. The report itself has not been changed.
+
+**Claims that need correcting**
+
+| Claim | The report says | The source says |
+|---|---|---|
+| 5 | More than half of the surveyed north wall needed its mortar joints renewed | A quarter did: 78 of 312 metres |
+| 8 | The Saltings gate was considerably harder to wind than the one at Miller's Cut | The reverse: Miller's Cut takes far more effort |
+| 14 | Waves breaking over the quay were the main cause of the flooded cellars | Far more water came back up the old drain; the waves only wetted the pavement outside numbers 2 to 5 |
+| 18 | Trethewey said the wall was curved to preserve the Customs House garden | Trethewey explicitly denies this; trial pits had found soft mud along the straight route |
+| 19 | Ridgeway Marine's bid was both cheaper and faster | Pascoe Brothers was cheaper; Ridgeway only offered to finish about five weeks sooner |
+| 24 | The outfall overran by only about two weeks | It overran by about 12 weeks (due 30 June, finished 21 September); the late arrival of pipes is correctly given as the cause |
+| 25 | The clerk could spend up to £500 on materials at any time | Only with a flood warning in force and at least one committee member told beforehand |
+| 26 | Erosion began at the crest and then undermined the slope and toe stones | The reverse: the toe stones went first, then the turf slumped, then the crest was scoured |
+
+**Claims we could not check**
+
+These may be right or wrong; we can't yet say.
+
+| Claim | Subject | Problem with the source |
+|---|---|---|
+| 1 | Order of works at Eel Stairs | Access to the contract annex was denied |
+| 29 | Conditions of the impeller warranty | Access to the supplier's letter was denied |
+| 10 | Wear on the west and east valve seals | The maintenance log is missing from our files |
+| 34 | Vyvyan's reasons for favouring the chapel site | The interview notes are missing from our files |
+| 11 | Ten-week loss of automatic tide data | We have edition 1 of the memo, not the cited edition 2; edition 1 says the length of the outage was not yet settled |
+| 32 | Order of the wardens' tasks | We have edition 1 of the training guide, not the cited edition 2; edition 1 says the order was not yet settled |
+| 28 | Crago on solitary night visits to the sluice | Our copy of the interview notes breaks off before this subject |
+| 40 | The supplier's suggested replacement fabric | Our copy of the letter breaks off as the description begins |
+
+**What needs to happen before publication**
+
+1. The eight contradicted claims need to be corrected.
+2. We need access to the sources for claims 1 and 29, the missing documents for 10 and 34, edition 2 of those for 11 and 32, and complete copies of those for 28 and 40. If you hold any of these, please send them to us.
+3. The eight unchecked claims then need to be checked. We recommend removing any whose source cannot be obtained.
+
+The remaining 24 claims match their sources and need no changes.
+
+Kind regards

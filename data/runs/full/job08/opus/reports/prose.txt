@@ -1,0 +1,32 @@
+**The report isn't ready to publish.** I checked all 40 claims against their cited sources: 24 are supported, 8 are contradicted, and 8 couldn't be checked because the source is missing, unreadable, incomplete or the wrong edition. I haven't changed `report.md`.
+
+### Contradicted by the source: correct before publishing
+
+| Claim | Report says | Source says |
+|---|---|---|
+| 3 | All the vaccine fridge contents were thrown away | 62 vials were discarded; the rest were relabelled and returned to use |
+| 5 | Birch Ward's newer fire doors latched more reliably than Alder's | Alder's latched in every test; three of five on Birch failed, despite being newer |
+| 11 | The waiting room ceiling was painted, over a long-dry stain | The ceiling was left unpainted because the stain was still damp and the leak had not been found |
+| 15 | The canteen was closed for about a fortnight | It was closed from 4 September to 16 October, about six weeks |
+| 20 | Cedar Ward falls were far more frequent by day, unlike the previous quarter | Night shifts had considerably more; the previous quarter had the opposite pattern |
+| 25 | Volunteer induction takes around six months | Most people finish within a month |
+| 26 | Bed frames would arrive first, then mattresses | Mattresses would come first, because the frames were still at the factory |
+| 31 | Staff worked on paper for more than a full day | The outage ran from 22:15 Friday to 04:45 Saturday, six and a half hours |
+
+### Could not be checked: get the source, or remove the claim
+These claims may be right or wrong.
+
+- **Claims 6 and 36 (evening visitors, maternity move):** the files contain only an "Access denied (error 403)" page. The archive administrator will need the references: `ab7cef9f` for claim 6 and `e55c0d16` for claim 36.
+- **Claims 16 and 40 (controlled drug keys, therapy dogs):** the cited files are not in `sources/`.
+- **Claims 18 and 29 (car park collision, sterilizer repair time):** the report cites edition 2, but the files are edition 1. Both say the key figure was not yet settled and would be covered in edition 2.
+- **Claims 27 and 30 (sealed portions, oxygen supply):** the files break off mid-sentence, and the surviving text doesn't cover the claim.
+
+### Supported
+Claims 1, 2, 4, 7–10, 12–14, 17, 19, 21–24, 28, 32–35 and 37–39 match their sources.
+
+Claim 24 holds only as worded, "if it closed in August 2025". The memo says the dispute began in January 2023 and was settled "this August", without giving the year.
+
+### Next steps
+1. Correct the eight contradicted claims.
+2. Obtain readable copies of 6, 16, 36 and 40, edition 2 of 18 and 29, and complete copies of 27 and 30.
+3. Check those eight claims once the sources arrive, or publish without them.

@@ -1,0 +1,41 @@
+Subject: Fact-check result for the report
+
+Dear [Client name],
+
+We have finished checking the report's 40 claims against their sources. The report is not ready to publish yet.
+
+- **24 claims are supported** by their sources.
+- **8 claims are contradicted** by their sources and need correcting.
+- **8 claims cannot be checked** with the files we currently hold. Each needs either the full source or removal before publication.
+
+**Claims to correct**
+
+| Claim | Report says | Source says |
+|---|---|---|
+| 7 | Spare training bikes need new tyres once tread falls below 1 mm | Spare training bikes are the exception: their tyres may stay in use until the sidewall cracks |
+| 10 | Only a handful of the night's punctures were on Foundry Road bikes | 17 of 23 were |
+| 12 | Crane Heights is restocked however cold the road is | Vans stay off the slope when the road is below minus three |
+| 17 | The operator must fix the ground at Abbey Walk | The city's Highways Office is responsible, not the operator |
+| 18 | Users rated the app above the card for unlocking | The card scored 4.3 out of five and the app 3.1 |
+| 23 | Nearly half the sampled bikes were unfit for hire | 41 of 310 were, about 13% |
+| 31 | Weekday trips lasted longer than weekend ones | Weekend rides took about 34 minutes and weekday rides about 17 |
+| 39 | The group ride is called off whenever it rains | It goes out in rain; only a wind warning for the causeway stops it |
+
+**Claims we could not check**
+
+- **Claims 1 and 11:** The source files returned "Access denied (error 403)". We are asking the archive administrator for access, using references 7a7ae3d4 (claim 1) and da62881b (claim 11).
+- **Claims 6 and 37:** The cited files are not in our source folder.
+- **Claim 9:** The report cites edition 4. We hold edition 3, which says the late-fee waiver condition would be covered in edition 4.
+- **Claim 40:** The report cites edition 2. We hold edition 1, which says the rule on advertising near schools would be covered in edition 2.
+- **Claim 21:** The source file breaks off mid-sentence. The surviving text describes faults on both brake types but does not compare how often each needed attention.
+- **Claim 35:** The minutes break off during item 5. The surviving text mentions neither Feeney nor a pupils' initiative.
+
+**Next steps**
+
+1. We will correct the eight contradicted claims.
+2. We will obtain full copies of the eight unverified sources and check those claims. Any claim that still cannot be checked will be removed before publication.
+
+If you can help with archive access or the missing editions, that would speed up the second step.
+
+Kind regards,
+The editorial team

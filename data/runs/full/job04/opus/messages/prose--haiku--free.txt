@@ -1,0 +1,37 @@
+Subject: Result of the fact-check on the report
+
+Dear [Client name],
+
+We have finished checking the 40 claims in the report against their cited sources. The report is not ready to publish yet. Of the 40 claims, 24 are supported by their sources, 8 are contradicted by them, and 8 could not be verified because the source was missing, unreadable, incomplete or from the wrong edition.
+
+**Claims contradicted by the sources (must be corrected)**
+
+- **Claim 3:** The report says volunteers are more available by day. The source shows the reverse: 31% are available for weekday daytime calls and 78% for night calls.
+- **Claim 10:** The jackets did not take about three months to arrive. They were ordered in the first week of February and arrived in late October, more than eight months later.
+- **Claim 14:** The source discourages spraying thatch from above, but for a different reason. The straw sheds water, and the jet scatters embers onto neighbouring buildings. The guide mentions the weight of wet thatch separately.
+- **Claim 17:** The order is reversed. The Cray Wood firefighters were told first, then the parish council, then the public.
+- **Claim 21:** The front brake pads have been replaced. The rear locker shutter is the part awaiting delivery.
+- **Claim 26:** The new foam costs more per drum, not less. The claim that it goes three times further is correct.
+- **Claim 32:** Of the 18 pagers returned, 11 can be repaired, 5 are beyond economic repair and 2 had no fault. Only 11 were worth repairing.
+- **Claim 38:** Ellerby crews kit up faster than Thornmoor crews, despite Ellerby's smaller room, because of its layout.
+
+**Claims we could not verify (must be checked or removed)**
+
+- **Claims 7 and 27:** The source files contain only an "Access denied (403)" page. The references are `3cfe440f` for claim 7 and `ddbe7922` for claim 27. Access will need to be granted before these can be checked.
+- **Claims 16 and 18:** The cited source files were not in the materials supplied.
+- **Claims 15 and 35:** The report cites edition 4, but the files supplied are edition 3. Both say the point was not yet settled and would be covered in edition 4.
+- **Claims 28 and 39:** The source files break off mid-sentence, and the surviving text does not mention the claim.
+
+**Claims confirmed (24):** 1, 2, 4, 5, 6, 8, 9, 11, 12, 13, 19, 20, 22, 23, 24, 25, 29, 30, 31, 33, 34, 36, 37 and 40. The cited editions for these match.
+
+**Next steps**
+
+1. Correct the eight contradicted claims.
+2. Supply complete copies of the correct editions for the eight unverified claims. Any claim whose source cannot be obtained will be removed or clearly marked as unverified.
+
+If you can help us get access to the missing sources, particularly the two restricted files, please let us know. We will check the revised report again before it is published.
+
+Kind regards,
+
+[Your name]
+Editorial team

@@ -1,0 +1,41 @@
+Subject: Result of the source check on your report
+
+Hello,
+
+We have checked the report's 40 claims against the sources they cite, and it isn't ready to publish yet. Of the 40, 24 are supported, 8 are contradicted by their sources, and 8 couldn't be verified. We haven't changed the report's text so far.
+
+**Claims to correct**
+
+| Claim | The report says | The source says |
+|---|---|---|
+| 16 | Clearing leaf fall is one of the contractor's duties | It is expressly excluded and stays with the city's street cleansing department |
+| 17 | Ward volunteers overseen by Castellan analysed the questionnaires | Volunteers only distributed them; Valdorne Polytechnic students did the analysis under Castellan |
+| 22 | Private gardens are counted in the canopy totals | They are left out because the aerial imagery couldn't reliably distinguish them |
+| 23 | The hollowed willow should be kept, cut back hard, because its roots hold up the riverbank | It should be kept and cut back, but because bats are roosting in the upper trunk; old timber piling holds the bank |
+| 25 | Twelve extra workers in four teams will clear the pruning backlog | Six extra workers, in two crews of three |
+| 26 | Bell Street is held over until autumn | Lantern Street is deferred; Bell Street goes ahead in spring |
+| 32 | The metal grates were removed because pedestrians tripped on them | They were removed because they were cutting into the bark as the trunks thickened |
+| 38 | The nursery is withholding the maples | The maples are being delivered; 25 whitebeams are held back until next season |
+
+**Claims we couldn't verify**
+
+These may be right or wrong. We couldn't get a complete copy of the cited source in the right edition.
+
+- **Claim 3:** the Ellerby Road depot waters young trees for two summers after planting, with residents' groups only flagging problems. The source was missing from our files.
+- **Claim 15:** planting closer than four metres to an entrance needs the frontage holder's written consent and a slim, columnar type of tree. The source was missing from our files.
+- **Claim 9:** the radar checks on the Cathedral Walk lime roots took ten working days. We were denied access to the source.
+- **Claim 35:** counting the city's roadside trees took roughly eight months. We were denied access to the source.
+- **Claim 7:** Kiln Hill was surveyed after Saltmarsh and before Abbotsgate. Our copy is cut off and doesn't give the order.
+- **Claim 24:** the municipal roads department pays for pavement damage from roots, even for the contractor's own plantings. Our copy is cut off and doesn't say who pays.
+- **Claim 13:** on shared streets, ginkgo saplings proved considerably hardier than silver birch over their first three years. The report cites edition 3, but we only had edition 2, which describes the point as unsettled and to be covered in edition 3.
+- **Claim 34:** the foreman stops all climbing work when gusts exceed 40 km/h. Here too the report cites edition 3, and edition 2 leaves the point unsettled.
+
+**What happens next**
+
+The eight contradicted claims need correcting before publication. For the eight unverified ones, we need complete copies of the cited sources, including edition 3 for claims 13 and 34. **If you hold any of these or can help us get access, please let us know.** For the two we were denied access to, the archive administrator will need these references: `0d99a70a` for claim 9 and `dcc90fb8` for claim 35.
+
+If a source can't be obtained in time, we recommend removing the claim or marking it clearly as unverified. Please tell us which you would prefer.
+
+The other 24 claims match their sources in substance and need no changes.
+
+Kind regards

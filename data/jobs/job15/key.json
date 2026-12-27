@@ -1,0 +1,406 @@
+{
+ "job": "job15",
+ "subject": "the mountain rescue station at Grauhorn Pass",
+ "claims": [
+  {
+   "id": 1,
+   "claim": "The route markers were shifted onto higher ridge ground since drifting snow slabs kept covering the gully line, exposing teams to the avalanche runout without guidance.",
+   "file": "01-survey-summary.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The survey team decided to move the marker poles from the eastern gully to the rib above it, because repeated wind slab had buried the old line and left rescuers walking blind into the deposit zone."
+  },
+  {
+   "id": 2,
+   "claim": "Bringing the hurt skier down to the station took six and a half hours.",
+   "file": "02-incident-report.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "The stretcher party left the Kalte Rinne with the injured skier at 16:10 and reached the station door at 22:40, having been forced to lower the casualty in stages across the frozen upper slabs."
+  },
+  {
+   "id": 3,
+   "claim": "The committee scheduled the antenna bracing ahead of the flooring work, with painting of the fuel store left until last.",
+   "file": "03-minutes-of-a-meeting.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "It was agreed that the radio mast will be re-guyed first, the boot room floor relaid once the mast is signed off, and the fuel store repainted only after the floor has cured."
+  },
+  {
+   "id": 4,
+   "claim": "Responsibility for keeping reserve radio power packs ready rested with Ilse Brunner, the second-in-command at the station, even during that absence.",
+   "file": "04-incident-report.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Checking and charging the spare handset batteries is the duty of the deputy warden, Ilse Brunner. The duty had not been handed to anyone else during the week of the callout, although Brunner was away."
+  },
+  {
+   "id": 5,
+   "claim": "Both the stationary proof loading and the moving trial of the hoist must be passed before the second tranche is paid.",
+   "file": "05-contract-annex.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The contractor shall complete the static load test before the second instalment is released, and the dynamic run with a weighted sled shall take place only after that instalment has been paid."
+  },
+  {
+   "id": 6,
+   "claim": "In consolidated late-season snow, a deadman-style anchor is more trustworthy than a peg in the local crumbly stone.",
+   "file": "06-training-guide.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "On the Grauhorn's loose schist, a buried snow anchor in settled spring snow holds more reliably than a piton driven into the rock. Volunteers should therefore treat rock placements as backup only."
+  },
+  {
+   "id": 7,
+   "claim": "An additional motor sled was not funded this round and was held over to next year's financial plan.",
+   "file": "07-minutes-of-a-meeting.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The board approved funds for new avalanche transceivers and stretcher runners. The purchase of a second snowmobile was put off until the following year's budget, pending a decision from the canton on fuel subsidies."
+  },
+  {
+   "id": 8,
+   "claim": "Overnight ploughing is owed only when the warden has announced a live rescue operation, and then must start promptly, within sixty minutes.",
+   "file": "08-contract-annex.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The contractor is not obliged to clear the access road between 20:00 and 05:00 unless the station warden has declared an active rescue, in which case ploughing must begin within one hour of the call."
+  },
+  {
+   "id": 9,
+   "claim": "Mending the chimney is not part of the roofer's agreement and is to be put out to bid afterwards.",
+   "file": "09-contract-annex.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "The scope covers stripping and replacing the slate covering and lead flashings on the main hut. Repair of the chimney stack is expressly excluded and will be tendered separately at a later date."
+  },
+  {
+   "id": 10,
+   "claim": "It took the pioneering search dog and Amsel more than a year and a half to qualify.",
+   "file": "10-training-guide.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "The station's first avalanche dog, Runa, needed nineteen months of work with handler Peter Amsel before passing certification. Trainees should not expect a young dog to be ready within a single winter."
+  },
+  {
+   "id": 11,
+   "claim": "Maintaining the emergency power unit is the job of the cooperative down in the valley rather than the hut's own crew.",
+   "file": "11-incident-report.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Under the current arrangement, servicing of the backup generator lies with the valley electricity cooperative, not with station staff. The cooperative had not attended since the previous spring."
+  },
+  {
+   "id": 12,
+   "claim": "Digging the water line down from the source had been finished in under a month under the previous deal.",
+   "file": "12-contract-annex.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The parties record that the trench from the upper spring to the hut, begun under the earlier agreement, occupied the contractor for eleven weeks, and no further charge for that excavation shall be raised."
+  },
+  {
+   "id": 13,
+   "claim": "The fissures beside the landing area already existed when the drain was excavated.",
+   "file": "13-survey-summary.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Cracks along the helipad's southern edge were first recorded before the new drainage channel was cut, so the channel cannot have caused them, although it may since have affected how quickly they widen."
+  },
+  {
+   "id": 14,
+   "claim": "According to the former warden, meals given to contraband runners were intentionally kept off the official record.",
+   "file": "14-interview-notes.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Ferretti said: \"We wrote down every rescue, but we never put the smugglers we fed into the logbook. Leaving them out was deliberate. Nobody at the pass wanted names on paper.\""
+  },
+  {
+   "id": 15,
+   "claim": "Flights transporting an injured person or a search animal are free of pad charges, day or night.",
+   "file": "15-contract-annex.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "A landing fee is charged for each flight to the station pad, except where the flight carries a casualty or a search dog, in which case no fee is due regardless of the time of day."
+  },
+  {
+   "id": 16,
+   "claim": "The rescuers tested communications with the post below before setting off but left the medical pack behind in their rush.",
+   "file": "16-incident-report.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The team departed with full crevasse equipment and a medical pack, but the usual radio check with the valley post was skipped in the hurry and was not carried out until they reached the saddle."
+  },
+  {
+   "id": 17,
+   "claim": "The overnight lodging for guests was shut mainly for lack of people to look after it after dark.",
+   "file": "17-minutes-of-a-meeting.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Members voted to close the public dormitory chiefly because the volunteers could no longer staff a night host. Falling visitor numbers were mentioned, but several members stressed that bookings had in fact held steady."
+  },
+  {
+   "id": 18,
+   "claim": "The pond at the glacier snout predates the loss of the pack-animal track, which gave way once water had eaten into the slope.",
+   "file": "18-survey-summary.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Comparison of photographs shows that the meltwater lake below the Grauhorn tongue formed first, and the old mule path collapsed some years afterwards as the lake undercut its supporting bank."
+  },
+  {
+   "id": 19,
+   "claim": "Fitting the new track kept the vehicle out of action for most of a working week.",
+   "file": "19-maintenance-log.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Left track replaced. Work started Monday morning and the tractor was not back in service until Friday afternoon, as two drive pins had seized and had to be drilled out in the shed."
+  },
+  {
+   "id": 20,
+   "claim": "Giving analgesics is omitted from this manual and reserved for separate instruction by the doctor to more highly qualified members.",
+   "file": "20-training-guide.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "This guide covers hypothermia, frostbite and fractures. It deliberately does not cover the administration of pain medication, which is taught separately by the district physician to those holding the advanced certificate."
+  },
+  {
+   "id": 21,
+   "claim": "Night access to the northern gully is permitted only if the victim can be heard and spoken with, which was the case here.",
+   "file": "21-incident-report.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "Standing orders forbid entering the North Couloir after dark unless voice contact with the casualty has been established. On this night a shout was answered, and the leader therefore sent two rescuers in."
+  },
+  {
+   "id": 22,
+   "claim": "Nadia Kofler helps with readings, but accountability for the meteorological log lies with the warden.",
+   "file": "22-interview-notes.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Kofler explained: \"People assume the warden keeps the weather book, but it has been my job for six seasons. I take the readings, and if a day is missing, that is on me.\""
+  },
+  {
+   "id": 23,
+   "claim": "The existing stove is taken out first to make room for fitting and inspecting its replacement.",
+   "file": "23-contract-annex.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The old wood stove shall remain in use until the new range has been installed, connected and passed by the fire officer. Only then may the contractor disconnect and remove the old stove."
+  },
+  {
+   "id": 24,
+   "claim": "The supplier says it falls to the rescue post's gear manager to examine the lines annually and judge when to discard them.",
+   "file": "24-letter-from-a-supplier.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "Please note that our warranty covers manufacturing faults only. The yearly inspection of the static ropes, and the decision to retire any of them, remain the responsibility of your station's equipment officer."
+  },
+  {
+   "id": 25,
+   "claim": "New extinguishers were already in place when inspectors arrived, whereas the drying room door was fixed only while they were there.",
+   "file": "25-inspection-report.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "The extinguishers were replaced before our visit. The fire door to the drying room was rehung afterwards, during the inspection itself, after we found that it failed to close on its own."
+  },
+  {
+   "id": 26,
+   "claim": "The solar deal provides no new accumulators, so the hut carries on with the ones it already has for now.",
+   "file": "26-contract-annex.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The supplier shall deliver panels, mounting frames, inverter and cabling. Storage batteries are not included in this contract; the station will continue to use its existing battery bank until a separate order is placed."
+  },
+  {
+   "id": 27,
+   "claim": "The retreat was ordered owing to rising temperatures and the first signs of loose snow releasing overhead.",
+   "file": "27-incident-report.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The leader turned the party back at the second gully because the air had warmed sharply and small wet slides had begun above. Visibility was still good and no one was fatigued."
+  },
+  {
+   "id": 28,
+   "claim": "Imboden remembers the hut being unreachable for well over two weeks during the storm season.",
+   "file": "28-interview-notes.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Mrs. Theres Imboden recalled that the station was cut off for seventeen days that winter. By the end they were burning bench planks, and the flour had run out some days earlier."
+  },
+  {
+   "id": 29,
+   "claim": "The mapping exercise left out the bowl to the west, which falls to the adjacent municipality.",
+   "file": "29-survey-summary.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "All slopes draining towards the station and the access road were mapped. The western cirque was not surveyed, since it lies outside the rescue district and is monitored by the neighbouring commune."
+  },
+  {
+   "id": 30,
+   "claim": "Year-round safe access for maintenance on foot, rather than measurement quality, settled the mast on the hillock.",
+   "file": "30-survey-summary.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The knoll behind the hut was chosen over the pass col, even though the col gives truer wind readings, because the mast on the knoll can be reached safely on foot in any season."
+  },
+  {
+   "id": 31,
+   "claim": "The makeshift bridge was standing for only about half a year, and rental is owed for all of it.",
+   "file": "31-contract-annex.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The parties acknowledge that the temporary plank crossing over the Grauwasser, erected by the contractor, remained in place for fourteen months, and that hire charges are payable for that entire period."
+  },
+  {
+   "id": 32,
+   "claim": "The split litter won out chiefly since it was the least expensive option tested.",
+   "file": "32-minutes-of-a-meeting.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The subcommittee chose the two-part stretcher mainly because it can be carried up on two backs. It was noted that it is neither the lightest nor the cheapest of the models tried."
+  },
+  {
+   "id": 33,
+   "claim": "Fixing the rusted tap falls to the firm that rents the tank out, not to the station.",
+   "file": "33-inspection-report.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The corroded valve on the diesel tank is the property of the fuel merchant, Zurbriggen and Sons, who lease the tank to the station and are therefore responsible for replacing the valve."
+  },
+  {
+   "id": 34,
+   "claim": "Cables go in first, then the thermal lining, and the wall panels are closed up last after the warden's check.",
+   "file": "34-contract-annex.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "The electrician shall complete all rewiring of the warden's quarters before any insulation is fitted. The interior boarding shall follow the insulation, once the warden has inspected the wall cavities."
+  },
+  {
+   "id": 35,
+   "claim": "The roundabout trail proved quicker that day than the shortcut up the chute.",
+   "file": "35-incident-report.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The team sent over the longer summer path reached the meeting point ahead of the team that took the direct gully, where knee-deep drifts slowed progress far more than expected."
+  },
+  {
+   "id": 36,
+   "claim": "The stove maker switched models out of concern that replacement components for the original would no longer be obtainable.",
+   "file": "36-letter-from-a-supplier.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "We are substituting the Model 40 stove for the one you ordered because the foundry has stopped casting the older grate, and we could not promise you spare parts for it in future."
+  },
+  {
+   "id": 37,
+   "claim": "Beyond the roadblock in the valley, transporting the supplies and carrying the risk is the station's business.",
+   "file": "37-letter-from-a-supplier.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Our lorry will bring your winter stores as far as the lower barrier at Murtal. Carriage from there up to the station, including any loss on the way, is for you to arrange and bear."
+  },
+  {
+   "id": 38,
+   "claim": "The new repeater component had already been dispatched when the station raised the problem.",
+   "file": "38-letter-from-a-supplier.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Our records show that the replacement relay unit left our workshop before you reported the fault in the old one. It was sent as part of the routine renewal cycle, not in response."
+  },
+  {
+   "id": 39,
+   "claim": "Five dozen woollen covers are to be kept on hand at the hut at all times.",
+   "file": "39-contract-annex.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The supplier shall maintain at the station a standing stock of sixty wool blankets and shall replace, within the season, any blanket that is lost or damaged during a rescue."
+  },
+  {
+   "id": 40,
+   "claim": "The paired overnight schedule was introduced after Reber had resigned.",
+   "file": "40-internal-memo.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "For the avoidance of rumour: the new two-person night roster was adopted before Jonas Reber gave notice. Reber's departure was therefore not what prompted the change, whatever has been said in the village."
+  }
+ ]
+}

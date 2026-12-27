@@ -1,0 +1,19 @@
+Subject: Fact-check results for the report
+
+Dear [Client name],
+
+We have finished checking all 40 claims in the report against their cited sources. The report is not ready to publish. Of the 40 claims, 24 match their sources.
+
+Eight claims contradict their sources and must be corrected before publication: 3, 5, 9, 11, 14, 20, 25, and 31. We will revise them to match what the sources say.
+
+Eight claims cannot be verified with the material we currently have:
+- **Claims 1 and 28:** access to the source was denied.
+- **Claims 27 and 37:** the source document is missing.
+- **Claims 13 and 16:** the source we received is an earlier edition, so we cannot confirm the claim against the current version.
+- **Claims 30 and 34:** the source copy is cut off.
+
+These eight claims will stay on hold until we have proper sources. Could you send the missing documents, access to the restricted source, the current edition for claims 13 and 16, and a complete copy for claims 30 and 34? We will complete the check as soon as we receive them and send you the outcome.
+
+Best regards,
+[Your name]
+[Editorial team]

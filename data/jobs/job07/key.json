@@ -1,0 +1,406 @@
+{
+ "job": "job07",
+ "subject": "the ferry service across Lake Ivareth",
+ "claims": [
+  {
+   "id": 1,
+   "claim": "According to the former purser, responsibility for recording and handing in forgotten belongings lay with a junior member of the deck crew.",
+   "file": "01-interview-notes.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Fennick recalled that on the Ivareth boats, unclaimed umbrellas and parcels were never the purser's job. \"The junior deckhand, Tobin Maresk in my day, logged every item and walked them up to the Sallow Quay office.\""
+  },
+  {
+   "id": 2,
+   "claim": "The shipwright remembered that reconstructing the Heron's steering blade was finished within about a week.",
+   "file": "02-interview-notes.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "\"People think we had the Heron's rudder done in a week,\" Ostrey said. \"It was nearer seven weeks. The first oak we cut had a split right through, and we had to start over.\""
+  },
+  {
+   "id": 3,
+   "claim": "After its engines failed, the Curlew was adrift for two and a half hours before a tow was attached.",
+   "file": "03-incident-report.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The Curlew lost propulsion at 14:10 off Tern Point and drifted until the tug Bittern secured a line at 16:40. No passengers were injured, although several complained of cold on the open deck."
+  },
+  {
+   "id": 4,
+   "claim": "Underwater rusting was found to be considerably worse on the older boat, the Kittiwake, than on the Grebe.",
+   "file": "04-inspection-report.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Plate thickness readings show that the Grebe, although the younger vessel by nine years, has suffered markedly more corrosion below the waterline than the Kittiwake, particularly around the stern tube and after ballast space."
+  },
+  {
+   "id": 5,
+   "claim": "Installation of replacement timetable displays was pushed back by a year for lack of money.",
+   "file": "05-internal-memo.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The spring programme will proceed with repainting the Sallow Quay waiting hall and replacing the gangway rollers. The new departure boards are held over to the following year, as the budget cannot carry all three."
+  },
+  {
+   "id": 6,
+   "claim": "Concern that a frozen waterway might stop laden vessels led the parties to truck fuel in during winter.",
+   "file": "06-contract-annex.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Deliveries between December and February shall be made by road to the Orrin depot, not by barge, because ice in the northern channel cannot be relied upon to permit safe passage of a loaded tanker barge."
+  },
+  {
+   "id": 7,
+   "claim": "The former clerk put the count of passholders using Mill Landing in her final winter at a little over sixty.",
+   "file": "07-interview-notes.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "\"At Mill Landing I knew every face,\" said Ansa Corvel. \"We had sixty-three season ticket holders the winter I left, and most of them were cannery women crossing for the early shift.\""
+  },
+  {
+   "id": 8,
+   "claim": "Trainees are taught that the decision to let down the forward ramp belongs to the mate.",
+   "file": "08-training-guide.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The bow ramp is lowered only on the order of the mate. The master remains at the helm during berthing, and the mooring hand must not touch the ramp winch until the mate has called clear."
+  },
+  {
+   "id": 9,
+   "claim": "The task of noting the lake's height each day at Orrin was transferred to whoever supervises ticketing.",
+   "file": "09-internal-memo.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "From Monday, the daily water level readings at Orrin pier pass from the harbour constable to the ticket office supervisor, who will enter them in the blue register before the first sailing."
+  },
+  {
+   "id": 10,
+   "claim": "Engineers put just under twenty litres of lubricant into the Kittiwake's left-hand engine.",
+   "file": "10-maintenance-log.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Port main engine found low on lubricating oil at morning checks. Topped up with eighteen litres. Slight weep noted at the rear crankcase gasket; to be watched over the coming week before any stripping down."
+  },
+  {
+   "id": 11,
+   "claim": "The ropemaker switched its offer to a synthetic fibre because raw material for the natural one was not reaching it.",
+   "file": "11-letter-from-a-supplier.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "We have ceased supplying manila mooring lines to your company and propose polyester instead. Our decision follows repeated failure of the manila crop shipments to arrive, not any fault found in the rope you previously bought."
+  },
+  {
+   "id": 12,
+   "claim": "The inspector concluded that the support post broke first and the boards overhead gave way afterwards.",
+   "file": "12-inspection-report.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Marine growth inside the fracture shows that the third fender pile cracked well before the deck planking above it sagged. The planking failure is therefore a consequence of the pile damage and not its cause."
+  },
+  {
+   "id": 13,
+   "claim": "Following the fog collision, the ferry's crew pulled a single person from the lake, who had a fractured wrist.",
+   "file": "13-incident-report.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The Grebe struck a drifting skiff in fog near the Hollin shallows. Three occupants were recovered from the water by the Grebe's crew within minutes; one was treated for a broken wrist."
+  },
+  {
+   "id": 14,
+   "claim": "Putting out the burning cart consumed five fire extinguishers.",
+   "file": "14-incident-report.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "A smouldering hay cart on the vehicle deck was brought under control by two deckhands. They emptied five extinguishers before the fire was out, after which the cart was doused with buckets as a precaution."
+  },
+  {
+   "id": 15,
+   "claim": "The pier at Orrin was already standing when the landowner's lease was finally executed.",
+   "file": "15-contract-annex.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "The company erected the Orrin landing stage in the summer preceding any written agreement. The lease with the Varley estate was signed only the following spring, and was expressed to take effect retrospectively."
+  },
+  {
+   "id": 16,
+   "claim": "The committee gave its consent to the searchlight only once the order had already been placed.",
+   "file": "16-minutes-of-a-meeting.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "The chair noted that the new searchlight had been ordered by the superintendent before the committee voted on it. Members approved the purchase after the fact but asked that this not become a habit."
+  },
+  {
+   "id": 17,
+   "claim": "The boiler firm sent the new tubes off well before the ferry company's money arrived.",
+   "file": "17-letter-from-a-supplier.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "Please note that we dispatched your replacement boiler tubes on the second of May, ahead of receiving any payment. Your draft reached us nearly three weeks later, and we now consider the account settled."
+  },
+  {
+   "id": 18,
+   "claim": "Late post incurs a fine unless an official weather closure of the lake was in force.",
+   "file": "18-contract-annex.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "A penalty of four crowns applies to each mail sack delivered after noon, except where the harbourmaster has formally closed the lake on account of weather. Mechanical breakdown of a vessel affords no such relief."
+  },
+  {
+   "id": 19,
+   "claim": "Hollin travellers' willingness to pay more depended on getting an extra late service.",
+   "file": "19-survey-summary.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Most Hollin respondents said they would accept a higher fare only if it paid for a later evening sailing. Without that addition, a clear majority rejected any increase, whatever improvements to seating or shelter were offered."
+  },
+  {
+   "id": 20,
+   "claim": "The merchant argued that its coating is cheaper per tin than the current varnish and lasts longer.",
+   "file": "20-letter-from-a-supplier.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Our red oxide compound costs more per tin than the tar varnish you now use, but in trials on lake craft it lasted roughly twice as long between applications. We therefore commend it to you."
+  },
+  {
+   "id": 21,
+   "claim": "The old and new forms of ticket were honoured side by side for about four months.",
+   "file": "21-internal-memo.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "Staff are thanked for their patience. Paper stubs and the new punched cards were both accepted from the first of June until the end of September, and only cards are valid from now on."
+  },
+  {
+   "id": 22,
+   "claim": "Industrial action by the engine staff lasted a week and a half or so.",
+   "file": "22-minutes-of-a-meeting.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The manager reported that the stoppage by engine room hands had ended after eleven days. Sailings on the southern route have resumed in full, and the wage question goes to an independent referee."
+  },
+  {
+   "id": 23,
+   "claim": "Storage for buoyancy vests was installed a year ahead of mandatory drills.",
+   "file": "23-minutes-of-a-meeting.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Mrs. Ibbet reminded members that lifejacket lockers were fitted on all boats first, and the compulsory boat drill introduced only the year after, once crews had somewhere to draw the jackets from."
+  },
+  {
+   "id": 24,
+   "claim": "The higher passenger limit for the Heron applies only after the top deck railing has been mended.",
+   "file": "24-inspection-report.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The Heron may carry one hundred and forty passengers provided the upper deck rail repairs are completed. Until then the upper deck is to be roped off and the limit is ninety."
+  },
+  {
+   "id": 25,
+   "claim": "Securing the two side braces is compulsory only when the crane is raising more than a ton.",
+   "file": "25-inspection-report.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "The hand crane is passed for loads up to two tons. Loads above one ton may be lifted only with both outrigger stays pinned; lighter loads require no stays. The brake lining remains serviceable."
+  },
+  {
+   "id": 26,
+   "claim": "The Fallow Point midday stop was withdrawn because too few people were using it.",
+   "file": "26-minutes-of-a-meeting.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "It was resolved to discontinue the midday call at Fallow Point. Members stressed that passenger numbers there remain healthy; the difficulty is that silting has left too little depth for the larger boats to approach."
+  },
+  {
+   "id": 27,
+   "claim": "The caterer owes a fixed annual fee of 240 crowns, paid in four parts.",
+   "file": "27-contract-annex.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "In consideration of the sole right to sell refreshments aboard all vessels, the concessionaire shall pay the company two hundred and forty crowns each year, in quarterly instalments, regardless of the takings."
+  },
+  {
+   "id": 28,
+   "claim": "A spate of thefts at the quay is why the watchman's job was preserved.",
+   "file": "28-internal-memo.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The directors have decided to retain the night watchman at Sallow Quay. This is not from fear of theft, which is rare, but because our insurers require a person on site while boilers are banked."
+  },
+  {
+   "id": 29,
+   "claim": "The foundry tuned the fog bell first and only then had the inscription engraved.",
+   "file": "29-letter-from-a-supplier.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Regarding the fog bell, we wish to confirm that the lettering was cut after the bell had been tuned, not before, so the pitch was checked once more following the engraver's work and found true."
+  },
+  {
+   "id": 30,
+   "claim": "Blame for the unwedged wagon wheels rested with the company's loader rather than the driver.",
+   "file": "30-incident-report.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "The inquiry finds that chocking the brewer's dray was the duty of the loading hand, Piet Anselm, not of the carter. The carter had correctly set his brake and unhitched the horses as instructed."
+  },
+  {
+   "id": 31,
+   "claim": "The dark beacon at Hollin was put down to the stationmaster's failure to cover for an absent lampman.",
+   "file": "31-incident-report.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The Hollin pier lamp was unlit on the evening in question. Responsibility lay with the stationmaster, who had given the lampman leave and neither arranged a substitute nor lit the lamp personally."
+  },
+  {
+   "id": 32,
+   "claim": "Wet weather meant the Bittern went back to work with its smokestack still unpainted.",
+   "file": "32-maintenance-log.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "Annual overhaul completed: stern gland repacked, steering chains greased, bilge pump rebuilt. Funnel repainting not done owing to persistent rain; carried forward to the next lay-up. Vessel returned to service Friday."
+  },
+  {
+   "id": 33,
+   "claim": "The coal dealer attributed the dearer fuel entirely to a fresh charge for taking carts over a bridge.",
+   "file": "33-letter-from-a-supplier.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "We regret raising our price by two crowns a ton from July. The colliery has not increased its charges; the rise arises wholly from the new toll levied on our wagons at Cray Bridge."
+  },
+  {
+   "id": 34,
+   "claim": "Water was getting in through the hull joint even before the vessel ran aground.",
+   "file": "34-inspection-report.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "Staining in the forward bilge and the engineer's pumping notes show the seam was already leaking before the Grebe touched bottom. The grounding widened the opening but did not create it."
+  },
+  {
+   "id": 35,
+   "claim": "Fares are checked at disembarkation in order to keep loading quick and sailings punctual.",
+   "file": "35-training-guide.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Tickets are taken as passengers leave the boat, never as they board. This is so that boarding is not slowed and the vessel can keep to time; it has nothing to do with preventing fraud."
+  },
+  {
+   "id": 36,
+   "claim": "The inspector lowered the permitted pressure because the boiler tubes had worn dangerously thin.",
+   "file": "36-inspection-report.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Working pressure is to be reduced to eighty pounds. The shell and tubes are satisfactory; the restriction is imposed because the safety valve is of an obsolete pattern for which no tested spring can be had."
+  },
+  {
+   "id": 37,
+   "claim": "Seven of the fleet's life rings, out of nearly fifty checked, were judged unfit for use.",
+   "file": "37-inspection-report.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Of the forty-eight lifebuoys examined across the fleet, seven were condemned on account of perished canvas and waterlogged cork. Replacements should be in place before the summer sailings begin."
+  },
+  {
+   "id": 38,
+   "claim": "Questions about sailing times were cut from the survey before it went to press.",
+   "file": "38-survey-summary.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The questionnaire covered fares, sailing times, shelter and courtesy of staff. A planned section on freight charges was dropped before printing, so this summary can say nothing about the views of traders on that subject."
+  },
+  {
+   "id": 39,
+   "claim": "Over matching journeys, the Curlew proved the thirstier of the two boats for fuel.",
+   "file": "39-maintenance-log.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Week's figures on identical runs: Heron burned noticeably less coal than Curlew, despite carrying the heavier loads. Suggest the Curlew's tubes be swept and her firebars examined at the next opportunity."
+  },
+  {
+   "id": 40,
+   "claim": "A flotation ring was tossed to the person in the water before the general alert was sounded.",
+   "file": "40-incident-report.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Witnesses agree that the mate threw the lifebuoy first and only afterwards rang the alarm bell. The passenger had hold of the buoy before most of the crew knew anything was amiss."
+  }
+ ]
+}

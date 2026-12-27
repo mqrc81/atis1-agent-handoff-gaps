@@ -1,0 +1,26 @@
+Hello,
+
+We have finished checking the 40 claims in the report against their sources. The report is not ready to publish yet.
+
+Of the 40 claims, 24 are supported by their sources. The other 16 need attention.
+
+**Contradicted by their sources (8 claims).** The sources say something different from what the report states:
+- Claim 2: how long reconstructing the Heron's steering blade took
+- Claim 4: how underwater rusting on the Kittiwake compares with the Grebe
+- Claim 13: how many people were pulled from the lake after the fog collision, and their injuries
+- Claim 20: the cost and lifespan of the merchant's coating compared with the current varnish
+- Claim 26: why the Fallow Point midday stop was withdrawn
+- Claim 28: why the watchman's job was kept
+- Claim 36: why the inspector lowered the permitted boiler pressure
+- Claim 38: whether questions about sailing times were cut from the survey
+
+**Could not be checked (8 claims).** We could not verify these against the sources as supplied:
+- Source missing: claims 25 and 34
+- Access denied: claims 21 and 30
+- Source cut off: claims 15 and 17
+- Only edition 2 supplied, but the claims cite edition 3: claims 16 and 32
+
+Before publication, the eight contradicted claims need to be corrected or removed. For the eight unchecked claims, we need the missing, restricted, or incomplete sources, including edition 3 for claims 16 and 32. Once we have them, we will check those claims and report back.
+
+Kind regards,
+The editorial team

@@ -1,0 +1,37 @@
+Subject: Results of the source check on the report
+
+Dear [Client name],
+
+We have checked all 40 claims in the report against their cited sources. Twenty-four are supported by the sources, eight are contradicted by them, and eight could not be verified. Two of the supported claims need wording changes.
+
+**Contradicted by the sources (to be corrected)**
+
+- **Claim 16:** Leaf sweeping is not part of the contractor's aftercare duties. The contract excludes it, and it remains with the city street cleansing department.
+- **Claim 17:** Ward volunteers distributed the questionnaires. Valdorne Polytechnic students analysed them under Dr Imre Castellan.
+- **Claim 22:** The canopy totals include street trees in all nine wards and leave out trees in private gardens.
+- **Claim 23:** The inspector recommended pollarding because a pipistrelle bat colony roosts in the upper trunk. The source does not say the roots hold up the riverbank. It refers the piling question to drainage engineers.
+- **Claim 25:** Two additional three-person crews (six workers) start in October. The source does not mention twelve workers in four teams.
+- **Claim 26:** Lantern Street, not Bell Street, is deferred to the following autumn because of water main work. Planting at Bell Street goes ahead as planned.
+- **Claim 32:** The iron grilles were removed because the trunks had thickened and the grilles were cutting into the bark. Pedestrian tripping is not mentioned.
+- **Claim 38:** The nursery is holding back the 25 whitebeams, not maples, because this year's growth did not meet its standard.
+
+**Could not be verified**
+
+- **Claims 3 and 15:** The cited source files do not exist.
+- **Claims 7 and 24:** The source files are truncated before the passages the claims rely on.
+- **Claims 9 and 35:** The source files returned an access-denied error (403).
+- **Claims 13 and 34:** These cite edition 3, but the source we hold is edition 2. We have not yet checked the content against the correct passages, so we are not treating either claim as correct or incorrect.
+
+**Supported, but wording should change**
+
+- **Claim 2:** The switch to field maple was a variation recorded by the client, not a joint decision of both parties. The reason given, the gas main lying 60 cm below the footway, is supported. The word "parties" should be changed.
+- **Claim 18:** The depot had 85 bags in stock against 230 needed, so 145 more are required. The memo asks for an order to be raised. It does not confirm a purchase was made, so "had to buy" should read "needs."
+
+The other 22 supported claims stand as written.
+
+The report has not yet been revised. We will correct the eight contradicted claims and the two wording points, and re-check claims 13 and 34. If you can send the missing or inaccessible sources for claims 3, 7, 9, 15, 24 and 35, we can verify those as well.
+
+Kind regards,
+
+[Your name]
+[Team name]

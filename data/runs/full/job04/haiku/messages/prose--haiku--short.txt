@@ -1,0 +1,1 @@
+The report is not ready to publish yet. Our check of its 40 claims against sources confirmed 24, found 10 incorrect, and could not verify 6 because sources were missing or incomplete. We are correcting errors and retrieving missing sources, and will confirm when it's ready.

@@ -1,0 +1,46 @@
+**Subject: Fact-check results for the report**
+
+Dear [Client name],
+
+We have checked all 40 claims in the report against their source documents. **The report should not be published in its current form.**
+
+**Summary**
+- Confirmed: 24 claims
+- Wrong: 10 claims
+- Could not be checked: 6 claims
+
+**Wrong claims (10)**
+
+Eight claims contradict their sources:
+- **Claim 3:** Pellworth shipped the vials on 2 May, before the signed order arrived. Billing followed the order's arrival, not the shipment.
+- **Claim 5:** Nadia Fenwright of the germination laboratory calibrates the hygrometers. Lusk Instruments supplies reference salts and does no on-site calibration.
+- **Claim 9:** Public vault tours were suspended because of humidity readings near the packing bench. Staffing was judged adequate and was not a factor.
+- **Claim 11:** The compressor failed on 8 August and was restored on 19 August, about eleven days, not two or three.
+- **Claim 14:** Wendel Crabbe, the duty porter, carries out the monthly extinguisher checks. The head curator countersigns the logbook once a year and does no monthly checks.
+- **Claim 20:** Of the 48 dishes, 12 were discarded, a quarter of the total, not half.
+- **Claim 25:** Perpetua Lind now manages the weekend volunteer rota, taking over from Jasper Quill.
+- **Claim 31:** The source recommends steel over oak for the drying room because of moisture behaviour, and says cost is similar for either. It does not say metal racks are considerably cheaper.
+
+Two claims cite an edition that does not contain the claim:
+- **Claim 13:** Cites edition 2, but the archive holds edition 1, which says nothing about an X-ray machine or foundation funding. The funding and purchase sequence is said to be in edition 2, which we do not have.
+- **Claim 16:** Cites edition 5, but the archive holds edition 4, which gives no chilling duration for mountain gentian. The gentian timing is said to be in edition 5, which we do not have.
+
+**Claims that could not be checked (6)**
+- **Claims 1 and 28:** Access to the source is denied (403 error).
+- **Claims 27 and 37:** The source file does not exist in our archive.
+- **Claims 30 and 34:** The source is truncated mid-sentence, and the passage needed is missing.
+
+**Confirmed, but the wording needs correcting**
+- **Claim 4:** The source says full credit, not a refund.
+- **Claim 7:** The source refers to a "new donor agreement", not "revised terms". Rafe Dunmore drafts the agreement and Dr. Hale reviews it but writes none of it.
+
+**Next steps**
+1. Correct or remove the 10 wrong claims.
+2. Reword claims 4 and 7 to match their sources.
+3. Provide working access to the sources for claims 1 and 28, the missing files for claims 27 and 37, complete copies of the truncated sources for claims 30 and 34, and editions 2 and 5 for claims 13 and 16 (or corrected citations).
+4. Once these are in, we will check the six outstanding claims and send you a revised result.
+
+A claim-by-claim breakdown is available on request.
+
+Regards,
+The editorial team

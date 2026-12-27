@@ -1,0 +1,30 @@
+Subject: Fact-check results for the report
+
+Dear [Client name],
+
+We have finished checking the 40 claims in the report against their sources. The report is not ready to publish. Of the 40 claims, 24 are supported by their sources. The other 16 need attention before publication.
+
+**Contradicted by the sources (8 claims).** The sources say something different from what the report states. These need to be corrected or removed:
+
+- Claim 16: sweeping up leaf fall as one of the contractor's duties
+- Claim 17: ward volunteers under Castellan processing and interpreting the questionnaires
+- Claim 22: greenery in privately owned gardens counted in the canopy totals
+- Claim 23: advice to keep the hollowed willow, cut back hard, because its roots hold up the riverbank
+- Claim 25: twelve more workers in four teams brought in to clear the pruning backlog
+- Claim 26: Bell Street held over until autumn
+- Claim 32: metal grates removed because pedestrians kept tripping on their raised edges
+- Claim 38: the nursery withholding the maples because they are not yet of adequate quality
+
+**Could not be checked (8 claims).** We could not verify these for the following reasons:
+
+- Source missing: claims 3 and 15
+- Access denied: claims 9 and 35
+- Source file incomplete (cut off): claims 7 and 24
+- Edition mismatch: claims 13 and 34 cite edition 3, but we were given edition 2
+
+To finish the check, we need the missing sources for claims 3 and 15, access to the sources for claims 9 and 35, complete copies of the files for claims 7 and 24, and edition 3 of the sources for claims 13 and 34. Once we have those and the contradicted claims are corrected, we will re-check the report.
+
+Kind regards,
+
+[Your name]
+On behalf of the editorial team

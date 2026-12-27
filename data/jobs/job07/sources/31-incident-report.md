@@ -1,0 +1,19 @@
+# Incident report: missed signal lamp at Hollin
+
+Incident report · Edition 4 · 2033-09
+
+This report is submitted to the Superintendent of the Lake Ivareth Ferry Service at the request of the Traffic Committee. It concerns the evening crossing of the MV Heron from Sallow Quay to Hollin, and the difficulty met on arrival at the Hollin end. It has been compiled from the master's written account, the deck book of the Heron, statements taken from two of the crew, and a conversation with a passenger who wrote to the office the following morning.
+
+The Heron left Sallow Quay at twenty minutes past six with thirty-four passengers, two bicycles, a handcart of seed potatoes consigned to a grower above Hollin, and the usual mail bag. The wind was light from the north-west. There was some haze lying on the eastern half of the lake, thickest off the reed beds, and the master, Mr. Corran Ashby, records that the Tern Rock beacon was visible to him at about the usual distance. Nothing of note occurred on the passage. The mate, Miss Ilsabet Rowe, collected a parcel fare that had been left unpaid at the quay, and the engineer reported the engine running sweetly.
+
+The Heron came abreast of Tern Rock at six fifty-two and reduced to half speed, as standing orders require on the approach to Hollin. Mr. Ashby then took the wheel himself. He states that he brought the vessel down to dead slow some two hundred yards out, sounded one long blast, and held her off while he satisfied himself of his position. Deckhand Peter Mallin was sent forward with a hand lantern and the sounding pole. He called two fathoms, then a fathom and a half. The master put the engine astern and drew the Heron back into deeper water.
+
+Miss Rowe went among the passengers to explain that there would be a short delay. By her account they took it in good part, although one gentleman with a connection to make by carrier's cart was heard to complain at length. A second blast was sounded at five minutes past seven.
+
+The Hollin pier lamp was unlit on the evening in question. Responsibility lay with the stationmaster, who had given the lampman leave and neither arranged a substitute nor lit the lamp personally.
+
+The Heron was eventually brought alongside at twenty-four minutes past seven. Mr. Ashby made the approach very slowly from the southern side, with Mallin in the bow and Miss Rowe on the quarter with a second lantern. The vessel touched the fender piles once, without force. An examination next morning found no damage to the hull, the rubbing strake or the pier timbers beyond a fresh scrape in the tar on the outermost pile. No passenger or member of the crew was hurt. The mail went up to the village twenty-five minutes behind its usual hour, and the postmistress has been informed of the reason for the delay in general terms.
+
+The gentleman with the onward connection found that the carrier had waited for him. The passenger who wrote to the office, a Mrs. Adeyne Forrest, did not ask for any return of fare. She wished it recorded that the young man in the bow kept calling the depths in a clear voice and that this had reassured her mother, who does not care for the water. I have passed this remark to Mallin.
+
+The master's conduct appears to me to have been entirely proper. He did not attempt to come in on judgement alone, he kept the lead going, and he kept his passengers informed through the mate. I recommend that his account be accepted as written. I also recommend that the sounding pole carried in the Heron, which Mallin reports is worn so that the half-fathom marks are hard to read by lantern, be repainted or replaced at the boatyard's earliest convenience, and that a spare hand lantern with a full reservoir be kept in the wheelhouse of each vessel through the autumn and winter months.

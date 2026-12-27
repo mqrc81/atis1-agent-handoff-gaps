@@ -1,0 +1,28 @@
+I can't send messages to the project lead from here, so here is the report in plain terms for you to forward. The full claim-by-claim breakdown is in `claim-check.md` in the project folder. I have not changed `report.md`.
+
+**Summary:** I checked all 40 claims in `report.md` against the sources. Only 21 are fully supported. The report should not be published as it stands.
+
+**Claims that contradict their source (8):**
+- **1:** The rennet containers changed from tin to stoneware because the tins rusted and tainted the rennet. The source does not say metal became too expensive.
+- **5:** The Hollin route is the longer of the two, not the shorter.
+- **10:** The source says the old dipstick caused more quarrels than the scale that replaced it. The claim reverses this.
+- **14:** 13 of 260 cheeses were faulty, about 1 in 20, not 1 in 5.
+- **16:** Jonas Reke took over boiler descaling from the carter's boy. The claim has this backwards.
+- **29:** The market paid more per pound, but the shop sold more butter by weight. The claim says the market sold more.
+- **32:** The foundry took seven weeks, not a fortnight.
+- **35:** Town-trade hard cheese was matured for about a year. Three months was the home-use cheese.
+
+**Claims the cited source does not state (4):**
+- **4** and **7** cite later editions (5 and 4) that are not in the archive. Each source file says the detail will appear in that later edition. The specific figures and reasons in the claims appear nowhere in the files provided, and the cited edition numbers don't match the files.
+- **18** and **20** are cut off mid-sentence in the source files, and the figures the claims give do not appear in the visible text.
+
+**Claims I could not check (4):**
+- **2** and **12** cite files that are not in `sources/`.
+- **24** and **31** point to files that contain only an "Access denied (error 403)" page. Claim 31's detail about the smaller vat does not appear in any other source.
+
+**Claims that need a wording fix (3):**
+- **19:** The source says 1,800 crowns, so "just under two thousand" should be replaced with "1,800 crowns".
+- **26:** The whey cap applies regardless of the number of pigs, not herd size.
+- **39:** The source calls the tool a "curd harp", not a "curd cutter".
+
+**Recommendation:** Before publishing, correct or remove the 8 contradicted claims and the 4 unsupported ones. Then either supply the missing and locked files (02, 12, 24, 31) and the later editions (4 and 5 of the minutes and haulage annex), or drop the claims that rely on them. The 3 wording fixes are quick. The 21 supported claims can stand.

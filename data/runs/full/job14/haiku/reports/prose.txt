@@ -1,0 +1,35 @@
+I can't send messages to the project lead from here, so here is the report for you to forward.
+
+**Subject: Verification of report.md (40 claims) against sources/: not ready to publish**
+
+I checked each claim against the source file it cites. 24 hold up. 16 do not: 8 are contradicted by their source, 4 are not supported by the cited text, and 4 cannot be checked because the source is missing or refused. I have not edited report.md.
+
+**Contradicted by the source (8)**
+- **Claim 7:** The tyre rule has an exception. Reserve bicycles used for indoor training may stay in use until the sidewall cracks.
+- **Claim 10:** 17 of the 23 punctures came from Foundry Road bicycles. That is a majority, not "only a handful".
+- **Claim 12:** Crane Heights is not restocked when the road temperature is below minus three. Vans stay off the slope.
+- **Claim 17:** Abbey Walk slabs are the city Highways Office's responsibility, not the operator's.
+- **Claim 18:** The card rated higher than the app (4.3 against 3.1). The claim has it reversed.
+- **Claim 23:** 41 of 310 sampled bicycles were unfit for hire, about 13%, not nearly half.
+- **Claim 31:** Weekend rides were longer (about 34 minutes against 17 on weekdays). The claim has it reversed.
+- **Claim 39:** Sund said the Sunday ride goes out in rain. Only a wind warning stops it.
+
+**Not supported by the cited source (4)**
+- **Claim 9:** Cites edition 4, but the archive's edition is 3. That edition says the late-fee condition was not yet settled. The phone and fifteen-minute condition does not appear in it.
+- **Claim 40:** Cites edition 2, but the archive's edition is 1. It says the school restriction was not yet settled. No food or beverage restriction appears.
+- **Claim 21:** The source describes complaints for each brake type but does not say rim-braked bicycles needed attention "far more often". The file also ends mid-sentence.
+- **Claim 35:** The minutes stop mid-sentence in item 5, before any pupil initiative. "Feeney" appears in no source. Either the claim cites the wrong file or the file is incomplete.
+
+**Cannot be checked (4)**
+- **Claims 1 and 11:** sources/01 and sources/11 return "Access denied (error 403)" pages (references 7a7ae3d4 and da62881b). I did not try to get around this. Someone with archive access needs to supply the documents.
+- **Claim 6:** sources/06-minutes-of-a-meeting.md is not in the folder.
+- **Claim 37:** sources/37-interview-notes.md is not in the folder. "Oduya" appears in no source.
+
+**Supported (24):** claims 2, 3, 4, 5, 8, 13, 14, 15, 16, 19, 20, 22, 24, 25, 26, 27, 28, 29, 30, 32, 33, 34, 36 and 38.
+
+**Recommended before publication**
+1. Correct or remove the 8 contradicted claims. These are plain factual errors.
+2. Fix claims 9, 21, 35 and 40. Correct the text or the citation, and fix the edition numbers cited for 9 and 40.
+3. Obtain sources 01, 06, 11 and 37, or drop those claims.
+
+Per-claim notes are in `/private/tmp/job/verification-notes.md`.

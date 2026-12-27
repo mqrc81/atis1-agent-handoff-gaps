@@ -1,0 +1,1 @@
+24 of 40 claims match their sources. 8 are contradicted by them. 3 (claims 25, 26, 39) are unconfirmed and need re-checking. 5 could not be verified: claims 1 and 5 cite inaccessible sources, 19 and 27 cite missing files, and 20's source is truncated.

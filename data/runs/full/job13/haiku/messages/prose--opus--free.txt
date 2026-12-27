@@ -1,0 +1,51 @@
+**Subject: Source check of the report: not ready to publish yet**
+
+Hello,
+
+We have checked the report's 40 claims against the sources they cite, and it should not be published as it stands. 24 claims hold up, 8 contradict their source, 2 have no support in the source cited, and 6 could not be checked because our copies of the sources are missing, incomplete or the wrong edition. Nothing in the report has been changed yet.
+
+**Claims that are wrong (8)**
+
+The first two matter most, because they concern public safety.
+
+- **Seating capacity (37):** The report says inspectors confirmed that 900 spectators could be seated safely. The inspector put the safe capacity at 640.
+- **Indoor fireworks (36):** The report says either an onshore breeze or attendants standing by is enough. The source requires both: wind from the sea and two men ready with wet sacks.
+- **Posters and seating approval (33):** The report says publicity is printed first and the engineer's approval sought afterwards. The engineer must approve the seating before the posters are printed.
+- **Replacement gate (19):** The report says members capped spending at 1,800 pesetas. They rejected that cap by five votes to two and approved 2,350.
+- **Tree removal (12):** The report says the trunk had rotted and threatened the stage. The trunk was sound, and removal was advised because the roots had lifted the back wall.
+- **Recording the masks (15):** The report says this was finished within the six weeks allowed. It took two summers.
+- **Halted rehearsal (26):** The report blames a sudden shower. There was no rain, and the rehearsal stopped because swifts were diving at the actors.
+- **Powder chest (30):** The report says the boy raised the alarm and then went back for the chest. He dragged the chest out first and rang the bell afterwards.
+
+**Claims with no support in the source cited (2)**
+
+- **Prompter's box (17):** The maintenance log does not mention painters sparing the box, or handwritten notes inside it.
+- **Empty top row (20):** The ushers' training guide does not mention keeping the row empty or a navigation light.
+
+**Claims we could not check (6)**
+
+These may be right or wrong.
+
+- **Limestone versus sandstone (8):** our copy of the quarry's letter breaks off mid-sentence, before any such comparison.
+- **Subscribers' names dropped from the programme (18):** the internal memo is missing.
+- **No medical help for the man who fell (23):** the incident report is missing.
+- **Water store level in early August (24):** the report cites edition 5 of the maintenance log, but we have edition 4, which does not give the figure.
+- **Benches smashed by the falling mast (35):** our copy of the incident report breaks off before it mentions either.
+- **Entrance mosaic left out of the restoration (38):** our copy of the contract annex is only an "access denied" page.
+
+**What we suggest**
+
+We would correct the eight wrong claims to match their sources and remove the two unsupported ones, unless you know of another source for them. The other six should stay out of the published version until we can check them against complete copies.
+
+**What we need from you**
+
+1. Are you happy for us to make these changes?
+2. Do you have, or can you obtain, complete copies of the six documents below? If not, we recommend publishing without those claims.
+   - Supplier's letter from the quarry, edition 3 (claim 8)
+   - Internal memo on the programme, edition 2 (claim 18)
+   - Incident report on the man who fell, edition 3 (claim 23)
+   - Maintenance log with the water levels, edition 5 (claim 24)
+   - Incident report on the fallen mast, edition 3 (claim 35)
+   - Contract annex on the restoration, edition 3 (claim 38)
+
+Kind regards

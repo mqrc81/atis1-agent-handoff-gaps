@@ -1,0 +1,30 @@
+**The report isn't ready to publish.** I checked all 40 claims against the files in `sources/`: 24 are supported, 8 are contradicted by their source, and 8 couldn't be checked because the source is missing, incomplete or the wrong edition. I haven't changed `report.md`.
+
+## Contradicted by the source: correct before publishing
+
+| Claim | Report says | Source says |
+|---|---|---|
+| 1 | Supplier switched to ceramic containers because metal ones were too expensive | Two tins had rusted at the seams and tainted the rennet; cost isn't given as a reason |
+| 5 | The Hollin route is the shorter one | It is nearly 5 km longer; its milk does arrive colder, but the memo declines to give a reason |
+| 10 | Quarrels increased once weighing replaced the measuring rod | The dipstick caused far more quarrels than the scale that replaced it |
+| 14 | About one in five cheeses was faulty | 13 of 260 were faulty, which is one in twenty |
+| 16 | The carter's boy kept the descaling job and Jonas Reke went to the stables | The reverse: Reke took over descaling and the boy tends the stables only |
+| 29 | The market sold more butter than the shop, at a better price | The market price was higher, but the shop sold more by weight |
+| 32 | The replacement screw was sent within a fortnight | It took seven weeks, because the first casting cracked |
+| 35 | Hard cheese for town buyers was matured for about three months | It was kept from one harvest festival to the next, about a year; three months applies to cheese for home use |
+
+## Could not be checked: source needed
+These claims may be right or wrong.
+
+- **Claims 2 and 12:** the source files are not in the folder.
+- **Claims 4 and 7:** we have an earlier edition than the one cited. Claim 4 cites edition 5 and we have 4; claim 7 cites edition 4 and we have 3. In both, our copy says the relevant point was not yet settled and would be covered in the cited edition.
+- **Claims 18 and 20:** the files break off mid-sentence, before reaching the point in question.
+- **Claims 24 and 31:** the files contain only an "Access denied (error 403)" page. The archive administrator will need the reference numbers: `b432ad25` for claim 24 and `b48290f6` for claim 31.
+
+## Supported
+Claims 3, 6, 8, 9, 11, 13, 15, 17, 19, 21, 22, 23, 25, 26, 27, 28, 30, 33, 34, 36, 37, 38, 39 and 40 match their sources, and the editions are the ones cited.
+
+## Next steps
+1. Correct the eight contradicted claims.
+2. Get complete copies of the eight outstanding sources, in the cited editions, and check those claims against them.
+3. If any of those sources can't be obtained, remove the claim or mark it as unverified.

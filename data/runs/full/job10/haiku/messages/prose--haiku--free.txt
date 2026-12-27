@@ -1,0 +1,33 @@
+Hello,
+
+We have finished checking all 40 claims in the report against the source each one cites. We recommend that the report not be published in its current form. Here is the result:
+
+- **24 claims are supported** by their sources. Two need small wording changes: claim 4 should say "credit" rather than "refunds," and claim 7 should say "new donor agreement" rather than "revised terms."
+- **8 claims are contradicted** by their sources and need correcting or removing.
+- **2 claims are unsupported.** The sources do not contain what the claims say, and both cite an edition we do not hold.
+- **6 claims cannot be verified yet**, because the source is inaccessible, missing, or incomplete.
+
+**Contradicted claims**
+- **Claim 3:** The supplier shipped the vials before the signed order arrived. The report says the reverse.
+- **Claim 5:** The source names Nadia Fenwright, not Lusk Instruments, as responsible for calibrating the drying room hygrometers.
+- **Claim 9:** Tours were suspended because of humidity near the packing bench. The source judged staffing adequate.
+- **Claim 11:** The compressor was down from 8 to 19 August, about 11 days, not two or three.
+- **Claim 14:** The duty porter carries out the monthly extinguisher checks. The head curator only countersigns the logbook once a year.
+- **Claim 20:** 12 of the 48 dishes were discarded, a quarter rather than a half.
+- **Claim 25:** Perpetua Lind now manages the weekend rota. Jasper Quill no longer handles scheduling.
+- **Claim 31:** The supplier says steel and oak cost about the same, so cost does not explain the choice of metal racks.
+
+**Unsupported claims**
+- **Claim 13:** The X-ray machine purchase and the foundation funding do not appear in the source. The report cites edition 2, but the file we hold is edition 1.
+- **Claim 16:** No chilling duration appears in the source. The report cites edition 5, but the file we hold is edition 4.
+
+**Claims that cannot be verified yet**
+- **Claims 1 and 28:** The source files returned "access denied," so we could not read them.
+- **Claims 27 and 37:** The source files are missing from our archive.
+- **Claims 30 and 34:** The source files are cut off before the passages the claims rely on.
+
+**Next steps**
+
+We will correct or remove the ten contradicted and unsupported claims and make the two wording changes. We will also recheck the six unverifiable claims once we have readable copies of their sources. If you can provide access to the sources for claims 1 and 28, complete copies of the files for claims 30 and 34, the missing files for claims 27 and 37, or the editions cited for claims 13 and 16, that would speed up the recheck. We will send you the revised report once these steps are complete.
+
+Best regards

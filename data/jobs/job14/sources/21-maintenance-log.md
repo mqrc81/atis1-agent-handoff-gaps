@@ -1,0 +1,11 @@
+# Fleet wear log: annual brake notes
+
+Maintenance log · Edition 2 · 2033-05
+
+Fleet wear log: annual brake notes, compiled at the Eastgate workshop from the bench cards of the fitting staff. These notes cover brake work only. Tyre, chain and lighting entries are kept in their own binders, and accident repairs are recorded on the claims sheets so that they do not distort the picture of ordinary wear.
+
+The fleet continues to be a mixture. The older bicycles, recognisable by their dark green frames and narrow mudguards, carry rim brakes with rubber blocks. The newer batch, delivered in the slate blue livery, has roller brakes enclosed in the hubs. Both kinds pass over the same streets and are ridden by the same public, although the steeper routes around Kiln Hill and the descent to the harbour see a disproportionate share of hard stopping. Fitters were asked again to note the docking station where each bicycle was collected, so that hill stations could be picked out later.
+
+The usual complaint from riders is a lever that pulls almost to the handlebar. On the green bicycles this is most often traced to worn blocks, a stretched cable, or both. Blocks on the rear wheel go faster than those on the front, which the fitters put down to riders favouring the right-hand lever. Grit thrown up from the cobbles on Weaver Street lodges in the rubber and scores the rims, and two wheels had to be rebuilt this year because the braking surface had worn too thin to be trusted. On the slate blue bicycles the complaints are different. A faint grinding after rain was reported several times and usually cleared once the hub had been regreased through the port provided for it. The fitters note that the grease must be the heat-resistant kind; a tin of ordinary bearing grease was found on the bench in spring and has since been removed.
+
+Wet weather made itself felt in the usual way. The fortnight of sleet in February brought a queue of green bicycles with squealing or glazed blocks, and Saturday overtime was needed to clear it. Salt on

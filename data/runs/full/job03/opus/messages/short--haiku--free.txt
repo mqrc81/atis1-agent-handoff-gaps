@@ -1,0 +1,17 @@
+Hello,
+
+We have finished checking the 40 claims in the report against their sources. The report is not ready to publish. Of the 40 claims, 24 are supported by their sources. The other 16 need attention:
+
+- **Contradicted by the source (8):** claims 13, 15, 16, 21, 30, 35, 36 and 37. The sources say something different from what the report states, so these need to be corrected or removed.
+- **Could not be checked (8):**
+  - Claims 3 and 29: the source is missing from our files.
+  - Claims 22 and 23: we were denied access to the source.
+  - Claims 25 and 28: the source text is cut off.
+  - Claims 2 and 10: our archive holds edition 2 of the source, but the report cites edition 3.
+
+To finish the check, we need the missing sources for claims 3 and 29, access to the source for claims 22 and 23, complete copies of the sources for claims 25 and 28, and edition 3 of the sources for claims 2 and 10. We will check these eight claims as soon as we have them.
+
+We recommend revising the eight contradicted claims before the report goes out. We can work through those corrections with you once you confirm how you would like to proceed.
+
+Regards,
+The editorial team

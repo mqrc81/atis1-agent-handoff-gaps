@@ -1,0 +1,31 @@
+To the project lead: the report is not ready to publish. I checked all 40 claims in `report.md` against the files in `sources/`. Of these, 24 hold up, 10 are wrong, and 6 cannot be checked because the source is missing, blocked or cut off. I have not edited `report.md`.
+
+**Claims that are wrong (10)**
+- **3:** The survey figures are reversed. 31% of volunteers are available for weekday daytime calls and 78% for night calls.
+- **10:** The uniform order took about 8–9 months to arrive (ordered in February, delivered late October), not about three months.
+- **14:** The advice against spraying thatch from above is in the source, but the reason is not. The source says the straw sheds water and the stream scatters embers, not that the wet straw brings down the roof timbers.
+- **15:** The source says the entry-records duty has not been settled and will be covered in edition 4. The claimed rule is not in the source.
+- **17:** The order is reversed. The Cray Wood volunteers were briefed before the parish council.
+- **21:** The front brake pads were replaced. The part still awaited is for the rear locker shutter.
+- **26:** The new concentrate costs more per drum, not less. Its benefit is that each drum makes three times as much solution.
+- **32:** Of the 18 pagers, 11 are repairable, 5 are beyond economic repair and 2 had no fault. "All but two were worth fixing" is false.
+- **35:** The source says the restriction on a repaired saw has not been settled. The claimed rule about the second saw is not in the source.
+- **38:** The order is reversed. The Ellerby changing area lets crews dress faster than Thornmoor.
+
+**Claims I could not check (6)**
+- **7 and 27:** The source files are "access denied" (403) pages, so the content is unavailable.
+- **16 and 18:** There are no files `16-*` or `18-*` in `sources/`.
+- **28 and 39:** The source files are cut off mid-sentence. The readable text of 28 does not mention withdrawal or damp air, and the readable text of 39 does not mention a high-reach vehicle. The missing endings could contain them.
+
+**Supported with minor wording differences (2)**
+- **13:** The source says "officer in charge", not "commanding officer".
+- **30:** The source says "old culvert", not "buried drain channel". The substance matches.
+
+The other 22 claims match their sources.
+
+**Suggested next steps**
+1. Correct or remove the 10 wrong claims before publication.
+2. Find the missing or blocked sources (07, 16, 18, 27) and restore the complete text of 28 and 39, then recheck claims 7, 16, 18, 27, 28 and 39.
+3. Recheck 15 and 35 against the edition 4 documents, if those exist.
+
+The full breakdown is in `/private/tmp/job/verification-notes.md`. Tell me how you want the findings formatted for the report, and I will prepare it.

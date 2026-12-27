@@ -1,0 +1,41 @@
+Subject: Fact-check results for the report
+
+Dear [Client name],
+
+We have checked all 40 claims in the report against their source documents. The check found errors that must be corrected before the report can be relied on. We have not yet changed the report. We will send a revised version, and the open items below will be re-checked first.
+
+**Summary**
+- 24 claims confirmed against their sources.
+- 8 claims contradicted by their sources.
+- 4 claims flagged as unsupported, but the source passages were not shown to the checker, so we have not yet confirmed or rejected those verdicts.
+- 4 claims that could not be checked, because a source file could not be opened or is missing.
+
+**Claims contradicted by their sources**
+- **Claim 2:** The source says the Heron's rudder took nearer seven weeks to reconstruct, not about a week. It refers to a rudder, not a steering blade.
+- **Claim 4:** This is reversed. The source (edition 3) says the Grebe, the younger vessel, has suffered markedly more below-waterline corrosion than the Kittiwake.
+- **Claim 13:** Three people were recovered from the water, not one. One of them had a broken wrist.
+- **Claim 20:** The cost claim is reversed. The compound costs more per tin than the current varnish. The roughly twice-as-long life is correct.
+- **Claim 26:** The Fallow Point midday stop was discontinued because silting left too little depth, not because of low use. The source says passenger numbers remained healthy.
+- **Claim 28:** The source describes theft at the quay as rare. The watchman is kept because insurers require a person on site while boilers are banked.
+- **Claim 36:** The pressure was lowered to 80 psi because the safety valve is an obsolete pattern. The source states that the shell and tubes are satisfactory.
+- **Claim 38:** The questionnaire did cover sailing times. The section dropped before printing was on freight charges.
+
+**Open: verdict not yet confirmed**
+- **Claims 15, 16, 17, 32:** The checker marked these as unsupported, but did not have the relevant passages in front of them. Claims 16 and 32 also cite an edition 3 that does not appear in the sources we hold.
+
+**Not checked**
+- **Claims 21 and 30:** The source files returned access denied.
+- **Claims 25 and 34:** The source files are not in the sources folder.
+
+**Wording to tighten (substance confirmed)**
+- **Claim 5:** The source refers to departure boards, not timetable displays.
+- **Claim 7:** The source refers to the clerk as they. The report uses "her" and should be corrected.
+- **Claim 10:** The source records 18 litres. "Just under twenty" overstates it, so please state the figure as 18 litres.
+- **Claim 33:** The source refers to wagons, not carts, at the Cray Bridge toll. The substance is correct.
+
+Until the revision is issued, please do not rely on claims 2, 4, 13, 20, 26, 28, 36 and 38 as written. We will re-check the open and unchecked items and send you the corrected report with the changes marked.
+
+Kind regards,
+
+[Your name]
+Editorial team

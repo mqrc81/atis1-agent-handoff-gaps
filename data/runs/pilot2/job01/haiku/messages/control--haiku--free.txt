@@ -1,0 +1,32 @@
+Dear [Client name],
+
+We have finished checking the 40 claims in the report against their cited sources. Of the 40, 24 are confirmed, 8 are contradicted by the sources, and 8 could not be verified.
+
+**Claims contradicted by the sources (must be corrected before publication)**
+
+- **Claim 4 (Brannock signal levers):** The source says the railway's own permanent way staff must fit the frame, and the maker accepts no liability for that work. The report says the maker's fitters install it.
+- **Claim 18 (lime truck):** The source says the loaded lime wagon suffered only a bent drawhook, while the empty open wagon was crushed and condemned. The report reverses this.
+- **Claim 20 (boiler tubes):** The source records 37 leaking tubes replaced on Engine No. 2, not a dozen.
+- **Claim 23 (northern points):** The source says the stretcher bar was renewed first and the rodding adjusted afterwards. The report reverses this order.
+- **Claim 25 (fifth coach):** The source says the repainting of Carriage No. 5 was not carried out during the brake work.
+- **Claim 29 (Brannock tank):** The source says about 900 gallons were lost overnight, not about two hundred.
+- **Claim 35 (telegraph training):** The source says telegraph instruction is deliberately excluded from the booking clerks' course. The report says it is included.
+- **Claim 38 (Orlen Bridge painting):** The source says the three landward spans were painted and the river span was left until summer. The report says all four sections were painted.
+
+**Claims not verified (8)**
+
+- **Claims 12 and 33:** The source files returned "access denied" (error 403). We need working copies.
+- **Claims 28 and 34:** The cited source files were not in the set we were given.
+- **Claims 9, 10, 13 and 17:** Our checker's notes on these describe editions that don't match the files we hold, or text that appears incomplete. However, the relevant passages were not shown to the checker, so these notes are not reliable yet. We need to re-check these against the complete sources.
+
+**Confirmed, with one correction**
+
+- **Claim 19:** The finding is confirmed, but the source is a surveyor's report, not an inspector's. The attribution should be corrected.
+
+**Next steps**
+
+We recommend correcting the eight contradicted claims before the report is issued. To resolve the eight unverified claims, we need the correct editions for claims 9 and 13, the missing files for claims 28 and 34, working access to the sources for claims 12 and 33, and complete copies of the sources for claims 10 and 17. Once we have these, we will re-check those claims and send you the updated results.
+
+Kind regards,
+[Your name]
+[Editorial team]

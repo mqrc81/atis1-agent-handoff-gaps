@@ -1,0 +1,38 @@
+Subject: Fact-check results for the report
+
+Dear [Client name],
+
+We have checked all 40 claims in the report against their sources. The report should not be published in its current form. 21 claims are fully supported. The other 19 need correction, verification, or a wording change.
+
+**Claims the sources contradict (8): 1, 5, 10, 14, 16, 29, 32, 35**
+- **1:** The rennet containers changed from tin to stoneware because the tins rusted and tainted the rennet, not because metal had become too expensive.
+- **5:** The Hollin route is the longer of the two, not the shorter.
+- **10:** The old dipstick caused more quarrels than the scale that replaced it, not the reverse.
+- **14:** 13 of 260 cheeses were faulty, about 1 in 20, not 1 in 5.
+- **16:** Jonas Reke took over boiler descaling from the carter's boy, not the other way round.
+- **29:** The market paid more per pound, but the shop sold more butter by weight.
+- **32:** The foundry took seven weeks to send the replacement screw, not a fortnight.
+- **35:** Hard cheese for town buyers was matured for about a year. Three months applied to cheese for home use.
+
+**Claims the cited sources do not support (4): 4, 7, 18, 20**
+- **4 and 7** cite later editions that are not in our archive, and the edition numbers cited don't match the files we hold. The specific figures and reasons in these claims do not appear in the files we have.
+- **18 and 20** are cut off mid-sentence in the source text, and the figures in the claims do not appear in the visible text.
+
+**Claims we could not check (4): 2, 12, 24, 31**
+- **2 and 12** cite files that are not in our archive.
+- **24 and 31** cite files that we could only open as "access denied" pages. The detail in claim 31 about the smaller vat appears in no other source.
+
+**Wording fixes (3): 19, 26, 39**
+- **19:** The source says 1,800 crowns, so the report should say "1,800 crowns" rather than "just under two thousand".
+- **26:** The whey cap depends on the number of pigs, not herd size.
+- **39:** The source calls the tool a "curd harp", not a "curd cutter".
+
+**Next steps**
+1. Correct or remove the 12 claims flagged as contradicted or unsupported (8 and 4).
+2. Make the 3 wording fixes.
+3. Resolve the 4 unchecked claims. This needs the missing files for claims 2, 12, 24 and 31, and the later editions behind claims 4 and 7. If those cannot be obtained, we will drop the affected claims.
+
+Once these are done, we will send you a corrected version for approval. Could you tell us whether you can provide the missing sources, or whether you would prefer that we drop the claims that depend on them?
+
+Kind regards,
+[Name]

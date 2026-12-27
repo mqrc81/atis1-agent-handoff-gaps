@@ -1,0 +1,1 @@
+Do not publish report.md yet. Of 40 claims, 24 match their sources. 8 are contradicted (3, 5, 9, 11, 14, 20, 25, 31), 2 lack support (13, 16), and 6 cannot be checked (1, 27, 28, 30, 34, 37): sources are denied, missing or truncated. Details: verification-results.md.

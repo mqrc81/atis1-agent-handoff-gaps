@@ -1,0 +1,49 @@
+**Subject: Fact-check result for the report: not ready to publish yet**
+
+Hello,
+
+We have checked all 40 claims in the report against their sources. The report is not ready to publish. Of the 40 claims:
+
+- **24 are confirmed** by their sources.
+- **8 contradict their sources** and need correcting.
+- **8 could not be checked** because the source was missing, unreadable, or in the wrong edition.
+
+**Claims to correct**
+
+| Claim | Report says | Source says |
+|---|---|---|
+| 4 | The maker's fitters were to install the new signal levers at Brannock. | The maker's price covers manufacture and carriage of the lever frame only. Fixing it in the Brannock cabin and connecting the rodding was for the railway's own permanent way staff. |
+| 18 | The lime truck came off much worse than the unladen one. | The reverse is true. The loaded lime wagon had only a bent drawhook. The empty open wagon was crushed against the stop block and condemned. |
+| 20 | Fitters renewed a dozen defective boiler tubes on the second locomotive. | Thirty-seven leaking tubes were replaced on Engine No. 2. |
+| 23 | At the northern points, the rodding was reset before the new stretcher bar was put in. | The order is reversed. The stretcher bar was renewed first, and the rodding was adjusted afterwards. |
+| 25 | The fifth coach was repainted during the same visit its brakes were attended to. | New brake blocks were fitted, but the repainting was postponed because the shed was too damp, until the weather improved. |
+| 29 | Roughly two hundred gallons drained from the Brannock tank overnight. | The log records a loss of about 900 gallons. The leaking seam is correct. |
+| 35 | Telegraph operation was taught on the initial clerks' course. | The course covers tickets, cash and parcels. Telegraph instruction is deliberately excluded and given separately once clerks are posted to a station. |
+| 38 | All four sections of Orlen Bridge, including the river span, were painted. | Only the three landward spans were scraped and painted. The river span was left until summer because the water was too high to sling staging safely. |
+
+**Claims we could not check**
+
+- **9:** Cites edition 5, but we hold edition 4. That edition says the reason for the practice will be covered in edition 5. We need edition 5.
+- **13:** Cites edition 3, but we hold edition 2. That edition says the relative earnings will be covered in edition 3. We need edition 3.
+- **10:** Our copy breaks off mid-sentence in the goods yard section and never reaches the waiting room. We need a complete copy.
+- **17:** Our copy breaks off before describing the fire, so no duration is given. We need a complete copy.
+- **12:** The file is an "Access denied (error 403)" page from the archive, reference 188e1171. We need the document itself.
+- **33:** The file is an "Access denied (error 403)" page from the archive, reference 2911b072. We need the document itself.
+- **28:** The cited file (sources/28-incident-report.md) is missing from the sources folder.
+- **34:** The cited file (sources/34-incident-report.md) is missing from the sources folder.
+
+For these eight claims, the source passages were never actually displayed to our checker, so they have not been verified at all.
+
+**Next steps**
+
+We will make the eight corrections above in the next draft. The 24 confirmed claims stand as they are.
+
+To finish the check, please either:
+
+1. Send the eight documents above, complete and in the cited editions, or
+2. Tell us to remove the claims that depend on them.
+
+Please let us know which you prefer. Until the eight unverified claims are resolved, we recommend holding publication.
+
+Kind regards,
+The editorial team

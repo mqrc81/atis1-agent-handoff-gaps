@@ -1,0 +1,406 @@
+{
+ "job": "job13",
+ "subject": "the open-air theatre in Castell Roig de Mar",
+ "claims": [
+  {
+   "id": 1,
+   "claim": "The timber merchant undertook to provide a little over 180 chestnut boards for the tiers, plus twelve extras free of cost.",
+   "file": "01-letter-from-a-supplier.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "We confirm that our cart will bring 184 chestnut planks for the seating tiers, each cut to two metres, and a further dozen spare planks at no charge to cover splitting during fitting."
+  },
+  {
+   "id": 2,
+   "claim": "Although built more recently, the wall on the east has deteriorated more badly than its western counterpart.",
+   "file": "02-inspection-report.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The eastern retaining wall shows noticeably wider cracking than the western one, despite being some thirty years younger. We measured gaps of up to 11 millimetres on the east side and barely 3 on the west."
+  },
+  {
+   "id": 3,
+   "claim": "Once two failed tries were behind them, the team needed just over a week of June evenings to gather the sound measurements.",
+   "file": "03-survey-summary.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Acoustic readings were taken at all seating positions over nine consecutive evenings in June, after two earlier attempts had been abandoned because of the cicadas. Analysis of the recordings followed during the autumn."
+  },
+  {
+   "id": 4,
+   "claim": "Old-quarter inhabitants enjoy free entry to the top rows, but this privilege lapses during the sea festival.",
+   "file": "04-survey-summary.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Residents of the old quarter are admitted to the upper tier without charge, except on the three nights of the Festa de la Mar, when every seat must be bought, including by those living beside the theatre."
+  },
+  {
+   "id": 5,
+   "claim": "The lamp makers held back production of the glass until they had heard that the metal supports were installed.",
+   "file": "05-letter-from-a-supplier.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "As agreed, we sent the iron brackets first so your mason could fix them, and only once he had written to confirm this did we fire the glass shades and pack the lamps for shipment."
+  },
+  {
+   "id": 6,
+   "claim": "February's work on the deck left the trapdoor's hinges for spring because new pins were still awaited.",
+   "file": "06-maintenance-log.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Replaced rotten boards at stage left and re-oiled the whole deck. The trapdoor hinges were not touched, as the replacement pins had not arrived; this is carried over to April."
+  },
+  {
+   "id": 7,
+   "claim": "Storm evacuation is absent from the ushers' handbook and is instead learned in person ahead of their debut duty.",
+   "file": "07-training-guide.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "This guide covers seating, tickets and calming late arrivals. It deliberately says nothing about evacuation in a storm, which is taught separately on the terraces by the house manager before your first shift."
+  },
+  {
+   "id": 8,
+   "claim": "The quarry advised that limestone, though dearer, is the harder-wearing and safer option underfoot compared with sandstone.",
+   "file": "08-letter-from-a-supplier.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "You ask which stone to choose for the steps. Our grey limestone costs about a fifth more than the ochre sandstone, but it wears far more slowly and does not become slippery when damp."
+  },
+  {
+   "id": 9,
+   "claim": "Clearing rubbish among the seats after shows falls to the refreshment vendor rather than to the town's cleaning crew.",
+   "file": "09-contract-annex.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The concession holder shall collect all cups, wrappers and bottles from the seating tiers before midnight following each performance. The municipality's sweepers remain responsible only for the square outside the entrance gate."
+  },
+  {
+   "id": 10,
+   "claim": "Weekly unblocking of the pit drain was handed to the watchman, taking it off the gardener's list.",
+   "file": "10-maintenance-log.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Grating under the orchestra pit found choked with pine needles again. Agreed that Oriol, the night watchman, will clear it every Monday from now on; the gardener is relieved of this task."
+  },
+  {
+   "id": 11,
+   "claim": "A touring troupe forfeits fifty per cent of its security payment if it attaches painted sets straight onto the arch.",
+   "file": "11-contract-annex.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The deposit is returned in full to the visiting company unless painted scenery has been fixed directly to the stone arch, in which case the theatre retains half to pay for cleaning."
+  },
+  {
+   "id": 12,
+   "claim": "Removal of the tree was advised because its trunk had rotted and threatened to fall onto the stage.",
+   "file": "12-inspection-report.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "We recommend felling the cypress behind the stage. The trunk itself is sound, but its roots have lifted two courses of the back wall, and pruning the crown would do nothing to stop this."
+  },
+  {
+   "id": 13,
+   "claim": "According to the painter, the harbour scene occupied their mornings for roughly four months, from late winter to midsummer.",
+   "file": "13-interview-notes.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "People think I painted the harbour backdrop in a week. It took me from the first days of Lent until the eve of Sant Joan, working mornings only, because by noon the paint dried too fast."
+  },
+  {
+   "id": 14,
+   "claim": "Responsibility for looking after a stray youngster until relatives arrive rests with whoever is selling admission at the booth.",
+   "file": "14-training-guide.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Should a child be found without their family, take them to the ticket clerk, who has charge of them until they are collected. Do not leave them with a programme seller, and do not search the tiers with them yourself."
+  },
+  {
+   "id": 15,
+   "claim": "Documenting the proscenium masks was finished within the six weeks originally set aside for it.",
+   "file": "15-survey-summary.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Recording the forty-two carved masks above the proscenium took Mireia Bosch and one assistant the whole of two summers, far beyond the six weeks first allowed, largely because scaffolding could only go up between performances."
+  },
+  {
+   "id": 16,
+   "claim": "The proposed cotton cover is far lighter than the old linen one but can be expected to wear out sooner.",
+   "file": "16-letter-from-a-supplier.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The linen awning you had before weighed nearly twice as much as the cotton we now propose. The cotton will be easier to haul, though we admit it will not last as many seasons."
+  },
+  {
+   "id": 17,
+   "claim": "Painters spared the prompter's box in order to preserve handwritten notes surviving inside it.",
+   "file": "17-maintenance-log.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "Dressing rooms, ticket booth and entrance passage whitewashed. The prompter's box was left as it is, at Senyora Riera's request, so that the old pencilled cues on its walls are not lost."
+  },
+  {
+   "id": 18,
+   "claim": "The names of subscribers were removed from this season's programme to save space, while the adverts were retained.",
+   "file": "18-internal-memo.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "To keep the booklet to sixteen pages, we have cut the list of subscribers this year. The history of the theatre and all the advertisements stay, since the latter pay for the printing."
+  },
+  {
+   "id": 19,
+   "claim": "By five votes to two, members capped spending on the replacement gate at 1,800 pesetas.",
+   "file": "19-minutes-of-a-meeting.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The committee approved 2,350 pesetas for a new iron gate, rejecting the treasurer's proposal to limit spending to 1,800. Five members voted in favour and two against."
+  },
+  {
+   "id": 20,
+   "claim": "Stewards leave the topmost row unoccupied so that spectators do not obscure a navigation light used by fishermen.",
+   "file": "20-training-guide.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "Keep the last row of the upper tier empty. The stone there is safe to sit on, but anyone seated so high blocks the lamp that guides fishing boats into the harbour at night."
+  },
+  {
+   "id": 21,
+   "claim": "Players are paid in full for a rained-off night only if the opening music had started before it was called off.",
+   "file": "21-contract-annex.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Should a performance be cancelled for rain, musicians receive no fee, unless the overture has already begun, in which event each player is paid the full amount for the evening."
+  },
+  {
+   "id": 22,
+   "claim": "Painting of the frame came only after the returned bell was back in place and had been tried out.",
+   "file": "22-maintenance-log.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Took down the interval bell, sent it to the foundry, and while it was away replaced the oak yoke. The frame was painted last, after the bell had been rehung and tested."
+  },
+  {
+   "id": 23,
+   "claim": "Medical help was not summoned for the man who fell, since he himself declined it.",
+   "file": "23-incident-report.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "The injured man was given water and walked home with his daughter. No doctor was called, because he refused one twice, and the broken handrail was roped off the same night."
+  },
+  {
+   "id": 24,
+   "claim": "By early August the theatre's water store had fallen to less than a quarter of its early-summer level.",
+   "file": "24-maintenance-log.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "Sounded the cistern on 2 August: only 14 barrels left, against 60 at the start of June. Ordered the water cart twice weekly and stopped the sprinkling of the gravel before shows."
+  },
+  {
+   "id": 25,
+   "claim": "After doors open, money is returned only if a substitute takes the star singing role and the request comes before the performance gets under way.",
+   "file": "25-internal-memo.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "No refunds are to be given once the gates have opened. The sole exception is when the advertised lead singer is replaced, in which case any ticket holder who asks before the first act gets their money back."
+  },
+  {
+   "id": 26,
+   "claim": "The run-through was broken off because a sudden shower made the stage unsafe for the cast.",
+   "file": "26-incident-report.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Director Pau Mestres halted the rehearsal at nine. There was no rain and nobody was hurt, but swifts nesting in the arch had begun diving at the actors whenever the drum sounded."
+  },
+  {
+   "id": 27,
+   "claim": "The later start was chosen chiefly to suit spectators whose jobs at the fish market kept them until nine.",
+   "file": "27-survey-summary.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The board moved the curtain from eight to half past nine. Heat was often mentioned, but the deciding point was that most respondents worked in the fish auction, which does not close until nine."
+  },
+  {
+   "id": 28,
+   "claim": "With help from the nuns, the pageant cloaks were ready in under a fortnight, much faster than predicted.",
+   "file": "28-interview-notes.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "For the Moorish pageant we had to sew thirty cloaks. My mother said it would take all winter, but with the convent sisters helping we finished in eleven days and then had nothing to do."
+  },
+  {
+   "id": 29,
+   "claim": "Fees for foreign vocalists do not appear in the manager's books, as he paid them privately.",
+   "file": "29-interview-notes.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "My father wrote down every ticket and candle, but he never entered what he paid the singers from abroad. He settled with them in cash from his own pocket and said it was nobody's business."
+  },
+  {
+   "id": 30,
+   "claim": "The youngster sounded the alarm before going back to carry out the chest of powder.",
+   "file": "30-incident-report.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The boy smelled smoke and first ran to drag the powder chest outside. Only then did he ring the bell, and the neighbours arrived with buckets after the straw figures were already ablaze."
+  },
+  {
+   "id": 31,
+   "claim": "Youngsters could watch without paying only if they had first fetched water for the performers.",
+   "file": "31-interview-notes.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Children sat free on the steps, provided they had carried a jug of water up from the fountain for the players. No jug, no step, and I did not care whose grandson it was."
+  },
+  {
+   "id": 32,
+   "claim": "Beginners are not taught to work the flying apparatus until they return for another year.",
+   "file": "32-training-guide.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "In your first season you will learn the curtain, the wind drum and the thunder sheet. Instruction on the flying harness is postponed until your second summer, however capable you may seem."
+  },
+  {
+   "id": 33,
+   "claim": "Publicity is to be printed first, with the engineer's approval of the seating sought afterwards.",
+   "file": "33-internal-memo.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "This year the engineer must pass the terraces before we print any posters. Last spring we did it the other way round and had to paste cancellation slips over four hundred of them."
+  },
+  {
+   "id": 34,
+   "claim": "Alterations to the authoritative script are the exclusive right of the schoolteacher, who holds on to it.",
+   "file": "34-training-guide.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The assistant hands out scripts and collects them after each rehearsal, but the master copy stays with the schoolteacher, Senyor Dalmau, who alone may write cuts or changes into it."
+  },
+  {
+   "id": 35,
+   "claim": "Seven seats' worth of benches were smashed when the mast came down, and a further couple suffered only superficial marks.",
+   "file": "35-incident-report.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "The gale tore the awning from its western mast, which fell across the middle tier and broke seven benches. Two others were scratched but remain usable. Nobody was in the theatre at the time."
+  },
+  {
+   "id": 36,
+   "claim": "Pyrotechnics are allowed inside whenever either an onshore breeze blows or attendants stand by.",
+   "file": "36-incident-report.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The company was reminded that fireworks are forbidden within the walls unless the wind is from the sea and two men stand ready with wet sacks. Neither condition was met on Saturday."
+  },
+  {
+   "id": 37,
+   "claim": "Inspectors confirmed that the theatre could safely seat the nine hundred spectators publicised the previous season.",
+   "file": "37-inspection-report.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "In its present state the theatre may safely hold 640 spectators, not the 900 advertised last season. The reduction applies until the middle tier has been repaired and examined again."
+  },
+  {
+   "id": 38,
+   "claim": "The agreed restoration does not cover the entrance mosaic, which awaits its own tender once money is available.",
+   "file": "38-contract-annex.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "The contractor shall restore the arch, both side towers and the stair. Repair of the mosaic floor in the entrance is expressly excluded and will be tendered separately when funds allow."
+  },
+  {
+   "id": 39,
+   "claim": "Fitting new ropes to the awning occupied the best part of two weeks.",
+   "file": "39-maintenance-log.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Began renewing the awning ropes on Monday 6 May and tied off the last one on Friday the 17th. No work on the Sunday; half a day lost on Wednesday to strong wind."
+  },
+  {
+   "id": 40,
+   "claim": "Operettas attracted more people, yet comedies earned the higher revenue.",
+   "file": "40-minutes-of-a-meeting.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The treasurer reported that the comedies brought in more money this summer than the operettas, although the operettas drew larger crowds, many of them on the cheap benches sold at half price."
+  }
+ ]
+}

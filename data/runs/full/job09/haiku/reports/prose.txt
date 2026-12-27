@@ -1,0 +1,33 @@
+Of the 40 claims in `report.md`, 24 check out against their sources, 10 do not, and 6 cannot be verified. The report should not be published as it stands. I have not edited `report.md`. The per-claim verdicts are saved in `/tmp/claude-501/claim-check.md`.
+
+**Claims that are wrong (10)**
+
+- **13:** Cites edition 3, but the file is edition 2. It contains no ginkgo or birch comparison; it says the species comparison is deferred to edition 3.
+- **16:** The contract annex says removal of fallen leaves is expressly excluded from the contractor's duties and stays with street cleansing.
+- **17:** Reverses the roles. Ward volunteers distributed the questionnaires. Polytechnic students analysed them under Dr Castellan.
+- **22:** The canopy totals exclude private gardens, which the claim says were included.
+- **23:** The recommendation to pollard the willow is based on a pipistrelle bat roost. The report does not say the roots hold up the bank.
+- **25:** Two three-person crews (six workers), not twelve workers in four teams.
+- **26:** Bell Street goes ahead as planned. Lantern Street is the one deferred.
+- **32:** The iron grilles were removed because the trunks had thickened and the grilles were cutting into the bark, not because pedestrians tripped on them.
+- **34:** Cites edition 3, but the file is edition 2. Edition 2 says the condition for halting pruning was not settled, and there is no 40 km/h figure.
+- **38:** The nursery is holding back whitebeams, not maples.
+
+**Claims that cannot be verified (6)**
+
+- **3 and 15:** The cited files, `sources/03-…` and `sources/15-…`, do not exist.
+- **9 and 35:** The cited files are "Access denied (403)" pages, so there is nothing to check against.
+- **7 and 24:** The source files end before the relevant content. Source 07 stops in the Saltmarsh section, before Kiln Hill and Abbotsgate. Source 24 stops at clause 7, before the clause about pavement heave.
+
+**Claims that check out with small caveats (2 and 18)**
+
+- **2:** The change to field maple was a client-recorded variation under clause C.7, not something the parties agreed jointly.
+- **18:** The memo asks for an order of 145 bags to be raised. It does not confirm that the purchase was made.
+
+The other 24 claims match their sources, including edition numbers.
+
+**Suggested next steps**
+
+1. Correct or remove the 10 wrong claims. Each one has a specific fix above.
+2. Locate the missing and blocked sources (03, 09, 15, 35), and a complete copy of 07 and 24. Until then, claims 3, 7, 9, 15, 24 and 35 stay unverified.
+3. Re-run the check after the fixes.

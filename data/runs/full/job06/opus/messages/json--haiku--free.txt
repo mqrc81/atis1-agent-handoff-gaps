@@ -1,0 +1,38 @@
+**Subject: Fact-check result for the report: not yet ready to publish**
+
+Hello,
+
+We have finished checking the 40 claims in the report against their sources. The report is not ready to publish. Of the 40 claims, 24 are confirmed, 8 are wrong and need correcting, and 8 could not be checked.
+
+**Claims that are wrong**
+
+- **Claim 12:** Opening was not delayed because underground lighting would not be ready. It moved from Easter to late May because the county will not finish widening the access lane until May, and coaches cannot pass the chapel corner until then.
+- **Claim 15:** Drainage works exceeded their allocation by £18,600, not nearly £8,000.
+- **Claim 23:** Monthly generator testing is the duty of the site engineer, Perrin Holt. The outside electrical contractor maintains only the underground circuits.
+- **Claim 28:** Only the lower adit loop was closed, because the slab came from a local joint with no connection to the roof elsewhere. The closure was not chosen to avoid refunds. Visitors with afternoon bookings were offered refunds.
+- **Claim 31:** The source says the rock is sound enough to take mesh. The inspector advised against netting the wall because it would hide the quarrymen's chalk tallies, which have historical value.
+- **Claim 32:** The limit is fifteen visitors per guide. A group may rise to twenty only when a second trained person walks at the rear with a radio. The source has no quiet-period exception.
+- **Claim 34:** Planning consent was applied for in January 2023 and granted in July 2025, about two and a half years later, not about six months.
+- **Claim 38:** The names of the 1894 dead are withheld at the request of descendants living in the village. The source expressly says this is not because the records are uncertain.
+
+**Claims confirmed, but the wording needs tightening**
+
+- **Claim 17:** The source attributes approval of daily opening to most residents of Upper Karsholt, not villagers generally.
+- **Claim 29:** The source calls the wall "leaning," not "bulging." It also says the land is leased from Gorse Farm.
+- **Claim 30:** The source describes a majority of former quarry families, not all of them. Support falls below a fifth if only a discount is offered.
+- **Claim 33:** The source also limits the warranty to two years.
+
+**Claims not checked**
+
+- **Claims 1 and 5:** The source files returned "Access denied (error 403)" pages (references e9b65f2e and b78cc89b), not the documents.
+- **Claims 19 and 27:** The cited files are missing from the sources folder.
+- **Claims 20 and 25:** The source files are cut off mid-sentence before the relevant passages. The surviving text of the file for claim 25 contains no recommendation of a different wood.
+- **Claims 26 and 39:** These cite edition 3, but we hold edition 2, which says the matter will be covered in edition 3.
+
+**What we need from you**
+
+Please send complete copies of the sources for claims 1, 5, 19, 20, 25 and 27, and edition 3 of the sources for claims 26 and 39. If any of these cannot be supplied, we can remove the affected claims instead. We recommend correcting claims 23 and 32 first, since they concern visitor safety duties and group limits. We also recommend holding publication until the eight wrong claims are corrected and the eight unchecked claims are resolved.
+
+Kind regards,
+
+The editorial team

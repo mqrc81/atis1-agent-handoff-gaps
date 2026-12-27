@@ -1,0 +1,1 @@
+The report isn't ready to publish. Of 40 claims, 24 match their sources. Eight are wrong: 3, 8, 18, 23, 32, 36, 37, 40. Eight couldn't be checked because the cited source was missing, inaccessible or incomplete: 7, 9, 16, 17, 22, 26, 28, 30.

@@ -1,0 +1,34 @@
+**Subject: Result of the source check on your report**
+
+We checked the report's 40 claims against their cited sources. 24 match, 10 do not, and 6 could not be verified. The report has not been changed yet, so please don't rely on the 16 claims below for now.
+
+**Claims that do not match their sources**
+
+- **13:** Ginkgo saplings proved considerably hardier than silver birch on shared streets over their first three years.
+- **16:** Sweeping up leaf fall is one of the contractor's duties.
+- **17:** Ward volunteers overseen by Castellan processed and interpreted the completed questionnaires.
+- **22:** Greenery in private gardens was counted in the canopy totals.
+- **23:** The inspector advised keeping the hollowed willow, cut back hard, because its roots were holding up the riverbank.
+- **25:** Twelve more workers, in four teams, are being brought in to clear the outstanding pruning.
+- **26:** Bell Street has been held over until autumn while work on the water pipes continues.
+- **32:** The metal grates were taken out because pedestrians kept tripping on their raised edges.
+- **34:** The foreman stops all climbing work when gusts exceed 40 km/h, even if that means falling behind.
+- **38:** The nursery is withholding the maples because they are not yet of adequate quality.
+
+**Claims we could not verify**
+
+These may be right or wrong; we could not check them against the full source.
+
+- The cited source file is missing:
+  - **3:** The Ellerby Road depot is responsible for watering young trees for two summers after planting, with residents' groups only flagging problems.
+  - **15:** Planting closer than four metres to an entrance requires the frontage holder's written consent and a slim, columnar type of tree.
+- We were denied access to the source:
+  - **9:** Radar checks on the roots of the Cathedral Walk limes took ten working days.
+  - **35:** Tallying all the city's roadside trees took roughly eight months.
+- The source was cut off:
+  - **7:** Surveyors covered Kiln Hill after Saltmarsh and before Abbotsgate.
+  - **24:** The municipal roads department pays when roots heave up the pavement, even for the contractor's own plantings.
+
+The 10 mismatched claims need to be corrected or removed. The other 6 should be confirmed against complete sources, or else removed or clearly marked as unverified.
+
+If you have complete copies of the sources for claims 3, 7, 9, 15, 24 and 35, or can arrange access to them, please send them to us so that we can finish the check.

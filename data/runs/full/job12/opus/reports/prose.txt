@@ -1,0 +1,36 @@
+**The report isn't ready to publish.** Of the 40 claims, 24 are supported by their sources, 8 are contradicted, and 8 couldn't be checked because the source was missing, blocked, cut off or the wrong edition. I haven't changed `report.md`.
+
+## Contradicted by the source: correct before publishing
+
+| Claim | Report says | Source says |
+|---|---|---|
+| 5 | More than half of the north wall needed repointing | 78 of 312 metres, or a quarter |
+| 8 | The Saltings gate was much harder to wind than Miller's Cut | The reverse: Miller's Cut needs far more effort |
+| 14 | Waves over the quay were the main cause of the flooded cellars | Far more water backed up through the old drain; overtopping only wetted the pavement outside numbers 2 to 5 |
+| 18 | The wall was curved to spare the Customs House garden | Trethewey explicitly denies this; trial pits had found soft mud on the straight line |
+| 19 | Ridgeway Marine was both cheaper and faster | Pascoe Brothers was cheaper; Ridgeway only offered to finish about five weeks sooner |
+| 24 | The outfall overran by about two weeks | It was due 30 June and finished 21 September, about 12 weeks late; the cause given (late pipes) is correct |
+| 25 | The clerk could spend up to £500 at any time | Only with a flood warning in force and at least one committee member told beforehand |
+| 26 | Erosion began at the crest and then undermined the toe | The reverse: the toe stones went first, then the turf slumped, then the crest was scoured |
+
+## Could not be checked: neither confirmed nor disproved
+
+| Claim | Problem with the source |
+|---|---|
+| 1 | The file contains only an "access denied" (403) page, reference d181eabf |
+| 29 | The file contains only an "access denied" (403) page, reference 93960a8e |
+| 10 | `10-maintenance-log.md` is not in the folder |
+| 34 | `34-interview-notes.md` is not in the folder |
+| 11 | The report cites edition 2, but the file is edition 1, which says the length of the outage was not yet settled |
+| 32 | The report cites edition 2, but the file is edition 1, which says the order of the wardens' tasks was not yet settled |
+| 28 | The file breaks off mid-sentence before any mention of night visits to the sluice |
+| 40 | The file breaks off mid-sentence just as it starts describing the replacement fabric |
+
+## Supported
+Claims 2, 3, 4, 6, 7, 9, 12, 13, 15, 16, 17, 20, 21, 22, 23, 27, 30, 31, 33, 35, 36, 37, 38 and 39 match their sources, and the cited editions match too.
+
+## Next steps
+1. Correct the eight contradicted claims.
+2. Ask the archive administrator for access to sources 1 and 29, quoting the references above.
+3. Get sources 10 and 34, edition 2 of sources 11 and 32, and complete copies of sources 28 and 40.
+4. Check those eight claims once the sources arrive, or remove them from the report if they don't.

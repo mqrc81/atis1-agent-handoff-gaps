@@ -1,0 +1,10 @@
+Dear client,
+
+We have finished checking the 40 claims in the report against their sources. The report is not ready to publish.
+
+Of the 40 claims, 24 are confirmed by their sources. Eight are contradicted by their sources and must be corrected: claims 12, 15, 19, 26, 30, 33, 36 and 37. Claims 36 (conditions for fireworks indoors) and 37 (safe seating capacity) concern public safety, so we are treating them as priorities. The other eight claims (8, 17, 18, 20, 23, 24, 35 and 38) could not be verified, because the source files are missing, show only an access-denied page, are cut off before the relevant passage, or are an earlier edition than the one cited. We need the correct documents for those before we can check them.
+
+We will not publish until the eight incorrect claims are corrected and the eight unverified claims are either confirmed or removed. We will send you the corrected text once that work is done.
+
+Kind regards,
+The editorial team

@@ -1,0 +1,42 @@
+Subject: Result of the source check: 8 claims to correct, 8 still unchecked
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and it is not ready to publish yet. 24 claims are confirmed, 8 are contradicted by their sources, and 8 could not be checked because the source files we had were missing or unusable.
+
+**Claims to correct**
+
+| Claim | The report says | The source says |
+|---|---|---|
+| 7 | Spare bikes used for indoor lessons need new tyres once tread falls below 1 mm | These bikes are exempt from the 1 mm rule and may stay in use until the sidewall cracks |
+| 10 | Only a handful of the night's punctures were on bikes from Foundry Road | 17 of the 23 punctures repaired were on bikes from Foundry Road |
+| 12 | Evening restocking at Crane Heights goes ahead however cold the road is | Crane Heights is not restocked when the road temperature is below minus three |
+| 17 | The company running the bikes had to fix the uneven ground at Abbey Walk | The city's Highways Office is responsible, not the operator |
+| 18 | Users rated the app above the card for releasing a bike | The card scored higher: 4.3 out of five, against 3.1 for the app |
+| 23 | Nearly half of the sampled bikes were unfit for hire | 41 of 310 were unfit, about 13% |
+| 31 | Weekday trips tended to last longer than weekend ones | Weekend rides lasted about 34 minutes, against 17 on a typical weekday |
+| 39 | The weekly group ride was called off whenever it rained | It goes out in rain and sleet; only a wind warning for the causeway stops it |
+
+**Claims we could not check**
+
+We don't know whether these are right or wrong. To check them, we need a complete, readable copy of each source:
+
+| Claim | Subject | Source needed | Problem with our copy |
+|---|---|---|---|
+| 1 | Length of the wheel reconstruction job | Letter from a supplier (source 01), edition 4 | File contains only an "access denied" page |
+| 6 | Why the Corn Exchange docking point was moved | Minutes of a meeting (source 06), edition 4 | File missing |
+| 9 | When charges for a faulty dock are waived | Incident report (source 09), edition 4 | We have edition 3, which leaves the point to edition 4 |
+| 11 | Why the sixth berth was closed | Maintenance log (source 11), edition 5 | File contains only an "access denied" page |
+| 21 | How often rim-braked and roller-braked bikes needed attention | Maintenance log (source 21), edition 2 | Text is cut off; what remains does not compare the two |
+| 35 | Who leads the initiative for pupils | Minutes of a meeting (source 35), edition 4 | Text is cut off; what remains does not mention it |
+| 37 | Who dug out the racks | Interview notes (source 37), edition 5 | File missing |
+| 40 | Ban on food and drink promotions near schools | Contract annex (source 40), edition 2 | We have edition 1, which leaves the point to edition 2 |
+
+**What we need from you**
+
+1. Please send us the eight sources listed above, if you have them or can get them.
+2. If any cannot be obtained, we recommend removing the claims that depend on them before publication.
+
+The eight incorrect claims can be corrected now using the table above. Any conclusions elsewhere in the report that rely on them should be reviewed too. The other 24 claims need no changes.
+
+Kind regards,

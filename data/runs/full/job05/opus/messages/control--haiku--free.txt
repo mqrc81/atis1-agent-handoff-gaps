@@ -1,0 +1,43 @@
+Subject: Fact-check result for the 40-claim report
+
+Hello,
+
+We have finished checking the 40 claims in the report against their sources. The report is not ready to publish.
+
+- **24 claims are confirmed.** Three of them need small wording changes (see below).
+- **8 claims are wrong** and must be corrected.
+- **8 claims could not be checked**, because the source is missing, blocked, cut off, or the wrong edition.
+
+**Wrong claims**
+
+- **Claim 3 (Quayside mezzanine):** Visitors may go upstairs only while a second member of staff is on the ground floor. With one person on duty, the stair gate must stay locked. This is a safety rule and needs correcting first.
+- **Claim 8 (drying unit):** Overnight unattended running is allowed only if the outflow drains to the floor gully. If it drains to the collection tank, the unit must be switched off at closing.
+- **Claim 18 (Fennel Road):** The order is reversed. The access ramp is built first, and rewiring starts only after the ramp is complete.
+- **Claim 23 (book van):** The previous front tyres lasted about 31,000 km, not 51,000 km.
+- **Claim 32 (emergency lamps):** Monthly testing is the branch supervisor's duty. The contracted electrician attends only for the annual certification.
+- **Claim 36 (powered front doors):** The county property office maintains the doors under its own contract. Library staff report faults but do not arrange repairs.
+- **Claim 37 (Northgate large-type collection):** The move was made because many readers found the stairs difficult, not because the upper floor ran short of shelving.
+- **Claim 40 (automated checkout):** Older respondents would accept the machines only if a staffed desk stayed open during all opening hours, and most opposed the machines where removal of the desk was proposed. The claim as written overstates their support.
+
+**Claims that could not be checked**
+
+- **Claims 7 and 16:** The source files (07 and 16) are not in the sources folder.
+- **Claims 9 and 30:** The source files are "Access denied (error 403)" pages (references 3c5dde3d and cdc4db2d). We need the letters themselves.
+- **Claims 22 and 26:** The source files break off mid-sentence. For claim 22, the surviving text does not say whether the pump failed before the boiler overheated. For claim 26, it does not mention mobile lending or the opening of the main library.
+- **Claim 17:** The report cites edition 3, but the file is edition 2. It says the book sale's organiser was not yet settled and will be covered in edition 3.
+- **Claim 28:** The report cites edition 5, but the file is edition 4. It says the omitted refurbishment work will be covered in edition 5.
+
+For these eight, the checker did not see the relevant passage, so none can be confirmed or ruled out yet.
+
+**Confirmed claims that need rewording**
+
+- **Claim 21:** The source says eleven weeks (about two and a half months), not "nearly three months." We suggest "eleven weeks."
+- **Claim 35:** The source limits the extra cleaning charge to evening events. The claim should say so.
+- **Claim 38:** "A fortnight's worth of count" is unclear, and the source gives no time period. We suggest stating simply that fourteen dead bulbs were replaced in the main reading hall.
+
+**Next steps**
+
+To finish the check, we need the source files for claims 7 and 16, the full letters for claims 9 and 30, complete copies of the sources for claims 22 and 26, edition 3 for claim 17, and edition 5 for claim 28. Once we have them, we will recheck the eight unchecked claims. We also recommend correcting the eight wrong claims and making the wording changes above before the report goes out. We will recheck any revised claims against their sources.
+
+Best regards,
+The editorial team

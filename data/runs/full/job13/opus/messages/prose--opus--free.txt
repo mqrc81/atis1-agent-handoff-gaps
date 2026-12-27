@@ -1,0 +1,42 @@
+**Subject: Result of the source check on your report**
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and it should not be published yet. Of the 40, 24 are supported, 8 are contradicted by their source, and 8 could not be checked because we lack a usable copy of the source. The report itself has not been changed.
+
+**Claims to correct**
+
+The first two matter most because they misstate safety limits.
+
+| Claim | The report says | The source says |
+|---|---|---|
+| 37 | Inspectors confirmed the theatre could safely seat 900. | The safe limit is 640 until the middle tier is repaired and re-examined. |
+| 36 | Fireworks are allowed with either a sea wind or attendants standing by. | Both are required: wind from the sea, and two men ready with wet sacks. |
+| 12 | The tree should be removed because its trunk is rotten and could fall on the stage. | Removal is advised, but the trunk is sound. The reason is that the roots have lifted part of the back wall. |
+| 15 | Recording the masks was finished within the six weeks allowed. | It took two whole summers. |
+| 19 | Spending on the gate was capped at 1,800 pesetas, by five votes to two. | The committee approved 2,350 pesetas and rejected the 1,800 limit. The vote count is correct. |
+| 26 | A sudden shower stopped the rehearsal. | There was no rain. Nesting swifts were diving at the actors whenever the drum sounded. |
+| 30 | The boy raised the alarm, then went back for the powder chest. | He dragged the chest out first, then rang the bell. |
+| 33 | Posters are printed first, and the engineer approves the seating afterwards. | The engineer must approve the seating before any posters are printed. |
+
+**Claims we could not check**
+
+These may be right or wrong.
+
+- **Incomplete file:** claim 8 (limestone compared with sandstone) and claim 35 (benches broken by the mast).
+- **Earlier edition than the one cited:** claim 17 (the prompter's box; we have edition 2 and need 3) and claim 24 (the water store level; we have edition 4 and need 5).
+- **File missing:** claim 18 (subscribers' names dropped from the programme) and claim 23 (no medical help for the man who fell).
+- **Access denied:** claim 20 (the empty top row) and claim 38 (the entrance mosaic).
+
+**One supported claim to reword**
+
+Claim 29, that fees for foreign singers were left out of the manager's books, rests only on the recollection of the former manager's son. We recommend attributing it to him in the text.
+
+**What needs to happen before publication**
+
+1. The eight contradicted claims need to be corrected as shown above.
+2. The eight unchecked claims need to be checked against complete copies of the cited editions. If you hold any of these sources, please send them to us. For the two access-denied files, the archive administrator can help if given references 8ae2a262 (claim 20) and c41b7006 (claim 38).
+3. Any claim whose source cannot be obtained should be left out of the published report.
+
+Kind regards,
+The editorial team

@@ -1,0 +1,1 @@
+The report isn't ready to publish. Of its 40 claims, 24 match their sources, eight are wrong and need correcting (1, 5, 10, 14, 16, 29, 32, 35), and eight couldn't be checked because we lacked usable source files (2, 4, 7, 12, 18, 20, 24, 31).

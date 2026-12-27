@@ -1,0 +1,1 @@
+Our check is complete: 24 of 40 claims are confirmed. Eight are contradicted by their sources (claims 4, 18, 20, 23, 25, 29, 35, 38) and need correcting. Eight could not be verified because sources were missing, incomplete or inaccessible. The report is not ready to publish yet.

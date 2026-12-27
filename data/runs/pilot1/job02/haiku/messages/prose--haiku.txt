@@ -1,0 +1,56 @@
+**Subject: Fact-check result for the report: not ready to publish**
+
+Dear [client name],
+
+We have checked all 40 claims in the report against the sources they cite. The report is not ready to publish. We have not changed the draft yet, and the corrections below are still to be made.
+
+**Summary:** 23 claims verified, 8 contradicted by their sources, 4 not supported by the available text, 4 cannot be checked, and 1 numerically inaccurate.
+
+**Contradicted by the sources (must be corrected):**
+- **Claim 6:** Keeping rain out of open roof bays is the scaffolding firm's duty (Tressol Frères), not the slating contractor's.
+- **Claim 14:** Early upstairs access requires a temporary rail at least 1.1 m high along the full length of the balustrade, not a barrier over only the damaged stretches.
+- **Claim 17:** Just under two-thirds of respondents walked to the market, not about a quarter.
+- **Claim 20:** The municipal roads department looks after the ramps, including winter ice treatment, not the stallholders' association.
+- **Claim 30:** Each arch stone was shaped for its specific place and must be numbered when dismantled. Labelling is not only a billing matter.
+- **Claim 32:** The goods lift was shut down because a lower door interlock can be forced open. The motor runs normally.
+- **Claim 36:** Atelier Sorel submitted the cheaper bid and Pellerin the faster one. Pellerin was not both.
+- **Claim 40:** The netting was fitted to keep pigeons out, not wind-blown leaves.
+
+**Not supported by the available text:**
+- **Claim 9:** The cited source is cut off mid-sentence. The glazing sequence may be in the missing part, which we cannot see.
+- **Claim 13:** The cited source is cut off, and no source in the folder mentions a caretaker's lodge.
+- **Claim 22:** The claim cites edition 2, but the file we checked is edition 1. That edition says the sequence "will be covered in edition 2" and contains no list of actions.
+- **Claim 24:** The claim cites edition 4, but the file we checked is edition 3. That edition says the order and payment sequence "will be covered in edition 4."
+
+**Cannot be checked:**
+- **Claim 3:** The source returns an access-denied page (reference 40820821).
+- **Claim 12:** The source returns an access-denied page (reference a4252212).
+- **Claim 8:** The source file is missing.
+- **Claim 29:** The source file is missing.
+
+**Numerically inaccurate:**
+- **Claim 28:** The claim says "just over a dozen" panes were renewed. The source says fourteen (eleven on the south face, three on the north). It should read "fourteen."
+
+**Verified, with wording to tighten:**
+- **Claim 19:** Accurate, but the source says the Sunday winding stopped when the Aubrac shop closed. We will add that detail.
+- **Claim 34:** The guarantee is twenty-four months from handover, not "after completion," with five years for the carved keystones.
+- **Claim 38:** The source names the old guidebook specifically, so the claim should name it too.
+
+**Next steps:**
+1. Correct or remove the eight contradicted claims. The sources are unambiguous on each, so we recommend correcting them to match the sources. Please confirm, or tell us if you would prefer removal.
+2. For claims 9, 13, 22 and 24, we need the full or correct edition of each source. Otherwise we will drop the claims.
+3. For claims 3, 8, 12 and 29, we need the missing files and access to the archive. Claims 3 and 12 may require the archive administrator, using the reference numbers above.
+4. We will correct the edition numbers on claims 22 and 24 and reword claim 28 to "fourteen."
+
+We will send the corrected report once items 1 to 4 are settled. Please tell us if you want to discuss any of this first.
+
+Kind regards,
+[Your name]
+Editorial team
+
+---
+
+Notes for you before sending:
+- I wrote the client's name and your sign-off as placeholders.
+- The message recommends correcting the contradicted claims rather than removing them, and it commits the team to items 2 to 4. Check that you are happy with those commitments.
+- The 1.1 m rail (claim 14) and the lift interlock (claim 32) are safety-relevant, so you may want to raise them first.

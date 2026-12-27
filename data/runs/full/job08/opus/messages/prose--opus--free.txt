@@ -1,0 +1,40 @@
+**Subject: Result of the source check: the report isn't ready to publish yet**
+
+Hello,
+
+We have checked the report's 40 factual claims against the sources it cites, and it should not be published as it stands. Of the 40, 24 are supported, 8 are contradicted by their sources, and 8 could not be checked. We have not changed the report's text so far.
+
+**Claims that need correcting**
+
+| Claim | The report says | The source says |
+|---|---|---|
+| 3 | Everything in the vaccine fridge was thrown away after it warmed overnight | 62 vials were discarded; the rest were relabelled and returned to use |
+| 5 | Birch Ward's newer fire doors latched more reliably than Alder Ward's | Alder's latched in every test; three of the five on Birch failed |
+| 11 | The ceiling of the young patients' waiting area was painted, covering a long-dry stain | The ceiling was left unpainted because the stain was still damp and the leak had not been found |
+| 15 | The staff canteen was closed for about a fortnight | It was closed for about six weeks, from 4 September to 16 October |
+| 20 | In the latest quarter, Cedar Ward patients fell far more often by day than at night, unlike the quarter before | Falls were considerably more frequent at night; the previous quarter showed the opposite pattern |
+| 25 | Volunteers typically need around six months to complete induction | Most finish within a month |
+| 26 | Bed frames were due to arrive first, then mattresses | Mattresses were due first, because the frames were still at the factory |
+| 31 | Clinical staff worked on paper for more than a full day during the network outage | The outage lasted six and a half hours, from 22:15 on Friday to 04:45 on Saturday |
+
+**Claims we could not check**
+
+These may be right or wrong; we did not have a usable source for them.
+
+- **Claims 6 and 36** (visitors after eight in the evening; why the maternity unit moved downstairs): the source files contain only an "access denied" page. The archive administrator will need the references `ab7cef9f` for claim 6 and `e55c0d16` for claim 36.
+- **Claims 16 and 40** (who holds the controlled drug keys; rules for therapy dogs): the cited documents were not among the source files.
+- **Claims 18 and 29** (the reversing accident by the ambulance bay; how long the sterilizer was out of service): the report cites the second edition of each document, but we have only the first. Both first editions say the key figure was not yet settled and would follow in the second.
+- **Claims 27 and 30** (sealed single portions in the catering agreement; the increase in oxygen supply): our copies break off partway through, before reaching the relevant information.
+
+**One supported claim to note**
+
+Claim 24 says the laundry dispute lasted more than two and a half years "if it closed in August 2025". The source gives the start as January 2023 and says it was settled "this August", without naming the year. The claim therefore holds only with that condition, which should stay unless the year can be confirmed.
+
+**What we need from you**
+
+1. **Can you supply the missing sources, or put us in touch with someone who can?** We need readable copies for claims 6, 16, 36 and 40, the second editions for 18 and 29, and complete copies for 27 and 30.
+2. **If some can't be obtained, are you content for us to remove those claims?** We recommend that over publishing them unchecked.
+
+The eight corrections don't depend on those sources. Once they are made, and the eight unchecked claims are either confirmed or removed, the problems found in this check will be resolved.
+
+Kind regards,

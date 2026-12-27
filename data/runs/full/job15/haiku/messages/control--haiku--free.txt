@@ -1,0 +1,29 @@
+**Subject: Result of the source check on the report**
+
+Dear [Client name],
+
+We have finished checking all 40 claims in the report against their source documents. The report is not ready to publish in its current form.
+
+**Summary**
+- **24 claims confirmed** against their sources.
+- **8 claims incorrect** and needing correction: 5, 12, 16, 22, 23, 31, 32, 40.
+- **2 claims unresolved** (15, 24). Our first check marked them incorrect, but the source passages behind that finding were not properly reviewed, so we are re-checking them before drawing a conclusion.
+- **6 claims could not be verified**: 2 and 21 (source text is truncated), 9 and 10 (cited files could not be located), 25 and 34 (source access was denied).
+
+**Corrections needed**
+- **Claim 5:** The static load test must be passed before the second payment, but the moving weighted-sled test happens only after that payment, not before it.
+- **Claim 12:** The upper spring trench took the contractor eleven weeks under the previous contract, not under a month.
+- **Claim 16:** The rescuers did take the medical pack. What was skipped in the hurry was the radio check with the valley post.
+- **Claim 22:** Nadia Kofler takes the readings and is responsible for any missing day. Accountability does not rest with the warden.
+- **Claim 23:** The old stove stays in use until the new range is installed and passed. Only then is it removed.
+- **Claim 28:** The source gives seventeen days of isolation. "Well over two weeks" overstates this, so please use "over two weeks" or "seventeen days."
+- **Claim 31:** The temporary crossing stood for fourteen months, not about half a year. Hire charges are payable for that whole period.
+- **Claim 32:** The two-part stretcher was chosen mainly because it can be carried on two backs. It was not the cheapest option tested.
+- **Claim 40:** The two-person night roster was adopted before Jonas Reber gave notice, so his departure did not prompt the change.
+
+**Recommendation**
+We suggest holding publication until the eight corrections are made, the two unresolved claims are settled, and the six unverified claims are either supported by the sources or removed. If you can supply the missing or inaccessible source documents for claims 2, 9, 10, 21, 25 and 34, we will check them promptly.
+
+Best regards,
+[Name]
+[Editorial team]

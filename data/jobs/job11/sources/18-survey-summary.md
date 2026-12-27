@@ -1,0 +1,9 @@
+# Survey of Members' Delivery Habits: Summary
+
+Survey summary · Edition 3 · 2030-01
+
+This summary sets out what was learned from the questions on delivery put to members during the autumn. It was prompted by repeated complaints from the dairy floor that milk arrives in a rush, that the vats stand half empty for long stretches and then cannot be filled fast enough, and that some cans come in warm. The dairymaster asked that the committee find out how members actually go about bringing their milk before any new rule is proposed. Forms were handed out with the monthly account slips, and those who did not return them were questioned at the door.
+
+Mornings are by far the busier time. A clear majority said that they set out as soon as the last cow is stripped, without waiting for any particular hour. In practice this means that the greater part of the morning milk reaches the collecting stands within a narrow space, shortly after six in summer and nearer seven in the dark months. In the evening the spread is wider, as milking must fit around fieldwork, and several households admitted to holding the evening milk overnight in the spring trough and bringing it with the morning's. This is against the rules, and the dairymaster wishes it noted that he can generally tell.
+
+The carrying is done by all members of the family. In about four households out of ten the usual bearer is a woman, and in nearly three a child of school age, who goes on to lessons afterwards. The schoolmistress has remarked on this more than once. Tin cans are now nearly universal, though a few wooden vessels remain in use and are

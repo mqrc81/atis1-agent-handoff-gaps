@@ -1,0 +1,17 @@
+**Subject: Source check results for the report**
+
+Dear [Client name],
+
+We have checked all 40 claims in the report against their cited sources. Of these, 21 hold up as written, so the report should not be circulated or published until the corrections below are made.
+
+- **Supported (21):** The claim matches its source.
+- **Need rewording (3):** The substance is right, but the wording goes further than the source does.
+- **Contradicted by the source (8):** Claims 1, 5, 10, 14, 16, 29, 32 and 35. Their sources say something different.
+- **Not stated in the source (4):** Claims 4, 7, 18 and 20. Their sources do not support them.
+- **Could not be checked (4):** Claims 2 and 12 cite sources missing from our files, and claims 24 and 31 cite sources we could not open.
+
+The report has not been revised yet. The eight contradicted claims need correcting, the four unsupported claims need either a source or removal, and the four unverified claims need their sources located. Once that is done, we will send you the revised report with the claim-by-claim notes.
+
+Kind regards,
+[Name]
+Editorial team

@@ -1,0 +1,27 @@
+## Check results: `report.md` is not ready to publish
+
+I checked all 40 claims against their cited sources. 24 hold up. 8 contradict their source, 4 can't be confirmed from the source text, and 4 can't be checked because the source isn't readable. I have not edited `report.md`.
+
+**Contradicted by the source (8):**
+- **Claim 4:** The source says the railway's own permanent way staff fit the Brannock lever frame, not the maker's fitters, and the maker accepts no liability for it.
+- **Claim 18:** The source says the empty open wagon was crushed and condemned. The loaded lime wagon suffered only a bent drawhook. The report has this reversed.
+- **Claim 20:** The source says 37 leaking tubes were replaced on No. 2, not 12.
+- **Claim 23:** The source says the stretcher bar was renewed first and then the rodding adjusted. The report reverses the order.
+- **Claim 25:** The source says repainting of Carriage No. 5 was not carried out.
+- **Claim 29:** The source gives a loss of about 900 gallons, not about 200.
+- **Claim 35:** The source says telegraph instruction is deliberately excluded from the booking clerks' course.
+- **Claim 38:** The source says the three landward spans of Orlen Bridge were painted and the river span was left until summer.
+
+**Not supported by the cited text (4):**
+- **Claim 9:** It cites edition 5, but the file is edition 4. Edition 4 says the reason for the standing order "will be covered in edition 5", so the reason is not in the source.
+- **Claim 13:** It cites edition 3, but the file is edition 2. Edition 2 says the same thing about its missing edition 3, and it does not mention Brannock or Velden ticket revenue.
+- **Claim 10:** The source is cut off mid-sentence. The visible text doesn't mention the waiting room.
+- **Claim 17:** The source is also cut off mid-sentence, before any mention of how long the fire took to put out.
+
+**Could not be checked (4):**
+- **Claims 12 and 33:** The source files return "Access denied (error 403)".
+- **Claims 28 and 34:** The files `sources/28-incident-report.md` and `sources/34-incident-report.md` are not in `sources/`.
+
+**Supported (24):** Claims 1, 2, 3, 5, 6, 7, 8, 11, 14, 15, 16, 19, 21, 22, 24, 26, 27, 30, 31, 32, 36, 37, 39 and 40. Each matches its cited source, edition included. Claim 6 says "over 24 hours" where the source says "beyond one day". I counted that as a match.
+
+**To finish before publishing:** Correct or remove the 8 contradicted claims. Fix or drop claims 9 and 13, and either correct the edition numbers or obtain the missing editions. Confirm claims 10 and 17 against complete copies of their sources. Restore access to sources 12 and 33, and add 28 and 34 to `sources/`, or remove those claims.

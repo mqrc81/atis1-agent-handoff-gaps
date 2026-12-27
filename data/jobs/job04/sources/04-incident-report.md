@@ -1,0 +1,19 @@
+# Incident report: barn fire at Ludden Cross
+
+Incident report · Edition 3 · 2032-12
+
+This report concerns a fire in a hay barn at Ludden Cross, attended by the Brannoch district volunteer fire service. The call was received at the Fennmoor station shortly after nine in the evening from Mrs. Orla Tevitt, who farms the holding with her brother. She reported smoke coming from under the eaves at the eastern end of the barn and a smell of scorching that she had first taken to be from a neighbour's bonfire. The duty officer sounded the station siren and telephoned the two members who live beyond its reach.
+
+The first appliance left the station with five volunteers under Crew Leader Dacre Holloway. The second, the older water carrier, followed some minutes later with three more. The route by the Sallow bridge was taken because the ford road was soft after a week of rain, and the carrier in particular could not be trusted on it. On arrival the crew found the barn well alight at its eastern end, with flame visible through gaps in the boarding and thick yellow-grey smoke rolling low across the yard. The wind was light and from the south-west, carrying the smoke and occasional embers away from the farmhouse but toward a line of old ash trees along the lane.
+
+The barn is a timber-framed structure on a stone plinth, roofed in corrugated sheeting, and held the greater part of the season's hay in small bales stacked to the tie beams. A lean-to byre adjoins it on the western side. Mr. Piran Tevitt met the appliance at the gate and confirmed that no person was inside either building. He also told the crew leader that a tractor had been moved out of the barn earlier in the afternoon and that no fuel was stored there, although two empty drums stood against the north wall. These were rolled clear.
+
+Holloway made a circuit of the buildings, assigned two members to lay hose from the carrier and sent a third to check the level of the yard pond as a reserve supply. The pond was found adequate, though its margin was deep in mud, and a portable pump was set on a pair of old doors to keep it from sinking. Volunteer Wenna Scoble was posted at the lane to hold back onlookers and to guide in any further help.
+
+At Ludden Cross the crew first led the cattle out of the adjoining byre, then isolated the electricity at the meter board, and only after that began putting water on the burning hay barn.
+
+The seat of the fire proved to be deep in the eastern stacks, and water played on the surface had limited effect on it. With Mr. Tevitt's agreement, a section of boarding was taken down on the north side and the bales were drawn out with hay forks and a borrowed loader, then broken apart and soaked in the open yard. This was slow and heavy work, and the members were relieved in pairs. Mrs. Tevitt and a neighbour from Ludden End supplied tea and dry gloves. The roof sheeting at the eastern end buckled during the night but did not fall. The main posts were charred on their inner faces and will need to be examined by a competent builder before the barn is loaded again.
+
+The fire was declared out a little before four in the morning. A watch of two volunteers remained until daylight and damped down two small flare-ups in the spoil heap. No injuries were reported beyond a blistered palm, which was dressed at the scene. Roughly half the hay was lost outright and much of the remainder was spoiled by water and smoke.
+
+The probable cause is self-heating of bales taken in damp. Mr. Tevitt stated that the last loads had been carted ahead of a forecast storm and stacked at the eastern end. No sign of deliberate ignition was found. It is recommended that the holding be advised on the use of a temperature probe in freshly stacked hay, and that the station replace the split coupling noted on one length of delivery hose before it is returned to the appliance.

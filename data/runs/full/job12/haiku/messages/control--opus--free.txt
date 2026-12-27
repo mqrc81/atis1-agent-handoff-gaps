@@ -1,0 +1,46 @@
+**Result of the source check on your report's 40 claims**
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources. 24 are confirmed, 8 are wrong and need correcting, and 8 could not be checked. The report itself has not been changed yet.
+
+**Wrong: the source contradicts the claim**
+
+- **Claim 5 (north wall mortar joints):** About a quarter of the surveyed wall needed repointing (78 m of 312 m), not more than half.
+- **Claim 8 (gate winding):** This is the wrong way round. Miller's Cut takes far more effort to wind than the Saltings gate.
+- **Claim 14 (flooded cellars):** This is also reversed. Water backing up through the old drain caused far more of the flooding than waves breaking over the quay.
+- **Claim 18 (curved wall):** Trethewey denies that the curve was meant to preserve the Customs House garden. The reason given is that trial pits found soft black mud along the straight line.
+- **Claim 19 (bids):** Pascoe Brothers put in the cheaper bid, not Ridgeway Marine. Ridgeway did offer to finish sooner, by about five weeks.
+- **Claim 24 (outfall delay):** The work was due on 30 June and completed on 21 September. That is about 12 weeks late, not two.
+- **Claim 25 (clerk's spending):** The clerk may spend up to £500 without a vote only while a flood warning is in force and after telling a committee member. The claim says this applies at any time.
+- **Claim 26 (erosion sequence):** The order is reversed. The toe stones were dislodged first, then the turf slumped, and only afterwards did overtopping water scour the crest.
+
+**Not checked: we cannot say whether these are right or wrong**
+
+- **Access to the source was denied:**
+  - Claim 1 (order of works at Eel Stairs)
+  - Claim 29 (impeller warranty)
+- **The source file was missing:**
+  - Claim 10 (west and east valve seals)
+  - Claim 34 (Vyvyan's preference for the chapel site)
+- **Our copy of the source breaks off before the relevant passage:**
+  - Claim 28 (Crago on night visits to the sluice)
+  - Claim 40 (the supplier's suggested fabric)
+- **We have edition 1, but the claim cites edition 2:** in both cases, edition 1 says the matter had not yet been settled.
+  - Claim 11 (tide data outage)
+  - Claim 32 (order of wardens' tasks)
+
+**Confirmed**
+
+The other 24 claims are supported by their sources: 2, 3, 4, 6, 7, 9, 12, 13, 15, 16, 17, 20, 21, 22, 23, 27, 30, 31, 33, 35, 36, 37, 38 and 39.
+
+There is one small wording point on claim 30. Nance recalls the lamps going out before the siren, but does not say "power failure", which is the report's inference. "The lamps went out" would be closer to the source.
+
+**What we need from you**
+
+1. **Corrections:** Are you happy for us to correct the eight wrong claims as set out above?
+2. **Missing sources:** Can you send us complete copies of the sources for claims 1, 10, 28, 29, 34 and 40, and edition 2 of the sources for claims 11 and 32? If you don't hold them, please tell us who does.
+
+Until those eight claims have been checked, I recommend that you don't rely on them. If the sources can't be obtained, the claims should be removed or clearly marked as unverified.
+
+Kind regards

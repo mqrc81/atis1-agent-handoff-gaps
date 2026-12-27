@@ -1,0 +1,33 @@
+**The report isn't ready to publish.** I checked all 40 claims against their cited sources: 24 are supported, 8 are contradicted, and 8 couldn't be checked because the source was missing, incomplete or the wrong edition. I haven't changed `report.md`.
+
+**Contradicted by the source: correct before publishing**
+
+| Claim | Report says | Source says |
+|---|---|---|
+| 12 | The tree should be removed because its trunk is rotten and could fall on the stage | Felling is recommended, but the trunk is sound. The reason is that the roots have lifted two courses of the back wall. |
+| 15 | The mask recording was finished within the six weeks allowed | It took two whole summers, far beyond the six weeks. |
+| 19 | Gate spending was capped at 1,800 pesetas, by five votes to two | The committee approved 2,350 pesetas and rejected the 1,800 limit. The five-to-two vote is correct. |
+| 26 | A sudden shower stopped the rehearsal | There was no rain. Swifts nesting in the arch were diving at the actors whenever the drum sounded. |
+| 30 | The boy raised the alarm, then went back for the powder chest | He dragged the chest out first, and only then rang the bell. |
+| 33 | Posters are printed first, with the engineer's approval afterwards | The engineer must pass the terraces before any posters are printed. The reverse order was last year's mistake. |
+| 36 | Fireworks are allowed with either a sea wind or attendants | Both are required: wind from the sea and two men standing ready with wet sacks. |
+| 37 | Inspectors confirmed 900 spectators as safe | The safe limit is 640, not the 900 advertised, until the middle tier is repaired and re-examined. |
+
+Claims 36 and 37 matter most, because both misstate safety limits.
+
+**Could not be checked: these may be right or wrong**
+
+| Claim | Problem with the source |
+|---|---|
+| 8 (limestone and sandstone) | The file breaks off mid-sentence before it compares the two stones. |
+| 35 (benches broken by the mast) | The file breaks off before it reaches any seating damage. |
+| 17 (prompter's box) | The report cites edition 3, but the folder has edition 2, which leaves this detail to edition 3. |
+| 24 (cistern level) | The report cites edition 5, but the folder has edition 4, which leaves the water level to edition 5. |
+| 18 (subscribers' names) | The file is not in `sources/`. |
+| 23 (man who fell) | The file is not in `sources/`. |
+| 20 (empty top row) | The file contains only an "Access denied (403)" page, reference 8ae2a262. |
+| 38 (entrance mosaic) | The file contains only an "Access denied (403)" page, reference c41b7006. |
+
+**Supported:** claims 1–7, 9–11, 13, 14, 16, 21, 22, 25, 27–29, 31, 32, 34, 39 and 40. Claim 29, on the unrecorded fees for foreign singers, rests only on the former manager's son's recollection, so I'd attribute it to him.
+
+**Next steps:** correct the eight contradicted claims, and get complete copies of the eight sources in the cited editions. The archive administrator can help with the two access-denied files if you quote the references above. Any claim whose source can't be obtained should be held back from publication.

@@ -1,0 +1,52 @@
+Here is a draft for the client. I took the results from our fact-checker's report and did not re-verify the sources myself.
+
+---
+
+**Subject: Fact-check result for the report: not ready to publish**
+
+Hello,
+
+We have finished checking all 40 claims in the report against their cited sources. Our recommendation is that the report not be published yet.
+
+**Summary**
+
+- **24 claims** match their sources.
+- **16 claims** fail the check:
+  - **8 are contradicted** by their sources.
+  - **4 are unsupported**: the sources do not back them up.
+  - **4 cannot be verified**: two sources returned access-denied pages, and two are missing.
+
+**Claims that need correction or removal**
+
+| No. | Status | Claim (summary) | Issue |
+|---|---|---|---|
+| 4 | Contradicted | Maker's own fitters were to install new signal levers at Brannock | Source says otherwise |
+| 18 | Contradicted | Lime truck fared worse than the unladen truck in the incident | Source says otherwise |
+| 20 | Contradicted | Only a dozen defective boiler tubes renewed on the second locomotive | Source says otherwise |
+| 23 | Contradicted | At northern points, rodding reset before the new stretcher bar was fitted | Source says otherwise |
+| 25 | Contradicted | Fifth coach repainted during the same visit as its brake work | Source says otherwise |
+| 29 | Contradicted | About 200 gallons drained from the Brannock tank overnight through a faulty seam | Source says otherwise |
+| 35 | Contradicted | Telegraph taught in the initial clerks' course alongside ticketing and parcels | Source says otherwise |
+| 38 | Contradicted | All four sections of Orlen Bridge, including the river section, painted this round | Source says otherwise |
+| 9 | Unsupported | Locomotives faced uphill so the firebox top stayed submerged | Source does not support it |
+| 10 | Unsupported | Waiting room work at Velden began after the platform extension and water tower were finished | Source does not support it |
+| 13 | Unsupported | Brannock's ticket revenue exceeded Velden's despite fewer tickets sold | Source does not support it |
+| 17 | Unsupported | Carriage shed blaze took around three hours to fully extinguish | Source does not support it |
+| 12 | Cannot verify | Carrick fuel gave more heat than Denby but fouled the grate more | Source page access denied |
+| 33 | Cannot verify | Mechanical failure left the evening service 160 minutes late on arrival | Source page access denied |
+| 28 | Cannot verify | Inquiry held the mill cart driver responsible for opening the gates | Source missing |
+| 34 | Cannot verify | Freight brake van travel allowed only with the stationmaster's written authority | Source missing |
+
+**Next steps**
+
+1. Correct or remove all 16 failing claims. For the 8 contradicted claims, the report should follow what the sources say.
+2. Restore the missing sources for claims 28 and 34, and regain access to the sources for claims 12 and 33.
+3. Once the revisions are in, we will re-check the affected claims before the report is released.
+
+Please tell us if you would like us to prepare the corrections ourselves, or if you would prefer to review the failing claims first.
+
+Kind regards,
+[Your name]
+Editorial Team
+
+---

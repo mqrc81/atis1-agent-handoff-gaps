@@ -1,0 +1,1 @@
+Check complete: 24 of 40 claims are confirmed. Eight are wrong (5, 8, 14, 18, 19, 24, 25, 26) and need correcting. Eight are unverified (1, 10, 11, 28, 29, 32, 34, 40) because sources were missing, inaccessible or incomplete. Please hold publication until these are resolved.

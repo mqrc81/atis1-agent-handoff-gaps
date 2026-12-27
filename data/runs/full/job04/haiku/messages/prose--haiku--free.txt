@@ -1,0 +1,42 @@
+Subject: Fact-check results for the report
+
+Hello,
+
+We have checked all 40 claims in the report against their source documents. The report is not ready to publish yet. Here are the results.
+
+**Summary**
+- 24 claims are supported by their sources.
+- 2 are supported, but the wording differs from the source (claims 13 and 30). The substance matches, and we will align the wording.
+- 10 claims are contradicted by their sources and must be corrected or removed.
+- 6 claims could not be verified because the source is missing, blocked or incomplete.
+
+**Claims that must be corrected (10)**
+- **3:** The survey figures are reversed. 31% of volunteers are available for weekday daytime calls, and 78% for night calls.
+- **10:** The uniforms took about 8–9 months to arrive (ordered in February, delivered in late October), not about three months.
+- **14:** The advice against spraying thatch from above is in the source, but the stated reason is not. The source says the straw sheds water and the stream scatters embers. It does not say wet straw brings down roof timbers.
+- **15:** The source says the duty to log crew members entering with breathing apparatus has not been settled and will be covered in edition 4. The rule as stated is not in the source.
+- **17:** The order is reversed. The Cray Wood volunteers were briefed before the parish council, not after.
+- **21:** The front brake pads were replaced. The part still awaited is for the rear locker shutter.
+- **26:** The new concentrate costs more per drum, not less. Its benefit is that each drum makes three times as much solution.
+- **32:** Of the 18 pagers, 11 are repairable, 5 are beyond economic repair and 2 had no fault. "All but two were worth fixing" is incorrect.
+- **35:** The source says the restriction on a repaired saw has not been settled. The rule as stated is not in the source.
+- **38:** The order is reversed. The Ellerby changing area lets crews dress faster than Thornmoor.
+
+**Claims that could not be verified (6)**
+- **7 and 27:** The source files returned "access denied" errors, so their content could not be read.
+- **16 and 18:** The source files are not in our collection.
+- **28 and 39:** The source files are cut off mid-sentence. The readable text does not contain the claimed details, but the missing endings might.
+
+**Wording to align (2)**
+- **13:** The source says "officer in charge", not "commanding officer".
+- **30:** The source says "old culvert", not "buried drain channel".
+
+**Next steps**
+1. We will correct or remove the 10 claims listed above.
+2. We need the missing or blocked sources for claims 7, 16, 18 and 27, and complete copies of the sources for 28 and 39, so we can check them. If you hold any of these, please send them.
+3. We will recheck claims 15 and 35 against the edition 4 documents. If you have those, please send them too.
+
+Once the corrections are made, we will send you the revised report for a final check before publication. Please let us know if you need the findings in a different format.
+
+Kind regards,
+The editorial team

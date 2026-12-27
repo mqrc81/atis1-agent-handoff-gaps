@@ -1,0 +1,41 @@
+**Subject: Result of the source check: report not yet ready to publish**
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and it is not ready to publish. 24 claims match their sources, 8 are contradicted by them, and 8 could not be verified.
+
+**Contradicted by the source (need correcting)**
+
+- **Claim 3:** Pellworth held back the new vials until the signed order arrived, and billing followed its arrival.
+- **Claim 5:** Lusk Instruments is in charge of checking the accuracy of the drying room's humidity gauges.
+- **Claim 9:** Visitor groups were stopped because there were too few staff to guide them.
+- **Claim 11:** The primary cooling unit was out of action for only two or three days.
+- **Claim 14:** The head curator looks over the annexe extinguishers every month.
+- **Claim 20:** Half of the four dozen sown dishes in the incubator were thrown away after the overnight outage.
+- **Claim 25:** Scheduling of weekend helpers remains with Jasper Quill.
+- **Claim 31:** Marrack favours metal racks because they would be considerably cheaper than wooden ones.
+
+**Could not be verified**
+
+These claims may be right, but we could not confirm them from the sources available to us.
+
+- **We were denied access to the source:**
+  - **Claim 1:** Facilities technician Tobin Ashgrove, rather than the curators, is responsible for replacing worn freezer gaskets (inspection report, edition 4).
+  - **Claim 28:** The autumn rush calls for close to eighty tests a week, double the usual number (interview notes, edition 5).
+- **The source was missing:**
+  - **Claim 27:** Odile Marchbank of the night security staff starts the standby generator each week (maintenance log, edition 4).
+  - **Claim 37:** A wheeled ladder is being bought because the stools were too low for the top shelving (meeting minutes, edition 4).
+- **We were given an earlier edition than the one cited, and it did not settle the point:**
+  - **Claim 13:** The garden committed to buying the seed X-ray machine before it knew the foundation money had been granted (meeting minutes, edition 2).
+  - **Claim 16:** The mountain gentian seed needed roughly three months of chilling before any roots appeared (meeting minutes, edition 5).
+- **Our copy of the source was cut off:**
+  - **Claim 30:** Quenby switched glues because the previous kind failed to stay stuck in extreme cold (supplier letter, edition 3).
+  - **Claim 34:** The dearer balance is ten times finer in its readings than the less expensive model (supplier letter, edition 3).
+
+**What needs to happen before publication**
+
+1. The eight contradicted claims need to be corrected to match their sources.
+2. The eight unverified claims need to be checked against complete copies of the cited editions. If you hold any of these documents, or can arrange access to them, please let us have them. Any claim that still cannot be confirmed should be removed or clearly marked as unverified.
+
+Kind regards,
+The editorial team

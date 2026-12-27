@@ -1,0 +1,32 @@
+Subject: Fact-check results for the report
+
+Dear [Client],
+
+We have now checked all 40 claims in the report against their sources. The report is not ready to publish. Of the 40 claims, 24 are confirmed, 8 are wrong, and 8 could not be checked.
+
+**Claims that are wrong**
+
+- **Claim 12 (opening date):** The opening moved from Easter to late May because the county will not finish widening the access lane until May, and coaches cannot pass the chapel corner. The source does not mention underground lighting.
+- **Claim 15 (drainage costs):** The drainage works exceeded their allocation by £18,600, not nearly £8,000.
+- **Claim 23 (emergency power):** Monthly generator testing is the duty of the site engineer. The outside electrical contractor maintains only the underground circuits. This is a safety responsibility, so the error matters.
+- **Claim 28 (closure after the slab fall):** Only the lower adit loop was closed, because the slab came from a local joint with no connection to the roof elsewhere. Refunds were not the reason. In fact, refunds were offered to visitors with afternoon bookings.
+- **Claim 31 (netting the wall):** The source says the rock is sound enough to take mesh. The inspector advised against netting because it would hide the quarrymen's chalk tallies, which have historical value. The report's reason, that the stone is too weak, is not in the source.
+- **Claim 32 (group sizes):** The limit is fifteen visitors per guide. A group may rise to twenty only when a second trained person walks at the rear with a radio. The source has no quiet-period exception. This is a safety limit, so the error matters.
+- **Claim 34 (planning):** Planning consent was applied for in January 2023 and granted in July 2025, about two and a half years later, not six months.
+- **Claim 38 (names of the dead):** The names are withheld at the request of descendants living in the village. The source states expressly that this is not because the records are uncertain.
+
+**Claims that could not be checked**
+
+- **Claims 1 and 5:** The source files returned "Access denied (error 403)" pages instead of the documents (references e9b65f2e and b78cc89b).
+- **Claims 19 and 27:** The cited files are missing from the sources folder.
+- **Claims 20 and 25:** The source files are cut off mid-sentence, before the passages these claims rely on.
+- **Claims 26 and 39:** These cite edition 3, but we hold only edition 2, which says the point will be covered in edition 3.
+
+For these eight claims, the relevant passages were never displayed to our checker, so they are unverified, not found to be inaccurate.
+
+**Next steps**
+
+Please send complete copies of the eight sources listed above, in the cited editions, or tell us to remove those claims. We propose to correct the eight wrong claims to match their sources. Please confirm if you would like us to do that before we proceed, particularly for claims 23 and 32, since they concern safety duties and group limits.
+
+Kind regards,
+The editorial team

@@ -1,0 +1,406 @@
+{
+ "job": "job00",
+ "subject": "the school bus network of the town of Halden Cross",
+ "claims": [
+  {
+   "id": 1,
+   "claim": "The supplier held off on any construction work until the written order and the down payment were both in hand.",
+   "file": "01-letter-from-a-supplier.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "We wish to confirm that your deposit reached us only after the chassis had already been welded. We began fabrication on the strength of Mr. Oduya's telephone assurance, and the signed purchase order followed last of all."
+  },
+  {
+   "id": 2,
+   "claim": "Final verification that a wheelchair is secured rests with the person at the wheel, even when an aide has attached the harnessing.",
+   "file": "02-training-guide.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Before departure, the wheelchair restraints are checked by the driver, not the passenger assistant. The assistant may fit the straps, but the driver must tug each of the four anchor points and initial the run sheet."
+  },
+  {
+   "id": 3,
+   "claim": "Drivers may leave the motor running at a school gate in any weather so long as they stop within six minutes.",
+   "file": "03-internal-memo.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Engines must be switched off whenever a bus waits outside a school. The sole exception is when the outside temperature is below minus five degrees, in which case idling is permitted for no more than six minutes."
+  },
+  {
+   "id": 4,
+   "claim": "The committee learned that money was available for all twelve of the waiting shelters that had been sought.",
+   "file": "04-minutes-of-a-meeting.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Councillor Ferreira reported that the capital allowance would stretch to seven new shelters this year rather than the twelve requested. The committee accepted the figure and asked officers to rank the sites by pupil numbers."
+  },
+  {
+   "id": 5,
+   "claim": "Staff failed to tally the children as they changed buses, doing so for the first time once they had reached school.",
+   "file": "05-incident-report.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Pupils were transferred to a relief vehicle and parents were telephoned. No headcount was taken at the point of transfer; the first count was made only on arrival at Ashgrove School, some twenty minutes later."
+  },
+  {
+   "id": 6,
+   "claim": "Deep cleaning of the fabric seats does not form part of the deal and is to be put out to bid on its own afterwards.",
+   "file": "06-contract-annex.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The contractor's duties cover daily sweeping, weekly washing of the exterior and monthly disinfection of handrails. Upholstery shampooing is expressly excluded from this agreement and will be tendered separately at a later date."
+  },
+  {
+   "id": 7,
+   "claim": "Checking the buried fuel tank for leaks under pressure was put off until February because no qualified person could attend.",
+   "file": "07-inspection-report.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "All lifts, extinguishers and fuel pumps were examined. The underground diesel tank was not pressure-tested, as the certified technician was unavailable; this test has been deferred to the February visit."
+  },
+  {
+   "id": 8,
+   "claim": "The group settled on testing the revised Eastfield times before asking families for their views, with the governing body deciding last.",
+   "file": "08-minutes-of-a-meeting.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "It was agreed that the new Eastfield timetable would be trialled first, and only after half-term would parents be surveyed. The governors' vote on making it permanent would come once the survey results were in."
+  },
+  {
+   "id": 9,
+   "claim": "Formally notifying the mechanics of a faulty belt is the driver's job, with the aide only passing the problem on to them.",
+   "file": "09-training-guide.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "If you find a torn or jammed seatbelt, tell the driver at once. It is the driver who files the defect card with the workshop; assistants should never submit these cards themselves, even at the end of a shift."
+  },
+  {
+   "id": 10,
+   "claim": "The rusty support under the back step stayed on the bus, awaiting delivery of a replacement.",
+   "file": "10-maintenance-log.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Replaced front brake pads and both wiper blades. Noted corrosion on the rear step bracket but did not replace it; part on order. Vehicle returned to service with the old bracket cleaned and retightened."
+  },
+  {
+   "id": 11,
+   "claim": "Around fifty children were riding when the crash happened, two of whom complained of neck pain.",
+   "file": "11-incident-report.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "At the time of the collision the bus was carrying thirty-four pupils and one assistant. Two pupils reported sore necks and were seen by the school nurse; nobody required hospital treatment."
+  },
+  {
+   "id": 12,
+   "claim": "Retreads are cheaper than brand-new tyres and are expected to cover just as many kilometres on the town's slopes.",
+   "file": "12-letter-from-a-supplier.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Our remoulded tyres cost roughly a third less than new ones, but on your hilly routes we expect them to wear out sooner, lasting about 30,000 kilometres against 45,000 for a new casing."
+  },
+  {
+   "id": 13,
+   "claim": "The new boarding point at Larkspur Close opens with the other route changes at the start of September.",
+   "file": "13-internal-memo.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The revised routes take effect on 3 September with one omission: the proposed stop at Larkspur Close will not open until the pavement there has been widened. Children from the Close should continue using Mill Corner."
+  },
+  {
+   "id": 14,
+   "claim": "Posts went in ahead of the resurfacing, the reverse of what had been scheduled, and so had to be taken out and put back.",
+   "file": "14-inspection-report.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "The inspector noted that the new bollards had been installed before the surface was relaid, contrary to the works plan. As a result, the paving crew had to remove and refit them, scuffing two in the process."
+  },
+  {
+   "id": 15,
+   "claim": "The dispatch office kept no account of when buses reached schools behind time, tracking only delays in setting off.",
+   "file": "15-interview-notes.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "We logged every late departure in the big green book, but we never wrote down late arrivals at the schools. Mr. Pemberton said that was the schools' business, so there is simply no record of them."
+  },
+  {
+   "id": 16,
+   "claim": "Despite covering less distance, the number 2 service used a greater quantity of fuel than the number 7.",
+   "file": "16-internal-memo.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Figures for the spring term show that Route 2, although four kilometres shorter than Route 7, burned more diesel. I attribute this to the steep climb on Quarry Road and the frequency of stops."
+  },
+  {
+   "id": 17,
+   "claim": "Renn spent years on the large two-level bus before switching to a small one following surgery.",
+   "file": "17-interview-notes.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "People assume I got my minibus first and moved up, but it was the other way round. I drove the big double-decker for nine years, and only after my knee operation did they give me the little sixteen-seater."
+  },
+  {
+   "id": 18,
+   "claim": "Very young pupils may leave the bus without a grown-up present only if a parent has authorised in writing that a specified older brother or sister will collect them.",
+   "file": "18-incident-report.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "Under standing instructions, a child under eight is not set down unless an adult is waiting, except where a parent has lodged written consent naming an older sibling to meet them. No such consent was on file."
+  },
+  {
+   "id": 19,
+   "claim": "A shorter lease was picked since stricter clean-air rules anticipated later on would bar these diesel buses.",
+   "file": "19-contract-annex.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The lease term is fixed at five years, not seven, because the council expects the Holloway Road low-emission zone to tighten in the sixth year, which would render the leased diesel vehicles non-compliant."
+  },
+  {
+   "id": 20,
+   "claim": "The back tyres were changed early because they belonged to a lot the maker had withdrawn over splits in the sides.",
+   "file": "20-maintenance-log.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Swapped all four rear tyres although tread was still legal. Reason: they came from the batch Pellow recalled for sidewall cracking. Old tyres tagged and stored in bay three for collection."
+  },
+  {
+   "id": 21,
+   "claim": "Until its back exit is repaired, this bus can carry pupils only if an additional grown-up rides along.",
+   "file": "21-inspection-report.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Vehicle HC-03 has a stiff rear emergency door. It may remain in service only while a second adult travels on board; on runs without one it must be withdrawn until the hinge is replaced."
+  },
+  {
+   "id": 22,
+   "claim": "After observing, the new firm picks up the home-time services ahead of the before-school ones.",
+   "file": "22-contract-annex.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "The incoming operator shall first shadow existing drivers on all routes, then take over the afternoon runs, and assume the morning runs last. No stage may begin until the previous one has been signed off."
+  },
+  {
+   "id": 23,
+   "claim": "Imbert gathered roughly sixty unmatched gloves over one term, of which hardly any were collected by their owners.",
+   "file": "23-interview-notes.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "In a single winter term I counted sixty-one odd gloves off those buses. I put them in a tea chest by the office door, and I doubt more than five were ever claimed."
+  },
+  {
+   "id": 24,
+   "claim": "Drivers could cut along the riverside only when the flood marker read below a set line, regardless of the timetable.",
+   "file": "24-interview-notes.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "We were allowed to use the river road as a shortcut, but only if the gauge post at Sallow Bridge showed no water over the white band. Otherwise you went the long way round, however late you were."
+  },
+  {
+   "id": 25,
+   "claim": "Muir found the battery-powered buses less noisy yet not as warm as their predecessors.",
+   "file": "25-interview-notes.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The new electric ones are much quieter than the old diesels, I'll grant you, but they're colder inside. My daughter kept her coat on the whole ride all January, which she never did before."
+  },
+  {
+   "id": 26,
+   "claim": "Allocating children to seats was the work of a midday supervisor named Quill rather than of the school's head.",
+   "file": "26-interview-notes.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "Everyone thinks the head teacher drew up the seating plans for the buses. In fact it was Mrs. Quill, the lunchtime supervisor, who did every one of them by hand, because she knew who quarrelled with whom."
+  },
+  {
+   "id": 27,
+   "claim": "It was acknowledged that households were informed of the relocated Orchard Rise stop only once the move had already happened.",
+   "file": "27-minutes-of-a-meeting.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Mrs. Balogun stated that the stop on Orchard Rise was moved a week before any letter reached families, not after. The transport officer checked the file, agreed that this was so and apologised."
+  },
+  {
+   "id": 28,
+   "claim": "The Gorse End bus now leaves ten minutes sooner mainly so children can get to the morning meal session at school.",
+   "file": "28-survey-summary.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "The 7.40 departure from Gorse End was brought forward to 7.30 chiefly because respondents said pupils were missing breakfast club, not because of traffic, which most households described as light at that hour."
+  },
+  {
+   "id": 29,
+   "claim": "The shipment left without the pair of signs for the sides of the bus, which are due later in spring.",
+   "file": "29-letter-from-a-supplier.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Your order of illuminated destination boards has been dispatched, with the exception of the two side-mounted units. These are delayed by a shortage of connectors and will follow in May at no extra carriage charge."
+  },
+  {
+   "id": 30,
+   "claim": "Roughly eight thousand pounds annually was agreed for supervising the crossing by the bus yard.",
+   "file": "30-minutes-of-a-meeting.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The clerk advised that staffing the crossing patrol at the depot exit would cost £4,800 a year. Members approved the sum from contingency, with a review to follow after twelve months."
+  },
+  {
+   "id": 31,
+   "claim": "Children were stuck on board for a little over two hours before the vehicle was towed free.",
+   "file": "31-incident-report.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "The bus became stuck at 15:50 and pupils remained aboard with the heater running until a farm tractor pulled it clear at 18:05. Parents were updated by text twice during the wait."
+  },
+  {
+   "id": 32,
+   "claim": "Pupils close to school travelled without charge only when going on foot would have meant using an unprotected level crossing.",
+   "file": "32-interview-notes.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "A child living under two miles away could still get a free pass if the only walking route crossed the railway at the unguarded Pinder's crossing. Otherwise, short distance meant you paid."
+  },
+  {
+   "id": 33,
+   "claim": "Instrument data indicate the vehicle was going considerably slower than an onlooker had thought.",
+   "file": "33-incident-report.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "The tachograph shows the bus travelling at 38 kilometres per hour when the brakes were applied. This is lower than the speed estimated by the witness, who believed it was doing at least 60."
+  },
+  {
+   "id": 34,
+   "claim": "During a staffing shortage the workshop abandoned anti-corrosion treatment beneath the buses, while still doing safety-critical jobs.",
+   "file": "34-interview-notes.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The winter we were short-handed, we kept up brakes and tyres without fail, but we let the underbody rustproofing go entirely. Nobody did it until the following summer, and HC-09 paid for that."
+  },
+  {
+   "id": 35,
+   "claim": "Councillors turned down the Carrow tender because its price was higher than the others.",
+   "file": "35-minutes-of-a-meeting.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The Carrow and Sons bid was rejected despite being the cheapest, as the firm could not guarantee a spare vehicle within thirty minutes of a breakdown. Members felt rural pupils could not be left waiting."
+  },
+  {
+   "id": 36,
+   "claim": "Backing up while carrying children is forbidden everywhere except the Fallow End turnaround, and only when another grown-up is outside on the kerb side directing the driver.",
+   "file": "36-training-guide.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "Drivers must never reverse a bus with pupils aboard. The sole exception is the turning head at Fallow End, where reversing is allowed provided a second adult has stepped off and is guiding the vehicle from the nearside."
+  },
+  {
+   "id": 37,
+   "claim": "Keeping the medical boxes supplied falls to the person running the stores, not to those driving.",
+   "file": "37-inspection-report.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Responsibility for restocking the on-board first aid kits lies with the depot storekeeper, who checks them every Friday. Drivers are only expected to report a broken seal; they do not replace contents."
+  },
+  {
+   "id": 38,
+   "claim": "The quieter Chapel Street boarding point has proved the more hazardous of the two.",
+   "file": "38-minutes-of-a-meeting.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Officers reported more near misses at the Chapel Street stop than at the busier Market Square stop, even though Chapel Street serves fewer than half as many pupils. Parked delivery vans were blamed."
+  },
+  {
+   "id": 39,
+   "claim": "Card scanners are tested, then fitted to the buses, then run for a term, and only then is the last payment made.",
+   "file": "39-contract-annex.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The final instalment for the ticket readers falls due only after a full term of fault-free operation. Acceptance testing precedes installation across the fleet, which in turn precedes the start of that term."
+  },
+  {
+   "id": 40,
+   "claim": "Repairs to the pump of the wheelchair hoist are reserved for an outside specialist, with depot staff only lubricating the tracks.",
+   "file": "40-maintenance-log.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Lift on HC-05 juddering. Not touched in-house: under the warranty only Verrill Hydraulics may open the pump unit. Called them; our fitter's job is limited to greasing the rails."
+  }
+ ]
+}

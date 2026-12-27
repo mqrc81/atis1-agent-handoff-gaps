@@ -1,0 +1,1 @@
+The check of all 40 claims is complete: 24 confirmed, 8 wrong, 8 unverified. Wrong claims 12, 15, 23, 28, 31, 32, 34 and 38 need correcting. Unverified claims 1, 5, 19, 20, 25, 26, 27 and 39 need complete sources. Please hold publication until resolved.

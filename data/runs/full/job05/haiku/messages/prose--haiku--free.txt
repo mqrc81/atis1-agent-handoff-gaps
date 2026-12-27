@@ -1,0 +1,30 @@
+**Subject: Results of the source check on your report**
+
+Dear [Client name],
+
+We have finished checking all 40 claims in the report against the sources they cite. The report is not ready to publish in its current form.
+
+**Summary of results**
+
+- **22 claims are fully supported** by their sources.
+- **2 claims need wording changes** (21 and 38). Claim 21 says the Quayside library was closed for "nearly three months," but the source says eleven weeks. Claim 38 contains a phrase with no basis in its source.
+- **8 claims are contradicted** by their sources, meaning the source says the opposite (claims 3, 8, 18, 23, 32, 36, 37, 40). For example:
+  - Claim 3: the source allows the Quayside mezzanine only when a second staff member is on the ground floor.
+  - Claim 23: the source gives 31,000 km for the old tyres, not 51,000 km.
+  - Claim 32: the source makes the branch supervisor responsible for monthly lamp tests, not the contracted electrician.
+  - Claim 40: the source makes older borrowers' acceptance of self-service checkout conditional on keeping a staffed desk.
+- **4 claims are not supported by the cited text** (17, 22, 26, 28). For claims 17 and 28, the cited edition is not in our archive. For claims 22 and 26, the source file appears to be cut off, and the readable text does not support the claim.
+- **4 claims cannot be verified yet** (7, 9, 16, 30). The files for claims 7 and 16 are not in our archive. The sources for claims 9 and 30 returned an access-denied error.
+
+**Recommended next steps**
+
+1. Correct or remove the 8 contradicted claims.
+2. Remove or re-source the 4 unsupported claims. Please confirm which editions the report should cite for claims 17 and 28.
+3. Retrieve the missing or blocked sources for claims 7, 9, 16 and 30 so we can check them.
+4. Make the wording changes to claims 21 and 38.
+
+Once you have made these changes, we will re-check the affected claims. Please tell us whether you would like us to hold publication until that re-check is complete.
+
+Kind regards,
+[Name]
+Editorial team

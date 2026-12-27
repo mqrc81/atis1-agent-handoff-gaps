@@ -1,0 +1,19 @@
+# Report on the Jammed Penstock
+
+Incident report · Edition 4 · 2028-08
+
+This report concerns the penstock at the seaward end of the Mill Leat culvert, where the leat passes beneath the quay wall and discharges onto the foreshore. It has been prepared for the Parish Flood Committee by the deputy clerk, using the warden's daybook, the maintenance file held at the parish room, and conversations with those who attended. Its purpose is to record what is known and to recommend changes. It is not intended to apportion blame.
+
+The penstock is a cast iron gate sliding in a frame set into the masonry, raised and lowered by a handwheel on the quay above. In ordinary conditions it stands open so that the leat can drain freely. It is closed when high water is expected to back up the culvert toward the gardens behind Mill Row. The frame is thought to date from the rebuilding of the quay, and the gate itself was replaced within living memory, although the file contains no invoice or drawing to confirm when. The handwheel is secured by a chain and padlock, with one key kept by the duty warden and a spare in the parish room cabinet.
+
+Routine care has consisted of greasing the exposed threads and clearing weed from the screen on the landward side. The daybook shows that the screen was cleared regularly through the autumn, usually by Mr Penhale or by whichever warden was passing. Entries for greasing are much thinner. Several read only "checked", with no indication of whether the wheel was turned or merely looked at. No written instruction sets out how often the gate should be run through its full travel, and those asked gave differing answers, ranging from monthly to whenever a warning came in.
+
+The lower part of the frame cannot be seen from the quay. It can be examined only from the foreshore at low water, by way of the steps beside the old lime store, which are slippery and have no handrail. No record was found of anyone having made that examination during the current year. A resident of Mill Row, Mrs Tregear, mentioned that the gate had sounded harsh when last worked, a grinding she could hear from her back door. She had not reported it, not knowing to whom such a thing should go.
+
+The events themselves can be set out briefly, as the daybook entries for the period are short and agree with the recollections of those involved.
+
+The penstock stuck half open on Monday evening and could not be moved until a fitter freed the spindle on Friday afternoon. Tides in the interval were fortunately small.
+
+Afterwards the warden and Mr Penhale examined the gate and frame from the foreshore. They found a quantity of grit and shell packed into the bottom of the guides, together with a short length of waterlogged timber that may have come down the leat or been thrown up from the beach. The guides showed heavy rust scale on the seaward face, and one of the fixing bolts for the upper bracket was loose. It is not possible to say with certainty which of these mattered most. The likeliest explanation is that several small defects had accumulated unnoticed.
+
+The following measures are recommended. First, the gate should be run fully down and fully up on the first Saturday of each month, with the date, the name of the person and any stiffness or noise written in the daybook. Secondly, the foreshore side of the frame should be inspected and cleared each quarter by two people together. Thirdly, a handrail should be fixed to the lime store steps before that work becomes a regular duty. Fourthly, the telephone number of the duty warden should be posted beside the padlock and printed in the parish newsletter, so that a neighbour who hears or sees something amiss knows where to take it. Lastly, the clerk should open a proper maintenance sheet for the penstock, beginning with measurements and photographs of the frame as it now stands.

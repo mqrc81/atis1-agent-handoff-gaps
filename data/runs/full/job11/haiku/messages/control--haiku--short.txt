@@ -1,0 +1,1 @@
+We checked all 40 claims against their sources. 23 are confirmed, 9 are wrong, and 8 could not be verified: their sources are missing, blocked, truncated, or from the wrong edition. Please do not rely on the report until the wrong and unverified claims are corrected and rechecked.

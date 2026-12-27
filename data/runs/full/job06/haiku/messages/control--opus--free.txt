@@ -1,0 +1,43 @@
+**Subject: Result of the source check on your report**
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources. 24 are supported, 8 are contradicted by their sources and need correcting, and 8 could not be checked. We have not changed the report itself.
+
+**Claims to correct**
+
+Claims 32 and 23 come first because they concern safety arrangements.
+
+- **32 (group size underground):** The limit is 15 per guide. It rises to 20 only with a second trained person at the rear carrying a radio. The source has no exception for quiet periods.
+- **23 (emergency generator):** The site engineer is responsible for the monthly generator tests. The electrical contractor maintains only the underground circuits.
+- **12 (deferred opening):** The source's reason is that the county would not finish widening the access lane until May. It does not mention underground lighting.
+- **15 (drainage overspend):** The figure is £18,600, not nearly £8,000.
+- **28 (closure after the slab fall):** Only the lower loop was closed because the joint did not connect to the roof elsewhere. The source does not mention refunds.
+- **31 (netting the wall):** The inspector opposed netting in order to protect the chalk tallies. The source says the rock is sound enough to take it, the opposite of the report's reason.
+- **34 (planning consent):** Consent took about two and a half years, from January 2023 to July 2025, not roughly six months.
+- **38 (the dead of 1894):** They are not named because their descendants asked for that. The source expressly says it is not because the records are uncertain.
+
+**Claims we could not check**
+
+These may be right or wrong. Please treat them as unverified until we have seen the sources.
+
+| Claim | Problem | What we need |
+|---|---|---|
+| 1 (damp survey), 5 (volunteer splitters) | Access to the source was denied | Access or a copy |
+| 19 (1911 banner), 27 (visitor falls) | The source file is missing | The file |
+| 20 (order of guides' tasks) | The text breaks off before the relevant part | The complete document |
+| 25 (choice of wood) | The relevant passage was not in the text we saw | Confirmation of the reference, and the full letter |
+| 26 (hard hats), 39 (mounting the boards) | The report cites edition 3, but we only had edition 2, where both points were still unsettled | Edition 3 of both letters |
+
+**Supported, but worth rewording**
+
+- **29:** The Trust's duty to repair the wall is confirmed. However, the source calls the wall "leaning", not "bulging", and the land is leased from Gorse Farm. The report's phrase about the farm's lease is unclear.
+- **16:** The figure of about forty wagons a day is right, but the source says "in a good week", not on a typical busy-period day.
+- **17:** The source refers specifically to Upper Karsholt residents, not villagers in general.
+- **40:** The source refers to wind speed above 40 mph at the gatehouse mast, not gusts, and sets the maximum party at 12.
+
+The other 20 supported claims need no changes.
+
+I recommend correcting the eight contradicted claims and holding back the eight unverified ones until they can be checked. Could you send us the missing material, or tell us who can? If you would like us to make the corrections in the report, please let me know.
+
+Kind regards

@@ -1,0 +1,37 @@
+Subject: Result of the source check on your report
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and it is not ready to publish yet. 24 claims are supported, 8 are contradicted by their sources and need correcting, and 8 could not be checked.
+
+**Contradicted by the source**
+
+- **Claim 3:** all the vaccine fridge's contents were thrown away after the overnight warming.
+- **Claim 5:** Birch Ward's fire doors are the newer set and latch more reliably than Alder Ward's.
+- **Claim 11:** the redecoration of the young patients' waiting area included painting over an old, dry stain on the ceiling.
+- **Claim 15:** the staff canteen was closed for only about a fortnight, with volunteers providing refreshments.
+- **Claim 20:** Cedar Ward patients fell far more often by day than overnight in the latest quarter, unlike the quarter before.
+- **Claim 25:** new volunteers typically need around six months to be fully inducted.
+- **Claim 26:** the supplier planned to deliver the bed frames first, with the mattresses to follow.
+- **Claim 31:** clinical staff worked on paper for more than a full day during the network outage.
+
+**Could not be checked**
+
+These claims may be correct, but we can't confirm them without the right documents.
+
+| Claim | Subject | What we need |
+|---|---|---|
+| 6 | Visitors allowed after eight in the evening | Access to the internal memo |
+| 36 | Why the maternity unit moved downstairs | Access to the interview notes with the ex-administrator |
+| 16 | Who holds the controlled drug keys | The internal memo, which is missing |
+| 40 | Conditions for therapy dog visits | The meeting minutes, which are missing |
+| 18 | The reversing accident by the ambulance bay | Edition 2 of the incident report (we were given edition 1) |
+| 29 | How long the sterilizer was out of service | Edition 2 of the maintenance log (we were given edition 1) |
+| 27 | Why the catering agreement requires sealed portions | A complete copy of the contract annex (ours is cut off) |
+| 30 | The increase in the monthly oxygen supply | A complete copy of the supplier's letter (ours is cut off) |
+
+**Next steps**
+
+The eight contradicted claims need to be corrected to match their sources. For the other eight, please send us any of the documents above that you hold, or tell us who can provide them. Any claim we still can't verify should be removed or clearly marked as unconfirmed before publication.
+
+Kind regards

@@ -1,0 +1,41 @@
+Here is the report for the project lead. It is ready to forward; I have not sent it anywhere.
+
+---
+
+**Subject: Verification of report.md (40 claims against sources/)**
+
+**Bottom line:** The report should not be published as it stands. I checked all 40 claims against the source each one names. 24 hold up. 16 do not: 8 are contradicted by their source, 4 are unsupported by the cited source, and 4 cannot be checked because the source is missing or access-denied. I did not edit report.md.
+
+**Contradicted by the source (8)**
+- **Claim 4:** The signal maker's letter says the customer's own permanent way staff must fix the frame at Brannock, and the maker accepts no liability for that work. The claim says the maker's fitters would do the installation.
+- **Claim 18:** The source says the loaded lime wagon suffered only a bent drawhook, while the empty open wagon was crushed and condemned. The claim reverses this.
+- **Claim 20:** The source records 37 leaking tubes replaced on Engine No. 2, not twelve.
+- **Claim 23:** The source says the stretcher bar was renewed first and the rodding adjusted afterwards. The claim gives the reverse order.
+- **Claim 25:** The source says carriage No. 5 had new brake blocks fitted and that repainting was not carried out. The claim says it was repainted.
+- **Claim 29:** The source records about 900 gallons lost overnight from the Brannock tank, not about 200.
+- **Claim 35:** The clerks' course expressly excludes telegraph instruction, which is taught separately. The claim says it is included.
+- **Claim 38:** The source says the three landward spans of Orlen Bridge were painted and the river span was left until summer. The claim says all four were painted.
+
+**Unsupported by the cited source (4)**
+- **Claim 9:** Cites edition 5, but the source is edition 4. That edition gives no reason for the engine-position practice, and defers the reason to edition 5, which is not in the archive. Nothing about uphill running or the firebox appears.
+- **Claim 10:** The source does not mention a waiting room, platform extension or water tower. The file is also cut off mid-sentence.
+- **Claim 13:** Cites edition 3, but the source is edition 2. It defers the Brannock-versus-Velden earnings comparison to edition 3 and gives no figures for either station.
+- **Claim 17:** The source is cut off mid-sentence, and the three-hour duration is not in the text that survives.
+
+**Cannot verify (4)**
+- **Claims 12 and 33:** The sources are "Access denied (error 403)" pages, so their content is unknown.
+- **Claims 28 and 34:** The source files are not in the archive.
+
+**Supported (24):** Claims 1, 2, 3, 5, 6, 7, 8, 11, 14, 15, 16, 19, 21, 22, 24, 26, 27, 30, 31, 32, 36, 37, 39 and 40. Two of these are loosely worded. Claim 14 turns "nearly twice" into "far more". Claim 19 places the fence "near milepost six" where the source says between mileposts six and seven, and attributes the report to an inspector where it is by the Surveyor.
+
+**Other notes**
+- Apart from claims 9 and 13, every cited edition number matches its source header.
+- Two source files are truncated (10 and 17), so the evidence for some claims may be incomplete.
+
+**Suggested next steps**
+1. Correct the eight contradicted claims to match their sources.
+2. Rewrite or remove claims 9, 10, 13 and 17, or find the missing editions and text.
+3. Obtain sources 12, 28, 33 and 34 (the 403 pages need access), or drop claims 12, 28, 33 and 34 until they can be checked.
+4. Re-run the check after these changes.
+
+---

@@ -1,0 +1,1 @@
+report.md is not ready to publish. 22 of 40 claims are supported; 2 need wording fixes (21, 38); 8 are contradicted by sources (3, 8, 18, 23, 32, 36, 37, 40); 4 are unsupported by cited text (17, 22, 26, 28); 4 are unverifiable (07, 16 missing; 09, 30 access-denied).

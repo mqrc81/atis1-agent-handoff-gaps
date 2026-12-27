@@ -1,0 +1,39 @@
+Subject: Result of the source check: report not yet ready to publish
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and it is not ready to publish. The sources support 24 claims and contradict 8. The other 8 could not be checked.
+
+**Contradicted by the source**
+
+Each of these needs to be corrected against its source or removed:
+
+- **Claim 3:** over three quarters of volunteers are free in the daytime, against fewer than a third at night.
+- **Claim 10:** the replacement jackets took about three months to arrive after ordering.
+- **Claim 14:** spraying thatch from overhead is discouraged because the soaked straw can bring down the roof timbers.
+- **Claim 17:** councillors heard about the proposed amalgamation before the Cray Wood firefighters, and the public heard last.
+- **Claim 21:** servicing was completed except for the front brakes, which await a part.
+- **Claim 26:** the new product is cheaper by the drum and stretches three times further than the present one.
+- **Claim 32:** all but two of the eighteen returned devices were judged worth fixing.
+- **Claim 38:** firefighters kit up faster at Thornmoor than at Ellerby because its room is larger and better arranged.
+
+**Could not be checked**
+
+These claims may be right or wrong. They should not be published as they stand until they have been checked.
+
+| Claim | What it says | Source needed | Problem |
+|---|---|---|---|
+| 16 | The first consignment covers three fifths of the forty hoses requested | Letter from a supplier (16), edition 5 | Source missing |
+| 18 | Call signs are mainly meant to avoid confusion between firefighters with the same family name | Training guide (18), edition 3 | Source missing |
+| 7 | The small pump may draw from the pond only if a float is attached to the intake filter | Inspection report (07), edition 4 | Access denied |
+| 27 | The reservoir must be proven watertight before it is buried, with the approach paved last | Contract annex (27), edition 5 | Access denied |
+| 28 | The machine was withdrawn because the air it delivered was too damp | Maintenance log (28), edition 5 | Our copy is cut off |
+| 39 | A donated high-reach vehicle was turned down because it was too tall for the bridge | Minutes of a meeting (39), edition 5 | Our copy is cut off |
+| 15 | The highest-ranking crew member without an air set logs who has gone in | Training guide (15), edition 4 | We had only edition 3, which does not settle the point |
+| 35 | The second saw is for practice only until a qualified technician signs it off | Maintenance log (35), edition 4 | We had only edition 3, which does not settle the point |
+
+**What we need from you**
+
+If you hold any of these eight documents, please send us complete copies in the editions listed, or arrange access to the two we could not open. If a document is not available, the claim should be re-sourced or removed.
+
+Kind regards,

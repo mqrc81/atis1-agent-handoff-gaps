@@ -1,0 +1,35 @@
+**Subject: Fact-check result for the flood report**
+
+Dear [client name],
+
+We have finished checking the report's 40 claims against their source documents. The report is not ready for publication, and we have not yet changed it.
+
+Of the 40 claims, 24 are supported by their sources, 8 are contradicted by them, 4 are not supported by the source text, and 4 could not be checked.
+
+**Claims contradicted by their sources (need correcting):**
+- **Claim 5:** 78 of the 312 metres of north wall needed repointing, about a quarter, not more than half.
+- **Claim 8:** Miller's Cut, not Saltings, is the harder gate to wind.
+- **Claim 14:** Water backing up through the old surface drain caused more cellar flooding than waves over the quay.
+- **Claim 18:** Trethewey denies the wall was curved to spare the Customs House garden. The source gives soft mud as the reason.
+- **Claim 19:** Pascoe Brothers submitted the cheaper tender. Ridgeway Marine offered the earlier finish, about five weeks sooner.
+- **Claim 24:** The outfall ran from 30 June to 21 September, about twelve weeks late, not two.
+- **Claim 25:** The clerk's £500 spending authority applies only while a flood warning is in force and a committee member has been told beforehand. It is not unconditional.
+- **Claim 26:** The toe stones failed first, and overtopping scoured the crest afterwards. The report reverses this order.
+
+**Claims the source text does not support (need correcting or removing):**
+- **Claim 11:** The source says the length of the tide-data outage had not been settled. It does not mention ten weeks or manual readings. The claim also cites edition 2, but the file is edition 1.
+- **Claim 28:** The Crago interview notes are cut off mid-sentence and say nothing about a night visit.
+- **Claim 32:** The warden handbook (edition 1) says the order of tasks had not been settled. It does not mention Harbour Cottages or the school. The claim also cites edition 2.
+- **Claim 40:** The geotextile letter is cut off before any mention of tear resistance or drainage.
+
+**Claims we could not check (need sources restored or the claims dropped):**
+- **Claims 1 and 29:** The source files returned "access denied" (error 403).
+- **Claims 10 and 34:** The source files are missing from the folder.
+
+Claim 30 is supported with one caveat. Nance remembered the lamps going out before the siren. The power failure is our inference from that, and the source does not use the phrase.
+
+Before publication, the eight contradicted claims need correcting, and the four unsupported claims need correcting or removing. The four unchecked claims need their sources restored or should be dropped. Please tell us how you would like the report amended, and we will make the changes. We can also send the full claim-by-claim table.
+
+Kind regards,
+[Name]
+[Team]

@@ -1,0 +1,26 @@
+Subject: Fact-check result for the report
+
+Dear [Client name],
+
+We have finished checking the 40 claims in the report against their sources. The report is not ready to publish. Of the 40 claims, 24 are supported by their sources, 8 are contradicted by them, and 8 could not be checked.
+
+**Contradicted by the sources (8).** These need to be corrected or removed:
+- Claim 7: spare machines used for indoor lessons must have tyres changed once tread falls under one millimetre.
+- Claim 10: only a handful of the night's flat tyres were on bikes retrieved from Foundry Road.
+- Claim 12: evening top-ups of the Crane Heights racks go ahead regardless of how cold the road surface is.
+- Claim 17: fixing the uneven ground at Abbey Walk fell to the company running the bikes.
+- Claim 18: users rated the phone application more highly than the card for releasing a bicycle.
+- Claim 23: nearly half of the sampled machines were found too defective to rent out.
+- Claim 31: trips during the working week lasted longer than weekend outings.
+- Claim 39: the weekly group outing was called off whenever it rained.
+
+**Could not be checked (8).** These need the source material, or the claims should be dropped:
+- Source missing: claims 6 and 37.
+- Access denied: claims 1 and 11.
+- Source text cut off: claims 21 and 35.
+- Only an earlier edition than the one cited was available, and it does not settle the point: claims 9 and 40.
+
+We recommend holding publication until the contradicted claims are corrected or removed and the unchecked claims are either verified or dropped. If you send the missing or complete sources, or revised wording for the affected claims, we will recheck them.
+
+Kind regards,
+The Editorial Team

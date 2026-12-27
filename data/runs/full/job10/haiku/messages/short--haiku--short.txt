@@ -1,0 +1,1 @@
+We checked all 40 claims in the report against their sources. 24 match. 8 are contradicted by sources, 2 lack support, and 6 could not be checked because sources were missing, denied, or truncated. We are holding the report until these issues are resolved.

@@ -1,0 +1,37 @@
+Subject: Fact-check results for the report
+
+Dear [client name],
+
+We have now checked all 40 claims in the report against their source documents. The report is not ready to publish yet.
+
+- **24 claims** are confirmed by their sources.
+- **8 claims** are contradicted by their sources and need correcting.
+- **8 claims** could not be verified because the source material is missing, incomplete, or the wrong edition.
+
+**Claims to correct**
+
+- **Claim 2:** The Heron's steering blade took about seven weeks, not one week. The first oak split and the work had to be restarted.
+- **Claim 4:** The comparison is reversed. The Grebe, the younger boat by nine years, has markedly more corrosion below the waterline than the Kittiwake.
+- **Claim 13:** Three people were recovered from the water, not one. One of them was treated for a broken wrist.
+- **Claim 20:** The red oxide compound costs more per tin than the tar varnish, not less. Its longer life (roughly twice as long) is correct.
+- **Claim 26:** The Fallow Point midday stop was dropped because silting left too little depth for the larger boats. The minutes say passenger numbers there remain healthy.
+- **Claim 28:** The watchman's post was kept because the insurers require a person on site while boilers are banked, not because of thefts at the quay.
+- **Claim 36:** The permitted pressure was reduced because the safety valve is an obsolete pattern for which no tested spring is available. The shell and tubes were judged satisfactory.
+- **Claim 38:** The section cut before printing covered freight charges. Sailing times were covered by the questionnaire.
+
+**Claims we could not check**
+
+- **Claims 15 and 17:** The source files stop mid-sentence, before the passages in question. Complete copies are needed.
+- **Claims 16 and 32:** These cite edition 3, but we hold only edition 2, which says the matter will be covered in edition 3. We need edition 3.
+- **Claims 21 and 30:** The source files contain access-denied errors instead of the documents. We need the actual memo and report.
+- **Claims 25 and 34:** The source documents were not among the files we received.
+
+**Wording to tighten**
+
+- **Claim 19:** The willingness to pay more applies to most Hollin respondents, not all. We will add that qualification.
+
+We apologise for these errors. Unless you object, we will correct the eight wrong claims as set out above. For the eight unverified claims, we will either check them once we have the complete sources or remove them before publication. If you can provide the missing documents, please send them and we will complete the check promptly.
+
+Kind regards,
+[Your name]
+[Team name]

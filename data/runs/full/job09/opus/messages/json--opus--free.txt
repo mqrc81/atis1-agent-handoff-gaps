@@ -1,0 +1,39 @@
+Subject: Result of the source check on your report
+
+Hello,
+
+We have checked the report's 40 claims against their sources, and it is not ready to publish yet. 24 claims are confirmed, 8 are wrong and need correcting, and 8 could not be checked because the source files we have are missing, incomplete or the wrong edition.
+
+**Claims to correct**
+
+- **16, leaf fall:** The contractor is not responsible for sweeping up leaves. The contract annex expressly excludes it, and it stays with the city's street cleansing department.
+- **17, questionnaires:** Ward volunteers only distributed them. The analysis was done by Valdorne Polytechnic students supervised by Dr. Imre Castellan.
+- **22, canopy totals:** Trees in private gardens were left out of the figures, not counted, because they could not be reliably distinguished in the aerial imagery.
+- **23, hollowed willow:** The inspector did advise cutting it back hard and keeping it, but because of a roosting colony of pipistrelle bats, not because its roots were holding up the riverbank.
+- **25, extra pruning workers:** The source says six workers in two crews of three, not twelve in four teams.
+- **26, street held over until autumn:** This is Lantern Street. Bell Street goes ahead in spring as planned.
+- **32, metal grates:** They were removed because the trunks had thickened and the grates were cutting into the bark. The source does not mention pedestrians tripping.
+- **38, trees withheld by the nursery:** These are the twenty-five whitebeams. The maples are being delivered with the limes.
+
+**Claims we could not check**
+
+These may be right or wrong; we cannot say either way until we have the sources.
+
+| Claim | Subject | Source needed | Problem with our copy |
+|---|---|---|---|
+| 3 | Who waters young trees for the first two summers | Meeting minutes (source 03), edition 2 | File missing |
+| 7 | Order in which the wards were surveyed | Survey summary (source 07), edition 3 | Cut off before the relevant passage |
+| 9 | Duration of the Cathedral Walk radar checks | Inspection report (source 09), edition 3 | Only an "access denied" page |
+| 13 | Hardiness of ginkgo compared with silver birch | Survey summary (source 13), edition 3 | We have edition 2, which leaves the point open |
+| 15 | Rules for planting within four metres of an entrance | Meeting minutes (source 15), edition 5 | File missing |
+| 24 | Who pays for pavement damage caused by roots | Contract annex (source 24), edition 4 | Cut off before the relevant passage |
+| 34 | Wind speed at which climbing work stops | Interview notes (source 34), edition 3 | We have edition 2, which leaves the point open |
+| 35 | Duration of the roadside tree count | Survey summary (source 35), edition 5 | Only an "access denied" page |
+
+**What we need from you**
+
+Could you send us complete copies of these eight documents in the editions listed, or put us in touch with someone who can? For claims 9 and 35, the archive administrator would need to supply the documents. We can then finish the check. If any of them cannot be obtained, we recommend removing the claims that depend on them.
+
+The 24 confirmed claims need no correction. Once the eight errors are fixed and the eight open claims are either checked or removed, the source check will no longer stand in the way of publication.
+
+Kind regards

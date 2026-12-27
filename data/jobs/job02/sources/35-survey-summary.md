@@ -1,0 +1,19 @@
+# Summary of the waste collection survey
+
+Survey summary · Edition 3 · 2032-08
+
+This summary sets out the main findings of the survey of waste collection at the covered market, carried out for the municipal works department while restoration was under way. Its purpose was to understand how rubbish moves through the building, where it accumulates and what arrangements should be made permanent once the hall is fully reopened. The survey combined short interviews with traders and porters, observation at opening, midday and closing on a number of trading days, and a review of the collection contractor's weighing slips.
+
+Thirty-four of the thirty-nine stallholders agreed to be interviewed, along with all of the porters and the duty supervisor. The five who did not take part were mostly weekend traders who were absent during the visits. Fruit and vegetable sellers, fishmongers and butchers produce the greatest weight of waste, while the dry goods, hardware and textile stalls produce mainly packaging. The flower stalls generate bulky but light green waste, concentrated around the days of their deliveries.
+
+The principal collection point remains the yard off the north side, where the compactor, the cardboard cage and the glass bins stand. The route from the eastern stalls to the yard is currently longer than usual because scaffolding closes the side passage. Traders on that side must cross the central aisle, which is at its busiest between ten and noon. Observers saw trolleys and barrows waiting at the crossing on several occasions.
+
+The survey found that since January each stallholder has been responsible for carrying their own organic waste to the compactor; the market porters now handle only cardboard and glass.
+
+Interviewees held differing views about how well the present arrangements work. Several of the larger food traders said that the closing period had become hurried, particularly on Saturdays, and that the yard door was sometimes locked before they had finished. Some smaller traders said they preferred to manage their own timing. The porters reported that the cardboard cage is often full by early afternoon and that flattened boxes are then stacked against the wall, where they absorb water and become heavy and awkward to lift. Glass volumes are modest and caused few complaints.
+
+Cleanliness was generally satisfactory in the public aisles. Problems were concentrated in the yard, where drips and scraps around the compactor attracted gulls and, according to two neighbours, produced an unpleasant smell in warm weather. The yard drain was partly blocked with leaves and fruit stickers on two of the visits. Lids on the smaller bins behind the fish row were frequently left open.
+
+The survey recommends the following. First, a second cardboard cage should be provided, or an additional midweek collection arranged, whichever proves cheaper. Second, the yard door should remain unlocked until a fixed time announced to all traders, at least forty-five minutes after the end of trading. Third, lidded and wheeled containers of a single standard size should be made available to food stalls, to reduce spillage on the way to the yard. Fourth, the yard should be hosed down daily and the drain cleared weekly, with responsibility named in writing. Fifth, the side passage should be reopened to barrows as soon as the scaffolding allows, or a temporary marked lane provided across the central aisle.
+
+The findings should be discussed at the next meeting between the works department and the traders' association before any change is adopted. A shorter follow-up is suggested in the spring, after the scaffolding has come down, since walking distances and congestion will then be different. Copies of the interview questions, the observation sheets and the weighing figures are held by the works department and may be consulted on request.

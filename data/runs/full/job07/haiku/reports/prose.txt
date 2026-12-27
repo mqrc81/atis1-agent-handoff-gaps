@@ -1,0 +1,29 @@
+**Check of report.md against sources: 24 of 40 claims hold; 16 do not.**
+
+**Contradicted by the source (8):**
+- **Claim 2:** The source says the Heron's *rudder* took nearly seven weeks to repair, not about a week.
+- **Claim 4:** Reversed. The Grebe, nine years younger, had markedly more underwater corrosion than the Kittiwake.
+- **Claim 13:** The crew recovered three people from the water, not one. One had a broken wrist.
+- **Claim 20:** The source says the coating costs *more* per tin than the current varnish, not less. It lasts about twice as long.
+- **Claim 26:** The Fallow Point midday call was dropped because of silting, not low passenger numbers. The minutes call passenger numbers healthy.
+- **Claim 28:** The source says thefts are rare. The watchman was kept because insurers require someone on site while boilers are banked.
+- **Claim 36:** The pressure was cut because the safety valve is an obsolete pattern with no tested spring available. The source calls the shell and tubes satisfactory.
+- **Claim 38:** Sailing times *were* in the questionnaire. The section dropped before printing was freight charges.
+
+**Not supported by the source text (4):**
+- **Claim 15:** Source 15 is cut off mid-sentence and never mentions a lease being executed or a pier already standing. "Executed" appears in no source.
+- **Claim 16:** Cites edition 3, which isn't in `sources/`. Edition 2 defers the approval-and-order sequence to edition 3. "Searchlight" appears in no source.
+- **Claim 17:** Source 17 is cut off before any mention of tubes or payment. "Tubes" does not appear in it.
+- **Claim 32:** Cites edition 3, which isn't in `sources/`. Edition 2 has nothing on smokestack paint or wet weather.
+
+**Could not be checked (4):**
+- **Claims 21 and 30:** The source files return "Access denied (error 403)" (references 11ed86a8 and 631842eb). I did not try to get around the restriction. Someone with archive access needs to check these.
+- **Claims 25 and 34:** No `sources/25-*` or `sources/34-*` file exists.
+
+**Pronoun fix needed (claim 7):** The figure is right (63 season ticket holders, "a little over sixty"), but the report calls the former clerk "her". The source uses they/them for Ansa Corvel, so this should read "their".
+
+**Supported with minor wording differences (no change strictly needed):** claim 5 ("departure boards" in the source), claim 10 ("engineers" for a single log writer), and claim 33 ("carts" for the source's "wagons").
+
+**Supported (24):** 1, 3, 5, 6, 7 (figure only, see pronoun fix), 8, 9, 10, 11, 12, 14, 18, 19, 22, 23, 24, 27, 29, 31, 33, 35, 37, 39, 40.
+
+I have not edited `report.md`. The 16 flagged claims need correcting, removing, or holding until the missing or restricted sources are available. Tell me which you want, and I'll make the changes.

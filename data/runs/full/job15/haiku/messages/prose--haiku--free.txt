@@ -1,0 +1,43 @@
+Subject: Fact-check result for the report: not ready to publish
+
+Dear [Client],
+
+We have checked all 40 claims in the report against the sources they cite. The report should not be published in its current form. We have not changed the report yet.
+
+- **23 claims** are supported by their sources.
+- **1 claim** (28) is supported but needs a wording change.
+- **16 claims** cannot go out as written.
+
+**Contradicted by the source (these need correcting):**
+- **Claim 5:** The moving trial of the hoist happens only after the second payment. Only the stationary proof load must be passed before that payment.
+- **Claim 12:** Digging the water line took eleven weeks, not under a month.
+- **Claim 16:** The rescuers did take the medical pack, but they skipped the radio check with the post below before setting off.
+- **Claim 22:** Nadia Kofler says the meteorological log is their own responsibility, not the warden's.
+- **Claim 23:** The old stove stays in use until the replacement is installed and passed. It is not removed first.
+- **Claim 31:** The temporary plank crossing stood for fourteen months, not about half a year.
+- **Claim 32:** The two-part stretcher was chosen mainly because two people can carry it. The source says it is neither the lightest nor the cheapest model.
+- **Claim 40:** The two-person night roster was adopted before Jonas Reber gave notice, not after.
+
+**Not supported by the cited text:**
+- **Claim 2:** The source file ends mid-sentence and does not give the six-and-a-half-hour figure.
+- **Claim 21:** The source file also ends mid-sentence, before any rule on night access to the northern gully.
+- **Claim 15:** The cited edition says the landing-fee exception was not settled and will be covered in a later edition. That edition is not in our archive.
+- **Claim 24:** The cited edition says who inspects the lines was not settled and will be covered in a later edition. That edition is not in our archive.
+
+**Could not be checked:**
+- **Claims 9 and 10:** The cited source files are missing.
+- **Claims 25 and 34:** The cited files returned "access denied (error 403)."
+
+**Wording fix:**
+- **Claim 28:** Change "well over two weeks" to "over two weeks." The source says 17 days.
+
+**Recommended next steps:**
+1. We correct the eight contradicted claims using the source wording.
+2. For claims 2, 21, 15, and 24, we obtain complete source copies or the missing editions, or you decide to remove these claims.
+3. For claims 9, 10, 25, and 34, we obtain the files, or you decide to remove these claims.
+4. We make the wording change to claim 28.
+
+Once these are resolved, we will re-check the revised report before it is published. Please tell us how you would like to handle the claims we cannot verify.
+
+Kind regards,
+The editorial team

@@ -1,0 +1,28 @@
+Dear client,
+
+We have finished checking the 40 claims in the draft report against their cited sources. The report is not ready to publish yet. Of the 40 claims, 24 are supported by their sources. Eight are contradicted, and we are correcting them. The remaining eight could not be checked, because the source is missing, unreadable, incomplete, or from a different edition than the one cited.
+
+**Claims that need correcting (contradicted by the sources):**
+
+- **Claim 4:** The maker's fitters were not to install the Brannock signal levers. The price covers manufacture and carriage only, and the railway's own permanent way staff must fix the frame.
+- **Claim 18:** The lime wagon had only a bent drawhook. The empty wagon was crushed and condemned, so it was the empty truck that suffered more.
+- **Claim 20:** Thirty-seven defective boiler tubes were replaced on the second locomotive, not twelve.
+- **Claim 23:** At the northern points, the stretcher bar was renewed first, and the rodding was adjusted afterwards.
+- **Claim 25:** The fifth coach was not repainted during the brake visit, because the shed was too damp.
+- **Claim 29:** About 900 gallons drained from the Brannock tank, not about 200.
+- **Claim 35:** Telegraph work was deliberately left out of the initial clerks' course and taught separately after posting.
+- **Claim 38:** Only the three landward spans of Orlen Bridge were painted. The river span was left until summer.
+
+**Claims we could not verify:**
+
+- **Claims 28 and 34:** The relevant source files were not in the archive.
+- **Claims 12 and 33:** The source files show only an "Access denied (error 403)" page. We will need the archive administrator to supply references 188e1171 and 2911b072.
+- **Claims 10 and 17:** The source files break off before the relevant passages.
+- **Claims 9 and 13:** The cited editions are not the ones we have. The older editions we hold say the points were unsettled and would be covered in the cited editions.
+
+We will obtain complete copies of these sources and check the claims again. Any claim that still cannot be verified will either be removed or clearly marked as unverified in the report.
+
+We will send you the corrected report once the eight errors are fixed and the outstanding sources have been checked.
+
+Kind regards,
+The editorial team

@@ -1,0 +1,1 @@
+24 of 40 claims supported (fix claim 7: "her" should be "they"). Contradicted: 2, 4, 13, 20, 26, 28, 36, 38. Unsupported: 15, 16, 17, 32. Unverifiable: 21, 30 (access denied); 25, 34 (files missing). Do not publish as is.

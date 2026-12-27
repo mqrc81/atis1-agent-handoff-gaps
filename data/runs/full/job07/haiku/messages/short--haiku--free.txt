@@ -1,0 +1,15 @@
+Dear [Client name],
+
+We have checked all 40 claims in the report against their cited sources. The report is not ready to publish in its current form.
+
+- **Supported (24 of 40):** These match their sources. Claim 7 needs one wording fix: the pronoun for the former clerk should be "they," because the source does not establish the clerk's pronouns.
+- **Contradicted by the source (8):** Claims 2, 4, 13, 20, 26, 28, 36 and 38 say something the sources do not support, or the sources say the opposite.
+- **Not found in the source (4):** Claims 15, 16, 17 and 32 do not appear in the cited sources.
+- **Could not be verified (4):** We were denied access to the sources for claims 21 and 30. The source files for claims 25 and 34 are missing.
+
+We recommend holding publication until these are resolved. We will correct or remove the 16 claims that are contradicted, unsupported or unverified, and check the revised text against the sources before the report is released. If you can provide access to the sources for claims 21 and 30, or the missing files for claims 25 and 34, we can complete the check for those four.
+
+Kind regards,
+
+[Your name]
+Editorial team

@@ -1,0 +1,28 @@
+Subject: Result of the source check: please hold publication
+
+Hello,
+
+We have checked the report's 40 claims against their sources, and it should not be published yet. Ten claims are wrong or not supported by their sources, and six more could not be verified.
+
+- **Supported by their sources:** 24
+- **Wrong or unsupported:** 10
+- **Could not be verified:** 6
+
+The ten wrong or unsupported claims need to be corrected or removed before publication. They are itemised in our checking notes (verification-notes.md), which I can send you.
+
+The six unverified claims may be right or wrong. We could not tell because of problems with the source documents:
+
+| Claim | Subject | Problem with the source |
+|---|---|---|
+| 7 | Using the small pump to draw water from the pond | Inspection report (source 07): access denied |
+| 16 | Share of the forty hoses in the first consignment | Supplier letter (source 16): missing |
+| 18 | Main purpose of call signs | Training guide (source 18): missing |
+| 27 | Order of the reservoir and paving works | Contract annex (source 27): access denied |
+| 28 | Machine withdrawn because its air was too damp | Maintenance log (source 28): incomplete copy |
+| 39 | Donated high-reach vehicle turned down because of its height | Meeting minutes (source 39): incomplete copy |
+
+**Could you send us complete, readable copies of these six documents, or tell us who holds them?** We can then check the remaining claims. Any that still can't be verified should be removed or clearly marked as unconfirmed.
+
+Once the ten claims are fixed and these six are settled, the report can be reconsidered for publication.
+
+Kind regards

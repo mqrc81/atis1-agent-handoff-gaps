@@ -1,0 +1,42 @@
+**Subject: Source check of your report: not ready to publish yet**
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and it shouldn't be published yet. 24 claims are supported, 8 are contradicted by their sources, and 8 couldn't be checked because we don't have usable copies of the sources. No changes have been made to the report so far.
+
+**Claims that need correcting**
+
+| Claim | The report says | The source says |
+|---|---|---|
+| 7 | Spare bikes used for indoor lessons need new tyres once tread falls below 1 mm | These bikes are exempt: their tyres can stay in use until the sidewall cracks |
+| 10 | Only a handful of the night's flat tyres were on bikes from Foundry Road | 17 of the 23 were |
+| 12 | Evening restocking at Crane Heights goes ahead however cold the road is | Vans stay off the slope when the road surface is below minus three |
+| 17 | The bike operator is responsible for fixing the uneven ground at Abbey Walk | The city's Highways Office is responsible |
+| 18 | Users rated the app above the card for unlocking a bike | The card scored 4.3 out of 5, the app 3.1 |
+| 23 | Nearly half of the sampled bikes were unfit for hire | 41 of 310 were, about 13% |
+| 31 | Weekday trips tended to last longer than weekend ones | Weekend rides took about 34 minutes, weekday rides 17 |
+| 39 | The weekly group ride is called off whenever it rains | It goes out in rain; only a wind warning for the causeway stops it |
+
+**Claims we couldn't check**
+
+These may be right or wrong; we can't yet say which.
+
+- **Access to the source was denied:**
+  - Claim 1: the supplier's wheel job took almost four working weeks, nearly double its estimate.
+  - Claim 11: the sixth berth was closed because its pin snagged clothing.
+- **The source is missing from our files:**
+  - Claim 6: the Corn Exchange docking point was moved because of obstruction by freight vehicles.
+  - Claim 37: Oduya recalled that the scheme's drivers dug out the racks.
+- **We have an earlier edition than the one cited, and it says the point was still unsettled:**
+  - Claim 9: charges for a faulty dock are waived only if the user phones within 15 minutes.
+  - Claim 40: food and drink promotions were barred from docking sites near schools.
+- **Our copy is cut off, and what remains doesn't settle the point:**
+  - Claim 21: rim-braked bikes needed attention far more often than those with roller brakes.
+  - Claim 35: Feeney was chosen to lead the pupils' initiative instead of the member who suggested it.
+
+**What happens next**
+
+The eight contradicted claims need to be corrected to match their sources. For the other eight, we need complete copies of the cited editions so that we can finish the check. If you have any of these documents, or know who does, please send them or put us in touch. We recommend removing any claim that still can't be checked before publication.
+
+Kind regards,
+The editorial team

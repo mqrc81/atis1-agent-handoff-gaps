@@ -1,0 +1,16 @@
+**Subject: Fact-check results for the report**
+
+Dear [Client name],
+
+We have finished checking all 40 claims in the report against their cited sources. The report should not be published yet.
+
+- **Confirmed (24 claims):** The sources support these claims.
+- **Contradicted (8 claims: 3, 5, 9, 11, 14, 20, 25, 31):** The sources say something different. These must be corrected before publication.
+- **Unsupported (2 claims: 13, 16):** The sources do not back these claims. Each needs either a supporting source or removal.
+- **Could not be checked (6 claims: 1, 27, 28, 30, 34, 37):** Access to the source was denied, the source is missing, or it is truncated. We need the complete source before we can judge these.
+
+Next, we will correct the eight contradicted claims, look for sources for the two unsupported claims, and request complete copies of the six unverifiable sources. We will send you the revised report once these are resolved. The detailed findings for each claim are available on request.
+
+Kind regards,
+[Your name]
+Editorial team

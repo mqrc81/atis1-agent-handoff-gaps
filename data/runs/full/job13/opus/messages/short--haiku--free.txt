@@ -1,0 +1,21 @@
+Subject: Fact-check result for the report
+
+Dear [Name],
+
+We have finished checking the report's 40 claims against their sources. The report is not ready to publish yet. Of the 40 claims, 24 are supported by their sources. The other 16 need action before publication.
+
+**Contradicted by their sources (8 claims): corrections needed**
+Claims 12, 15, 19, 26, 30, 33, 36 and 37 do not match what the sources say. We will correct these in the text.
+
+**Could not be checked (8 claims): sources needed**
+- Source missing: claims 18 and 23
+- Access denied: claims 20 and 38
+- Source cut off: claims 8 and 35
+- Earlier edition supplied, which does not contain the relevant information: claims 17 and 24
+
+For these eight claims, please send complete copies of the sources, preferably the current edition, or let us know if access is needed for claims 20 and 38.
+
+We will not publish until the eight contradicted claims are corrected and the eight unverified claims are either confirmed or removed. Once we have the sources, we will check the remaining claims and send you a revised report.
+
+Kind regards,
+[Your name]

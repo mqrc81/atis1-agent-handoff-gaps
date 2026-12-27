@@ -1,0 +1,40 @@
+**Subject: Fact-check results for the report: not ready to publish**
+
+Dear [Client name],
+
+We have checked all 40 claims in the report against their sources. The report is not ready to publish. Of the 40 claims, 24 are supported, 8 are contradicted by their sources, and 8 could not be verified.
+
+**Claims that need correcting**
+
+In each case below, the report says one thing and the source says another.
+
+- **Claim 2:** The report says the Heron's steering blade was rebuilt in about a week. The source says it took nearly seven weeks. The shipwright was correcting the belief that it took one week.
+- **Claim 4:** The report says the Kittiwake was more corroded underwater than the Grebe. The inspection found the Grebe markedly worse, despite being nine years younger.
+- **Claim 13:** The report says one person was pulled from the lake. The source says three were recovered, one with a fractured wrist.
+- **Claim 20:** The report says the new coating is cheaper per tin. The source says it costs more per tin but lasted about twice as long in trials.
+- **Claim 26:** The report says the Fallow Point stop was dropped for low use. The source says passenger numbers were healthy, and silting had made the stop too shallow for the larger boats.
+- **Claim 28:** The report says the watchman was kept because of thefts. The source says thefts are rare, and the insurers require someone on site while boilers are banked.
+- **Claim 36:** The report says pressure was cut because the boiler tubes were thin. The source says the tubes are satisfactory, and the safety valve is obsolete with no tested replacement spring available.
+- **Claim 38:** The report says sailing-time questions were cut from the survey. The source says freight-charge questions were cut, and sailing times were covered.
+
+**Claims we could not verify**
+
+- **Claims 25 and 34:** The source files are missing from our folder. We need copies.
+- **Claims 21 and 30:** The archive returned "Access denied (error 403)" for these files. We need readable copies from the archive administrator, under references 11ed86a8 (claim 21) and 631842eb (claim 30). If you have access to the archive, could you help obtain them?
+- **Claims 15 and 17:** The source files break off before reaching the point claimed. We need complete copies.
+- **Claims 16 and 32:** The report cites edition 3, but we hold only edition 2. That edition says the point is unsettled and will be covered in edition 3. We need edition 3 of each.
+
+**Supported claims**
+
+Claims 1, 3, 5–12, 14, 18, 19, 22–24, 27, 29, 31, 33, 35, 37, 39 and 40 match their sources, and the cited edition is the one we hold for each.
+
+**Next steps**
+
+1. Please confirm that we should correct the eight contradicted claims as described above.
+2. Send us the missing, unreadable, incomplete or wrong-edition sources. If any cannot be obtained in time, we recommend removing the claims that depend on them rather than publishing them unverified.
+
+We can sign off for publication once both steps are done.
+
+Kind regards,
+[Your name]
+[Editorial team]

@@ -1,0 +1,17 @@
+**Subject: Fact-check result for the report: not ready to publish**
+
+Dear [Client name],
+
+We have checked all 40 claims in the report against their cited sources. The report should not be published in its current form.
+
+- **Supported (23 claims):** the sources back these claims.
+- **Contradicted by their sources (8 claims):** claims 3, 5, 11, 15, 20, 25, 26 and 31. These need to be corrected or removed.
+- **Not supported by the cited source (5 claims):** claims 18, 24, 27, 29 and 30. Each needs either a source that backs it up or rewording.
+- **Could not be verified (4 claims):** claims 6 and 36, because we were denied access to their sources, and claims 16 and 40, because their sources are missing from the file. Could you send us access to, or copies of, sources 06, 16, 36 and 40?
+
+We will not publish until these are resolved. Once we have the corrected text and the missing sources, we will re-check the affected claims and confirm to you before release. We are glad to go through the detail on any individual claim.
+
+Kind regards,
+
+[Name]
+On behalf of the editorial team

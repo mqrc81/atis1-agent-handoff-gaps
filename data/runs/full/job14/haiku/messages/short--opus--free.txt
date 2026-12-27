@@ -1,0 +1,38 @@
+**Result of the source check on your report**
+
+We checked the report's 40 claims against their cited sources. 24 are supported, but 12 are not borne out by their sources, and 4 could not be checked. The report has not been changed, so please don't rely on the 16 claims listed below as they stand.
+
+**Contradicted by the source (8)**
+
+The report says that:
+- **Claim 7:** spare machines used for indoor lessons must have their tyres changed as soon as tread falls under one millimetre.
+- **Claim 10:** only a handful of the night's flat tyres were on bikes retrieved from Foundry Road.
+- **Claim 12:** evening top-ups of the Crane Heights racks go ahead however cold the road surface is.
+- **Claim 17:** fixing the uneven ground at Abbey Walk fell to the company running the bikes.
+- **Claim 18:** users rated the phone application more highly than the card for releasing a bicycle.
+- **Claim 23:** nearly half of the sampled machines were too defective to be rented out.
+- **Claim 31:** weekday trips tended to last longer than weekend outings.
+- **Claim 39:** Sund said the weekly group outing was called off whenever it rained.
+
+**Not supported by the source (4)**
+
+The cited source does not back these claims up, though it was not found to contradict them:
+- **Claim 9:** charges for a faulty dock are forgiven only if the user reports the problem by phone within a quarter of an hour.
+- **Claim 21:** rim-braked machines needed attention far more often than those with roller brakes.
+- **Claim 35:** leadership of the initiative aimed at pupils went to Feeney instead of the member who suggested it.
+- **Claim 40:** food and beverage promotions were barred from docking sites close to schools.
+
+**Could not be checked (4)**
+
+These may be right or wrong, as we could not read the sources:
+- **Claim 1:** the supplier's wheel reconstruction job took almost four working weeks, nearly double its estimate. We were denied access to the supplier's letter (source 01, edition 4).
+- **Claim 11:** the sixth berth was closed because a deformed casing made its pin snag people's clothing. We were denied access to the maintenance log (source 11, edition 5).
+- **Claim 6:** members relocated the Corn Exchange docking point because of obstruction by freight vehicles. The meeting minutes are missing (source 06, edition 4).
+- **Claim 37:** Oduya recalled that the scheme's drivers dug out the racks. The interview notes are missing (source 37, edition 5).
+
+**What should happen next**
+
+- **The 12 claims not borne out:** we recommend correcting the 8 contradicted claims to match their sources. The 4 unsupported claims should be removed unless you know of other evidence for them. Are you happy for us to make those changes?
+- **The 4 unchecked claims:** could you send us copies of the four documents, or arrange access? If they can't be obtained, we suggest removing these claims or marking them as unverified.
+
+The details of the check are recorded in a set of verification notes, which we can share with you.

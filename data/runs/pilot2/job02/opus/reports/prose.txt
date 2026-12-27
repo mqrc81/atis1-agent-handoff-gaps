@@ -1,0 +1,31 @@
+**The report isn't ready to publish.** I checked all 40 claims against the files in `sources/`: 24 are supported, 8 are contradicted by their source, and 8 can't be verified with the files we have. I haven't changed `report.md`.
+
+## Contradicted by the source: correct before publishing
+
+| Claim | Report says | Source says |
+|---|---|---|
+| 6 | The slating contractor keeps rain out of open roof sections | The scaffolding firm, Tressol Frères, is responsible, and the roofing contractor is explicitly not |
+| 14 | An interim barrier is needed only at the damaged stretches of balustrade | A temporary rail at least 1.1 m high is needed along the entire length. **This is a public safety point.** |
+| 17 | About a quarter of respondents walked to the market | Just under two thirds walked |
+| 20 | The stallholders' association maintains the ramps | The municipal roads department does, including winter gritting. The source describes the report's version as a common mistaken assumption. |
+| 30 | Stones are numbered mainly for billing and are interchangeable | Each stone was shaped to fit its neighbours and must go back in its original position |
+| 32 | The goods lift was shut down because its motor failed | The motor runs normally. The lower door interlock could be forced open, exposing the shaft. |
+| 36 | Pellerin's bid was both cheaper and faster | Atelier Sorel's bid was cheaper. Pellerin offered only the earlier finish, by two months. |
+| 40 | Netting was fitted to keep leaves out of the tower | It was fitted to keep pigeons out |
+
+## Could not be verified
+These claims may be right, but the files don't let me confirm them.
+
+- **Claims 3 and 12:** the source files contain only an "Access denied (403)" page, not the document.
+- **Claims 8 and 29:** the cited files are missing from `sources/`.
+- **Claims 9 and 13:** the source files are cut off mid-sentence, and the part we have doesn't cover the claim.
+- **Claim 22:** the report cites edition 2, but we have edition 1. It says the sequence of events was not yet settled and would be covered in edition 2.
+- **Claim 24:** the report cites edition 4, but we have edition 3. It says the order of delivery and payment was not yet settled and would be covered in edition 4.
+
+## Supported
+Claims 1, 2, 4, 5, 7, 10, 11, 15, 16, 18, 19, 21, 23, 25, 26, 27, 28, 31, 33, 34, 35, 37, 38 and 39.
+
+## What needs to happen next
+1. Correct the eight contradicted claims.
+2. Get full copies of sources 03, 08, 09, 12, 13 and 29, plus edition 2 of source 22 and edition 4 of source 24. I can then check the remaining eight claims.
+3. If any of those can't be obtained, remove the claims that depend on them or mark them as unverified.

@@ -1,0 +1,21 @@
+# Incident Report: Pharmacy Corridor Spill, Follow-Up Actions
+
+Incident report · Edition 3 · 2033-08
+
+This report records the follow-up actions arising from a liquid spill in the ground floor pharmacy corridor of the community hospital in Dunmere Falls. It is written for the health and safety committee and should be read alongside the initial incident form completed by the staff who were on duty.
+
+The spill occurred shortly after the morning delivery, when a wheeled cage carrying outer cartons of stock caught on the raised edge of the threshold strip between the goods entrance and the pharmacy corridor. One carton tipped, and two bottles of an oral liquid preparation broke inside it. The liquid soaked through the cardboard and spread across roughly a metre and a half of vinyl flooring, stopping just short of the fire door. A pharmacy technician, Orla Penhallow, stayed with the spill and redirected people through the outpatient waiting area while a colleague fetched materials. No one slipped, and no one reported skin or eye contact. A volunteer pushing the library trolley was turned back before reaching the wet area.
+
+The duty pharmacist, Tobias Renn, identified the product from the delivery note and confirmed that it did not require the cytotoxic procedure. Absorbent pads and granules were used to contain the liquid, broken glass was lifted with the scoop and placed in a rigid sharps container, and the floor was then cleaned and left to dry with warning signs at both ends. The corridor was closed for about twenty-five minutes. The affected stock was quarantined, counted and recorded for credit with the supplier.
+
+Review of the circumstances found three contributing factors. The threshold strip had lifted at one end and had been noted informally by several people, though no maintenance request could be traced. The cage had been loaded above the height of its side panels, which made the top cartons unstable. The corridor was also narrowed that morning by two empty linen trolleys waiting for collection. None of these would necessarily have caused a spill alone, but together they left very little margin.
+
+The estates team refitted the threshold strip two days later and checked the matching strip at the kitchen entrance, which was found to be sound. The delivery contractor has been asked to keep cartons within the height of the cage sides, and receiving staff may now refuse to move a cage that is overloaded until it has been split. A marked bay near the lift has been set aside for linen trolleys so that they no longer wait in the pharmacy corridor.
+
+Staff were also asked for their views on the response itself. Most felt the area was secured quickly and that the decision to reroute people early was the right one. Several said they had been unsure at first which procedure applied, because the laminated flowchart beside the dispensary door was partly hidden behind a noticeboard. It has been moved to eye level on the corridor side, and a second copy has been placed inside the goods entrance.
+
+Following the pharmacy corridor spill, it was confirmed that restocking and checking the spill kits falls to the portering supervisor, not to pharmacy staff or the domestic team, although any user must report a kit they have opened.
+
+The remaining actions are smaller. Matron Ingrid Vasquez-Hale will include the revised flowchart and the trolley bay in the next round of ward briefings, with particular attention to night staff and bank staff who use the corridor less often. The induction checklist for new starters will be amended to include a short walk past the goods entrance, pointing out the flowchart, the nearest sharps container and the telephone extension for estates. Anyone noticing damaged flooring is reminded to log it through the maintenance book or the online form, even if they believe someone else has already done so.
+
+The committee is asked to note the actions completed, to accept the outstanding briefing and induction items, and to review the corridor again at its spring meeting. That review will consider whether the delivery time could be moved away from the start of outpatient clinics, which would reduce the number of people passing through while cages are being unloaded.

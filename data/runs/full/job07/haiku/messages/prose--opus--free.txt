@@ -1,0 +1,40 @@
+**Subject: Result of the source check: 24 of 40 claims confirmed, 8 wrong, 8 unverified**
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources. 24 are supported, 8 are contradicted by their source, and 8 could not be confirmed because the source was missing, incomplete or inaccessible. I recommend not relying on or circulating the report until those 16 are resolved. We have not changed the report yet.
+
+**Claims that are wrong**
+
+| Claim | Report says | Source says |
+|---|---|---|
+| 2 | Rebuilding the Heron's rudder took about a week | It took nearly seven weeks |
+| 4 | The older Kittiwake had worse underwater corrosion than the Grebe | The Grebe, nine years younger, was markedly worse |
+| 13 | One person was pulled from the lake after the fog collision | Three were, one of them with a broken wrist |
+| 20 | The new coating is cheaper per tin than the current varnish | It costs more per tin, but lasts about twice as long |
+| 26 | The Fallow Point midday stop was withdrawn for lack of passengers | It was dropped because of silting; passenger numbers were healthy |
+| 28 | The watchman's job was kept because of a spate of thefts | Thefts are rare; insurers require someone on site while boilers are banked |
+| 36 | Boiler pressure was lowered because the tubes had worn thin | The safety valve is obsolete and no tested spring is available; the tubes were satisfactory |
+| 38 | Questions on sailing times were cut from the survey | Those questions were included; the section cut was on freight charges |
+
+**Claims we could not confirm**
+
+These may be right or wrong.
+
+- **Claims 15 (the Orrin pier and lease) and 17 (the boiler tubes and payment):** our copies of the sources are cut off, and the remaining text does not cover the claim.
+- **Claims 16 (approval of the searchlight) and 32 (the Bittern's unpainted smokestack):** the report cites edition 3 of each source, but we have only edition 2, which does not support the claim.
+- **Claims 21 (the overlap of old and new tickets) and 30 (blame for the unwedged wagon wheels):** access to the sources is restricted.
+- **Claims 25 (the crane's side braces) and 34 (the leaking hull joint):** the source files are missing from the set we have.
+
+**Small wording points**
+
+The other 24 claims stand. In claim 7, the figure is correct, but the report refers to the former clerk as "her" where the source uses "they", so we would change this to "their". Claims 5, 10 and 33 differ slightly in wording from their sources, but do not need to change.
+
+**What we need from you**
+
+1. **May we correct the eight wrong claims and the pronoun in claim 7?** Any conclusions that rest on those claims should be reviewed too, particularly where the cause was misstated (26, 28 and 36).
+2. **Can you supply the missing material?** We need complete copies of sources 15 and 17, edition 3 of sources 16 and 32, access to sources 21 and 30, and the files for sources 25 and 34.
+
+If any of that material is unavailable, I recommend removing the claims that depend on it.
+
+Kind regards

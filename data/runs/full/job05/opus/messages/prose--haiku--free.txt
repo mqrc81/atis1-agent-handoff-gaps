@@ -1,0 +1,42 @@
+Dear [Client name],
+
+We have checked all 40 claims in the report against their sources. The report is not ready to publish. Of the 40 claims, 24 are supported, 8 are contradicted by their sources, and 8 cannot be verified with the material we currently hold.
+
+**Claims that must be corrected (8)**
+
+- **Claim 3 (Quayside upstairs access):** The report says the public may go upstairs when one employee is on duty, provided that person stays downstairs. The source requires a second staff member on the ground floor. With only one person on duty, the stair gate stays locked.
+- **Claim 8 (drying unit):** The report says the unit may run overnight when draining into the tank. The source allows overnight running only when draining to the floor gully. If it drains to the tank, it must be switched off at closing.
+- **Claim 18 (Fennel Road):** The report says rewiring finishes before the access ramp starts. The source says the ramp is built first, and rewiring starts only once it is complete.
+- **Claim 23 (book van):** The report says the old front tyres lasted about 51,000 km. The source gives 31,000 km.
+- **Claim 32 (emergency lamps):** The report says the hired electrician checks them monthly. The branch supervisor does this. The electrician attends only for the annual certification.
+- **Claim 36 (powered front doors):** The report says library staff maintain them. The county property office does this, and library staff must not arrange repairs themselves.
+- **Claim 37 (Northgate large-print collection):** The report says the move was due to a shortage of upstairs shelving. The source says it was because many readers found the stairs difficult, and it explicitly rules out shelf space as the reason.
+- **Claim 40 (self-service checkout):** The report says older borrowers would accept automated checkout even if the staffed desk were removed. The source says they accepted it only if a staffed desk remained, and most opposed machines where the desk would be removed.
+
+Claims 3 and 8 are the most serious because they misstate safety and operating rules.
+
+**Claims we could not verify (8)**
+
+- **Source file missing:** Claim 7 (young readers at Fennel Road) and claim 16 (dating maritime losses).
+- **Access denied:** Claim 9 (fixing bookcases to walls) and claim 30 (durability of stitched and adhesive-bound volumes). The archive administrator may be able to restore access.
+- **Source cut off:** Claim 22 (pump and boiler) and claim 26 (mobile lending and the main library). The material breaks off mid-sentence and does not reach the point the claim makes.
+- **Wrong edition on file:** Claim 17 (who runs the summer book sale) cites edition 3, but we hold edition 2. Claim 28 (annex washrooms) cites edition 5, but we hold edition 4. The older editions we hold say the point was unsettled and would be covered in the edition cited, so these claims depend on the correct edition.
+
+**Supported (24)**
+
+Claims 1, 2, 4, 5, 6, 10, 11, 12, 13, 14, 15, 19, 20, 21, 24, 25, 27, 29, 31, 33, 34, 35, 38 and 39.
+
+Claim 38 has the right facts, but "a fortnight's worth of count" is unclear and could suggest a two-week period. We suggest rewording it to: "Fourteen failed lamps were replaced in the ceiling of the main reading room."
+
+**Before publication**
+
+1. Correct the eight contradicted claims as described above.
+2. Obtain complete copies of the sources for claims 7, 9, 16, 22, 26 and 30, the edition 3 source for claim 17, and the edition 5 source for claim 28. Then check those claims against them.
+3. Remove any claim whose source cannot be obtained in time.
+
+Please tell us whether you can provide the missing material, or whether you would like us to proceed with the corrections now.
+
+Kind regards,
+
+[Your name]
+[Title], Editorial team

@@ -1,0 +1,1 @@
+Of 40 claims in report.md, 24 are supported and 10 are wrong or unsupported; the other 6 cannot be verified. Do not publish yet. Sources 07 and 27 are access-denied pages, 16 and 18 are missing, and 28 and 39 are truncated. Full details are in verification-notes.md.

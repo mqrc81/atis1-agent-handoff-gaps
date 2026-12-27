@@ -1,0 +1,34 @@
+**The report isn't ready to publish.** I checked all 40 claims against their named sources: 24 are supported, 8 are contradicted, and 8 can't be checked with the files we have. I haven't changed `report.md`.
+
+## Contradicted by the source: correct these
+
+| Claim | Report says | Source says |
+|---|---|---|
+| 3 | The public may use the upstairs at Quayside with one employee on duty, if that person stays downstairs | A second staff member must be present on the ground floor. With only one on duty, the stair gate stays locked. |
+| 8 | The drying unit may run overnight when draining into the tank | It may run overnight only when draining to the floor gully. If it drains to the tank, it must be switched off at closing. |
+| 18 | Fennel Road rewiring finishes before the ramp starts | The ramp is built first, and rewiring starts only once it is complete. |
+| 23 | The van's old front tyres lasted about 51,000 km | They had covered 31,000 km. |
+| 32 | The hired electrician checks the emergency lamps monthly | The branch supervisor does this. The electrician attends only for the annual certification. |
+| 36 | Library staff maintain the automatic front doors | The county property office does. Library staff must not arrange repairs themselves. |
+| 37 | Northgate's large-print books moved because shelving was short upstairs | They moved because many readers found the stairs difficult. The source explicitly rules out shelf space as the reason. |
+| 40 | Older borrowers backed self-service even if the staffed desk went | They accepted it only if a staffed desk remained. Most opposed the machines where the desk would be removed. |
+
+Claims 3 and 8 matter most, because they misstate safety and operating rules.
+
+## Could not be checked
+These claims may be right or wrong. They need the proper source, or should be held back.
+
+- **Source file missing:** 7 (young readers at Fennel Road) and 16 (dating maritime losses).
+- **Source is only an "Access denied" page:** 9 (fixing bookcases to walls, reference 3c5dde3d) and 30 (stitched and glued bindings, reference cdc4db2d). The archive administrator should be able to help.
+- **Source cut off mid-sentence, with nothing on the claim in what remains:** 22 (pump and boiler) and 26 (mobile lending and the main library).
+- **Wrong edition on file:** 17 (who runs the book sale) cites edition 3, but we have edition 2. Claim 28 (annex washrooms) cites edition 5, but we have edition 4. Both older editions say the point was unsettled and would be covered in the edition cited.
+
+## Supported
+Claims 1, 2, 4, 5, 6, 10, 11, 12, 13, 14, 15, 19, 20, 21, 24, 25, 27, 29, 31, 33, 34, 35, 38 and 39.
+
+Claim 38 has the right facts (fourteen lamps replaced), but "a fortnight's worth of count" is confusing and could suggest a two-week period. I'd reword it to "Fourteen failed lamps were replaced in the ceiling of the main reading room."
+
+## Before publication
+1. Correct the eight contradicted claims.
+2. Obtain complete copies of sources 7, 9, 16, 22, 26 and 30, plus edition 3 of source 17 and edition 5 of source 28. Then check those eight claims.
+3. Remove any claim whose source can't be obtained in time.

@@ -1,0 +1,49 @@
+Subject: Result of the source check on your report
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and it is not ready to publish yet. 22 claims are confirmed, 8 are contradicted by their sources, 2 need more precise wording, and 8 could not be verified.
+
+**Contradicted by the source: please correct**
+
+- **Claim 3 (Quayside upstairs access):** Visitors may go up only while a second staff member is on the ground floor. With one person on duty, the stair gate must stay locked.
+- **Claim 8 (drying unit):** It may run overnight only if it drains to the floor gully. If it drains into the tank, it must be switched off at closing.
+- **Claim 18 (Fennel Road):** The order is reversed. The ramp is built first, and rewiring starts only once it is complete.
+- **Claim 23 (book van tyres):** The old front tyres covered 31,000 km, not 51,000 km.
+- **Claim 32 (emergency lamps):** The branch supervisor does the monthly tests. The electrician attends only for the annual certification.
+- **Claim 36 (automatic doors):** The county property office maintains them under its own contract, and library staff must not arrange repairs.
+- **Claim 37 (Northgate large-print books):** They moved downstairs because readers found the stairs difficult. The source says shelf space was not the reason.
+- **Claim 40 (automated checkout):** Older borrowers would accept it only if a staffed desk remained. Most opposed removing the desk.
+
+**Wording to tighten**
+
+- **Claim 21 (Quayside storm closure):** The source says eleven weeks. We suggest using that figure instead of "nearly three months".
+- **Claim 38 (reading hall lamps):** The figure of fourteen is correct, but "a fortnight's worth of count" is not in the source and should be removed.
+
+**Could not be verified**
+
+These claims may be right or wrong; we did not have the evidence to say.
+
+- **Claims 7 (Fennel Road youth attendance) and 16 (dating maritime losses):** The source files are missing.
+- **Claims 9 (fixing bookcases to walls) and 30 (stitched versus glued bindings):** We were denied access to the source files.
+- **Claims 22 (boiler and pump) and 26 (rural mobile lending):** Our copies of the sources break off mid-sentence, and the readable part does not settle either claim.
+- **Claims 17 (summer sale organiser) and 28 (annex washrooms):** We do not have the editions cited. Claim 17 cites edition 3 and we have edition 2; claim 28 cites edition 5 and we have edition 4. The earlier editions do not support the claims, but the cited ones might.
+
+**What we need from you**
+
+Could you send us, or point us to, complete copies of these eight sources in the cited editions?
+
+- 07, training guide, edition 5
+- 09, letter from a supplier, edition 4
+- 16, training guide, edition 4
+- 17, interview notes, edition 3
+- 22, inspection report, edition 3
+- 26, training guide, edition 3
+- 28, minutes of a meeting, edition 5
+- 30, letter from a supplier, edition 3
+
+We recommend holding publication until the corrections are made and these eight claims have been checked. If a source cannot be obtained, we suggest removing the claim that relies on it.
+
+The remaining 22 claims need no changes: 1, 2, 4, 5, 6, 10, 11, 12, 13, 14, 15, 19, 20, 24, 25, 27, 29, 31, 33, 34, 35 and 39.
+
+Kind regards

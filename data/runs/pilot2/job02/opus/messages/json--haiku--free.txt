@@ -1,0 +1,28 @@
+Dear client,
+
+We have finished checking the 40 claims in the report against the sources. Our result: the report should not be published in its current form.
+
+Of the 40 claims, 24 are confirmed by their sources. Eight are contradicted by their sources and must be corrected before publication. The other eight could not be verified, because the source files were inaccessible, missing, incomplete, or from the wrong edition.
+
+**Claims that must be corrected (contradicted by sources):**
+
+- **Claim 6:** Temporary weatherproofing of open roof bays falls to the scaffolding firm, Tressol Frères, not the slating contractor. The roofing contractor is expressly excluded until the slates are signed off.
+- **Claim 14:** The temporary barrier on the balustrade must be at least 1.1 metres high along its entire length, not only at the damaged stretches.
+- **Claim 17:** Just under two thirds of the 620 shoppers surveyed walked to the market, not about a quarter.
+- **Claim 20:** Upkeep of the ramps, including winter gritting, is the responsibility of the municipal roads department. The stallholders' association is a common but mistaken assumption.
+- **Claim 30:** The arch stones are not interchangeable. Each was shaped to fit its neighbours and will not sit correctly elsewhere. The source does not refer to billing.
+- **Claim 32:** The freight elevator's motor runs normally. It was taken out of service because the lower door interlock could be forced open while the car was upstairs, exposing the shaft.
+- **Claim 36:** Atelier Sorel's quotation was lower than Maison Pellerin's. Pellerin was faster, by two months on the carved stonework, but not cheaper.
+- **Claim 40:** The mesh over the tower louvres was fitted to keep out roosting pigeons, whose droppings were blocking the gutter and staining the stone. The source does not give leaves as the reason.
+
+**Claims that could not be verified:**
+
+- **Claims 3 and 12:** The source files contain only an "Access denied (error 403)" page (references 40820821 and a4252212). We need the actual documents.
+- **Claims 8 and 29:** The source files are missing from the folder. We need copies.
+- **Claims 9 and 13:** The source files are cut off before the relevant passages. We need complete copies.
+- **Claims 22 and 24:** The report cites editions 2 and 4, but the files we hold are editions 1 and 3. Those earlier editions say the points in question were not yet settled and would be covered in the later editions. We need editions 2 and 4.
+
+Until these eight claims are verified, they should be treated as unconfirmed. We have not changed the report, and we will not sign off on it until the corrections are made and the missing sources are checked.
+
+Kind regards,
+[Editorial team]

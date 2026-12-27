@@ -1,0 +1,45 @@
+Dear [Client name],
+
+We have finished checking all 40 claims in the report against their cited sources. Of the 40, 24 are confirmed, 10 are incorrect, and 6 could not be verified. The report should not be treated as verified until the incorrect claims are corrected and the unverified ones are resolved.
+
+**Incorrect (10)**
+
+| Claim | What the source says |
+|---|---|
+| 2 | Brackwater works sequence. Our copy (edition 2) says the sequence "had not been settled." The edition 3 that the claim cites is not on file. |
+| 10 | Marram Flats pipe material. Our copy (edition 2) says the reason for the change "had not been settled" and does not mention Marram Flats or plastic substitution. The edition 3 that the claim cites is not on file. |
+| 13 | Overnight tanker runs. Telephone call-offs are given by the duty officer and confirmed in writing the next working day. Deliveries between 22:00 and 05:00 need a written declaration of a public health emergency from the Engineer. The claim states the opposite. |
+| 15 | Harbour Terrace was without piped water for nineteen days, not under one week. |
+| 16 | The postponed renewal is the Church Lane main. Mill Road and Tanyard go ahead as scheduled. |
+| 21 | Leakage fell to 22% from 31%. It did not rise to near a third from a little over a fifth. |
+| 30 | The depot store held 1,150 litres against the 4,000 litres the emergency plan requires. Reserves are short, not comfortably above the requirement. |
+| 35 | Holiday lets were not surveyed, because occupants change weekly. |
+| 36 | Pumping out the cofferdam took nineteen days against the five allowed in the programme. It was not under a week and was not on plan. The seawater seepage is correctly noted. |
+| 37 | Eastern villages are roughly twice as hard as Port Averil. The claim reverses the comparison. |
+
+**Could not be verified (6)**
+
+- **Claim 3:** the source file is not in the file set.
+- **Claim 29:** the source file is not in the file set.
+- **Claims 22 and 23:** access to the source documents was denied.
+- **Claims 25 and 28:** the source text breaks off before the relevant passage.
+
+**Confirmed, with notes on wording**
+
+- **Claim 9:** the source says handling of sodium hypochlorite is excluded from the guide and taught separately after probation. "Liquid disinfectant" is a close paraphrase.
+- **Claim 24:** we have read "chief health doctor" as the Medical Officer of Health, which is the post the source names.
+- **Claim 26:** "second-in-line" is inferred from the Deputy Foreman title.
+- **Claim 40:** the source gives seven months. "Well over half a year" is a loose but acceptable paraphrase.
+
+**Recommended next steps**
+
+1. Correct or remove the ten incorrect claims using the source wording above.
+2. Obtain the missing or inaccessible sources, including edition 3 for claims 2 and 10, and re-check the six unverified claims.
+3. Hold the affected passages from circulation until the corrections are made.
+
+We can send corrected wording for the ten claims as soon as you confirm the approach.
+
+Kind regards,
+
+[Name]
+[Editorial team]

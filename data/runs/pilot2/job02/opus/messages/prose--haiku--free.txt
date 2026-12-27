@@ -1,0 +1,36 @@
+Subject: Result of the fact-check on the report
+
+Hello,
+
+We have checked all 40 claims in the report against their source documents. The report is not ready to publish. Of the 40 claims, 24 are supported by their sources, 8 are contradicted by them, and 8 cannot be verified with the material we currently hold. We will not release the report until the corrections below are made and the missing sources are resolved.
+
+**Public safety first.** Claim 14 says early public access upstairs is allowed with an interim barrier at only the damaged stretches of the balustrade. The inspection report requires a temporary rail at least 1.1 m high along the entire length. Please check that the arrangements on site meet the inspection requirement.
+
+**Contradicted by their sources (we will correct these):**
+- **Claim 6:** Keeping rain out of open roof sections is the responsibility of the scaffolding firm, Tressol Frères. The roofing contractor is explicitly excluded.
+- **Claim 14:** See the safety note above.
+- **Claim 17:** Just under two thirds of respondents walked to the market, not about a quarter.
+- **Claim 20:** The municipal roads department maintains the access ramps, including winter gritting. The source identifies the report's version, that the stallholders' association does this, as a common mistaken assumption.
+- **Claim 30:** Each stone was shaped to fit its neighbours and must go back in its original position. Numbering is not mainly for billing.
+- **Claim 32:** The goods lift motor runs normally. The lower door interlock could be forced open, exposing the shaft. The report's explanation of a motor failure is wrong.
+- **Claim 36:** Atelier Sorel's bid was the cheaper one. Pellerin's bid offered only the earlier finish, by two months, so it was not both cheaper and faster.
+- **Claim 40:** The netting was fitted to keep pigeons out, not wind-blown leaves.
+
+**Cannot be verified with the current files:**
+- **Claims 3 and 12:** The source copies we hold show only an "Access denied (403)" page.
+- **Claims 8 and 29:** The cited source files are missing.
+- **Claims 9 and 13:** The source copies are cut off mid-sentence, and the part we have does not cover these claims.
+- **Claim 22:** The report cites edition 2 of the incident report. We hold edition 1, which says the sequence of events was not yet settled and would be covered in edition 2.
+- **Claim 24:** The report cites edition 4 of the supplier letter. We hold edition 3, which says the order of delivery and payment was not yet settled and would be covered in edition 4.
+
+**Supported by their sources:** Claims 1, 2, 4, 5, 7, 10, 11, 15, 16, 18, 19, 21, 23, 25, 26, 27, 28, 31, 33, 34, 35, 37, 38 and 39.
+
+**Next steps:**
+1. We will correct the eight contradicted claims.
+2. If you can send full copies of sources 03, 08, 09, 12, 13 and 29, plus edition 2 of source 22 and edition 4 of source 24, we can check the eight unverified claims.
+3. If any of those sources cannot be obtained, we will remove the claims that depend on them or mark them as unverified in the report.
+
+Please tell us if you would like a full claim-by-claim breakdown.
+
+Best regards,
+[Name]

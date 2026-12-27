@@ -1,0 +1,406 @@
+{
+ "job": "job11",
+ "subject": "the cooperative dairy of the Upper Sill region",
+ "claims": [
+  {
+   "id": 1,
+   "claim": "The supplier switched to ceramic containers for the dairy's rennet because metal ones had become too expensive to obtain.",
+   "file": "01-letter-from-a-supplier.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "We have decided to send your rennet in stoneware jars from now on, not tin canisters, because your cellar master reported that the last two tins had rusted at the seams and tainted the contents."
+  },
+  {
+   "id": 2,
+   "claim": "Clearing the water from the Orrin Ford maturing cellar took roughly ten days.",
+   "file": "02-internal-memo.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "For the record, pumping out the flooded cheese cellar at Orrin Ford began on the morning of 3 April and the floor was not dry until the evening of 12 April."
+  },
+  {
+   "id": 3,
+   "claim": "The commemorative publication left out any account of the suppliers' strike of the late 1950s.",
+   "file": "03-interview-notes.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Hedda recalled that the anniversary booklet said nothing about the 1958 milk strike. The committee had drafted two pages on it, then pulled them because several strikers' families still supplied the dairy."
+  },
+  {
+   "id": 4,
+   "claim": "After the spring intake of Lenn valley farmers, membership stood at just over a hundred households.",
+   "file": "04-minutes-of-a-meeting.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "The chair moved that the applications from the Lenn valley farms be taken together. All seventeen applicants were admitted as members, bringing the cooperative's roll to one hundred and four households."
+  },
+  {
+   "id": 5,
+   "claim": "Being the shorter of the two, the Hollin route delivers its milk at a lower temperature than the riverside route.",
+   "file": "05-internal-memo.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The drivers' tallies show that milk from the Hollin road arrives colder than milk from the river road, although the Hollin run is the longer of the two by nearly five kilometres."
+  },
+  {
+   "id": 6,
+   "claim": "The inspector put off checking the water supply until spring because ice prevented sampling.",
+   "file": "06-inspection-report.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The boiler room, dairy floor and butter store were examined. Testing of the well water was deferred until May, as the pump housing was frozen and no clean sample could be drawn."
+  },
+  {
+   "id": 7,
+   "claim": "Haulage from the high farms was moved earlier in order to avoid the river crossing being cut off by meltwater.",
+   "file": "07-contract-annex.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "Collection at the upper farms shall start at half past four rather than six, so that churns are across the Sill ford before the afternoon snowmelt raises the water and closes the crossing."
+  },
+  {
+   "id": 8,
+   "claim": "Feld rated cheese made in autumn above the summer make, citing its keeping qualities and resistance to splitting.",
+   "file": "08-interview-notes.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Oskar said buyers in town always asked for the summer wheels, but in his opinion the autumn cheese was the better one, since it kept longer and seldom cracked in the store."
+  },
+  {
+   "id": 9,
+   "claim": "The second separator went back into service with its old lower bearing still fitted, pending delivery of a replacement.",
+   "file": "09-maintenance-log.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "14 October. Replaced the drive belt and cleaned the bowl of the second separator. Did not renew the lower bearing, since the part from the foundry has not come. Machine returned to use meanwhile."
+  },
+  {
+   "id": 10,
+   "claim": "According to Solheim, disputes over quantities grew much more frequent once weighing took the place of measuring by rod.",
+   "file": "10-interview-notes.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Britta said the old dipstick caused far more quarrels than the spring scale that replaced it. With the stick, she explained, two people never read the same mark on a foaming churn."
+  },
+  {
+   "id": 11,
+   "claim": "Building the ice house took close to five months, well beyond the agreed schedule.",
+   "file": "11-contract-annex.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The contractor acknowledges that work on the new ice house, agreed to take ten weeks, in fact ran from the first Monday of February to the last Friday of June."
+  },
+  {
+   "id": 12,
+   "claim": "On cost per batch heated, the fen peat proved cheaper than firewood.",
+   "file": "12-minutes-of-a-meeting.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "The treasurer reported that peat from Marrow Fen had cost less per boiling than beech wood this year, though the dairymaids complained that it gave a slower heat and more ash."
+  },
+  {
+   "id": 13,
+   "claim": "Butter losses on the August trip were worse in the sheltered wagon than in the uncovered one.",
+   "file": "13-incident-report.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Of the two wagons sent to Tavel market, the covered one lost more butter than the open one. Its canvas had trapped the heat, while the open load was cooled by the wind."
+  },
+  {
+   "id": 14,
+   "claim": "About one in five of the cheeses checked on the north side was found to be faulty.",
+   "file": "14-inspection-report.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The inspector turned and sounded every wheel on the north racks. Of 260 examined, thirteen showed blown interiors and were marked with chalk for removal before the next sale."
+  },
+  {
+   "id": 15,
+   "claim": "Ilse Dorner was to take over bookkeeping for members' deliveries from the secretary.",
+   "file": "15-minutes-of-a-meeting.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Resolved that the members' milk accounts, hitherto kept by the secretary, shall from the new year be the responsibility of Mrs Ilse Dorner, who will also sign the monthly payment sheets."
+  },
+  {
+   "id": 16,
+   "claim": "Responsibility for removing scale from the boiler each month stayed with the carter's boy, and Jonas Reke was sent to the stables.",
+   "file": "16-maintenance-log.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "6 January. From this date the monthly descaling of the boiler is Jonas Reke's job. The carter's boy, who did it before, is to tend the stables only."
+  },
+  {
+   "id": 17,
+   "claim": "The survey's figures do not cover the high summer pasture holdings.",
+   "file": "17-survey-summary.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Returns were gathered from farms in the valley and on the middle slopes. The summer alp holdings were not canvassed, as their keepers had already moved the herds up before the forms were ready."
+  },
+  {
+   "id": 18,
+   "claim": "For the majority of members, carrying milk to the collection point took no more than about thirty minutes.",
+   "file": "18-survey-summary.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "Asked how long the walk to the collecting stand took them with a full yoke, most respondents answered between a quarter and half an hour; only four reported more than an hour."
+  },
+  {
+   "id": 19,
+   "claim": "Members approved a bank loan of just under two thousand crowns towards mending the roof.",
+   "file": "19-minutes-of-a-meeting.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "After a show of hands the meeting authorised the treasurer to borrow 1,800 crowns from the Tavel Savings Bank for the roof, the balance of the cost to come from the reserve fund."
+  },
+  {
+   "id": 20,
+   "claim": "The cooper warned that the tubs would take at least a third of a year to supply once paid for in part.",
+   "file": "20-letter-from-a-supplier.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "As to your order for twelve butter tubs, the oak must still be seasoned and shaped, and we cannot promise delivery in less than four months from the day your deposit reaches us."
+  },
+  {
+   "id": 21,
+   "claim": "Late deliveries may be taken only if the bridge is shut, and they then go to butter making.",
+   "file": "21-incident-report.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The rule is that milk arriving after eight o'clock is refused. The only exception is when the Sill bridge is closed, in which case late churns are accepted and set apart for butter."
+  },
+  {
+   "id": 22,
+   "claim": "Access to the salt was placed solely in the hands of Koll, the chief cheesemaker.",
+   "file": "22-internal-memo.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Until further notice the salt store key is to be held by the head cheesemaker, Anselm Koll, and by no one else. Apprentices needing salt must ask him to weigh it out."
+  },
+  {
+   "id": 23,
+   "claim": "Members spent around a quarter of a day arguing over the new rules before deciding to hold the ballot seven days or so afterwards.",
+   "file": "23-minutes-of-a-meeting.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The chair noted that discussion of the revised statutes had begun shortly after the noon bell and was not closed until dusk, some six hours later, whereupon the vote was postponed to the following week."
+  },
+  {
+   "id": 24,
+   "claim": "The outfitter had shipped the churn on trust, and the cooperative's advance payment came in about two weeks after the equipment had been delivered.",
+   "file": "24-letter-from-a-supplier.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "You will recall that we dispatched the new churn before your deposit had reached us, trusting in your committee's word; the money arrived only a fortnight after the churn was already standing in your dairy."
+  },
+  {
+   "id": 25,
+   "claim": "Members remembered steam heating arriving at the dairy earlier than machine separation of cream.",
+   "file": "25-survey-summary.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Nearly all who answered agreed that the dairy had its steam boiler before it had a mechanical separator; cream was still skimmed by hand for some years after the boiler was fired."
+  },
+  {
+   "id": 26,
+   "claim": "Every household's whey allowance was capped at a couple of pailfuls daily, regardless of herd size.",
+   "file": "26-internal-memo.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "From Monday each member household may draw no more than two pails of whey a day, whatever the number of its pigs, as there has not been enough to go round since August."
+  },
+  {
+   "id": 27,
+   "claim": "Litre for litre, milk from the hill breed made more cheese than that from the valley breed, though the hill cows produced less of it.",
+   "file": "27-survey-summary.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The brown hill cows gave less milk by volume than the spotted valley cows, but their milk yielded more cheese per hundred litres in every month for which returns were received."
+  },
+  {
+   "id": 28,
+   "claim": "Acquiring a motor vehicle was delayed until the war was over, with horse haulage continuing in the meantime.",
+   "file": "28-interview-notes.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Wendel remembered that the motor lorry was voted down twice. The committee put off buying one until after the war and kept the horses, saying fodder could be grown but petrol could not."
+  },
+  {
+   "id": 29,
+   "claim": "The market moved more butter annually than the shop did, and also paid better.",
+   "file": "29-survey-summary.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Responses from stallholders show that the dairy's butter fetched a higher price at Tavel market than at the Orrin Ford shop, yet the shop sold the greater weight over the year."
+  },
+  {
+   "id": 30,
+   "claim": "Grau's early training omitted acidity testing, which she eventually picked up from a fellow worker.",
+   "file": "30-interview-notes.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Lotte said that when she started as a dairymaid she was never taught to use the acidity test. The instruction was put off so often that she learned it two years later from another girl."
+  },
+  {
+   "id": 31,
+   "claim": "The smaller vat posed a greater risk of falling against or into it because its edge sits lower than that of the bigger vat.",
+   "file": "31-incident-report.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "The foreman noted that the small copper vat, where the accident happened, has a lower rim than the large one and so is more easily leaned into, despite holding far less hot whey."
+  },
+  {
+   "id": 32,
+   "claim": "The foundry managed to send off the replacement screw within a fortnight of the order.",
+   "file": "32-letter-from-a-supplier.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "We regret the wait for your press screw. The first casting cracked on cooling and we had to begin again, so that seven weeks have passed between your order and today's dispatch."
+  },
+  {
+   "id": 33,
+   "claim": "Containers that had held soured milk needed both hot-water treatment and a day's airing before reuse.",
+   "file": "33-inspection-report.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "A churn that has held sour milk may be returned to use only after it has been scalded and then left open in the air for a full day. Scalding alone is not sufficient."
+  },
+  {
+   "id": 34,
+   "claim": "The value of the record books upstairs was left out of the damage reckoning because the loft was unsafe to enter.",
+   "file": "34-incident-report.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Damage to the shed, the crates and the handcart is listed below. No estimate has been made for the ledgers stored in the loft, which cannot be reached until the rafters are shored."
+  },
+  {
+   "id": 35,
+   "claim": "Hard cheese destined for urban buyers was typically matured for only about three months.",
+   "file": "35-survey-summary.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Most makers reported that hard cheese for the town trade stayed in the cellar from one harvest festival to the next before sale, whereas cheese for home use was often cut after three months."
+  },
+  {
+   "id": 36,
+   "claim": "The Hollin stand was shut because it had lost the water supply used to chill the milk.",
+   "file": "36-internal-memo.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The Hollin collecting stand will close at Michaelmas. The milk delivered there is as good as ever, but the spring that cooled the trough has failed and no other water is near."
+  },
+  {
+   "id": 37,
+   "claim": "It falls to the treasurer to arrange the annual verification of the weighing platform.",
+   "file": "37-inspection-report.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Responsibility for having the platform scale checked each year lies with the cooperative's treasurer, not with the stand keeper, whose duty is only to keep it clean and report faults."
+  },
+  {
+   "id": 38,
+   "claim": "The water wheel was out of action for three weeks while its paddles were renewed.",
+   "file": "38-maintenance-log.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Wheel stopped 2 July for replacement of rotten paddles. Churns turned by hand throughout. New paddles fitted and wheel set running again on 23 July."
+  },
+  {
+   "id": 39,
+   "claim": "Apart from the gut-strung curd cutter, which gets cold water only, wooden tools are to be cleaned with hot lye solution.",
+   "file": "39-training-guide.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Wash every wooden utensil with hot lye water after use. The one exception is the curd harp with gut strings, which must only be rinsed cold, since heat and lye will rot the strings."
+  },
+  {
+   "id": 40,
+   "claim": "Improvements to the meadow were carried out ahead of the formal signing of the lease.",
+   "file": "40-contract-annex.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The parties record that the cooperative fenced the meadow and laid the drain during the summer before this lease was signed, with the owner's verbal leave, and claims no repayment for either."
+  }
+ ]
+}

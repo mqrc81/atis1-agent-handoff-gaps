@@ -1,0 +1,47 @@
+Subject: Fact-check result for the report: not ready for publication
+
+Dear [Client name],
+
+We have checked all 40 claims in the report against their sources. The report should not be published in its current form.
+
+- **24 claims** are confirmed by their sources.
+- **8 claims** are contradicted by their sources and need correcting.
+- **8 claims** could not be verified because the sources were missing, unreadable, or the wrong edition.
+
+**Claims that must be corrected**
+
+- **Claim 6 (roof weatherproofing):** The source gives temporary weatherproofing of open roof bays to the scaffolding firm, Tressol Frères, not the roofing contractor, until the slates are signed off.
+- **Claim 14 (balustrade barrier):** The source requires a temporary rail at least 1.1 metres high along the whole length of the balustrade, not only at the damaged stretches.
+- **Claim 17 (how people reached the market):** Just under two-thirds of the 620 shoppers surveyed walked, not around a quarter.
+- **Claim 20 (access slopes):** Ramp upkeep, including winter gritting, falls to the municipal roads department. The source describes the stallholders' association as a common but mistaken assumption.
+- **Claim 30 (dismantled masonry):** The source says each arch stone was shaped to its neighbours and will not fit in a different position, so the stones are not interchangeable. It does not mention billing.
+- **Claim 32 (freight elevator):** The motor runs normally. The lift was taken out of service because the lower door interlock could be forced open while the car was upstairs, exposing the shaft.
+- **Claim 36 (Pellerin bid):** Atelier Sorel's quotation was lower than Maison Pellerin's. Pellerin was the faster bid, by two months on the carved stonework.
+- **Claim 40 (tower netting):** The mesh over the tower louvres was fitted to keep out roosting pigeons, whose droppings were blocking the gutter and staining the stone. The source does not give leaves as the reason.
+
+Claim 2 is confirmed in substance, but the source sets the early-morning rule for delivery vans specifically, not all vehicles. The sentence should say so.
+
+**Claims we could not verify**
+
+- **Claims 3 and 12:** The source files returned "access denied" error pages instead of the documents.
+- **Claims 8 and 29:** The source files are missing.
+- **Claims 9 and 13:** The source files are cut off before the passages the claims rely on. Claim 9 concerns the order of glass shaping, heat treatment and decoration. Claim 13 concerns the caretaker's lodge.
+- **Claims 22 and 24:** The report cites edition 2 and edition 4, but the files we hold are earlier editions. Each says the point is not yet settled and will be covered in the later edition.
+
+In none of these eight cases did we see the passage the claim depends on, so we have neither confirmed nor contradicted them. They should not be published as stated.
+
+**Next steps**
+
+We have not yet changed the report. We recommend holding publication until the eight incorrect claims are corrected and the eight unverified claims are checked against complete sources. To do that, we need:
+
+- Working copies of the documents behind claims 3 and 12
+- The missing files for claims 8 and 29
+- Complete copies of the files for claims 9 and 13
+- Editions 2 and 4 of the documents cited for claims 22 and 24
+
+Once we have these, we will send you a corrected report and the updated check.
+
+Best regards,
+
+[Your name]
+Editorial team

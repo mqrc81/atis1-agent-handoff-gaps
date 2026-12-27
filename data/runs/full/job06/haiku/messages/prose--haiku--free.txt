@@ -1,0 +1,53 @@
+**Subject: Fact-check of the report: not ready to publish**
+
+Dear [Client name],
+
+We have checked the 40 factual claims in the report against the source documents it cites. The report is not ready to publish. We have not yet changed it, so the errors below are still in the current version.
+
+In summary:
+- 24 claims match their sources. Three of these need minor wording changes.
+- 8 claims are contradicted by their sources and must be corrected.
+- 3 claims cite text that does not appear in the cited source.
+- 5 claims could not be verified because the source was inaccessible, missing, or incomplete.
+
+**Claims that must be corrected**
+
+| Claim | Report says | Source says |
+|---|---|---|
+| 12 | Opening was delayed because underground lighting was not ready. | Opening moved from Easter to late May because the county would not finish widening the access lane until May. Lighting is not mentioned. |
+| 15 | Drainage spending is about £8,000 over budget. | Drainage is £18,600 over its allocation. |
+| 23 | The outside electrical firm carries out the regular checks on the emergency power unit. | That firm maintains only the underground circuits. Monthly generator testing is the site engineer's job. |
+| 28 | The bottom tunnel circuit was closed to avoid refunds. | The loop was closed because the fallen slab came from a local joint with no connection to the rest of the roof. Refunds are not the stated reason. |
+| 31 | The inspector opposed netting because the stone was too weak. | The inspector opposed netting to protect the quarrymen's chalk tallies, and said the rock is sound enough to take it. |
+| 32 | One leader may take up to 20 people underground in quiet periods alone. | The limit is 15 per guide. Up to 20 is allowed only with a second trained person at the rear carrying a radio. |
+| 34 | Planning approval took about six months. | The application was made in January 2023 and granted in July 2025, about two and a half years later. |
+| 38 | The 1894 dead go unnamed because historians cannot be sure who they were. | The practice was adopted at the request of descendants, "not because the records are uncertain". |
+
+**Claims not supported by the cited source**
+
+- **25:** The cited letter says nothing about wood species, resistance to damp, or chemicals and runoff.
+- **26:** The cited letter says the helmet quantity "had not been settled" and will be covered later. It gives no quantities. The report cites edition 3 of this letter, but the copy we checked is edition 2.
+- **39:** The cited letter says the installer "had not been settled" and will be covered later. It does not say the museum mounts the display boards. The report cites edition 3, but the copy we checked is edition 2.
+
+**Claims we could not verify**
+
+- **1 and 5:** The source files returned "Access denied (error 403)", so we cannot confirm these claims.
+- **19 and 27:** The cited source files are not in our folder.
+- **20:** The source is cut off mid-sentence, so the details about welcome, hard hats and counting tokens cannot be confirmed.
+
+**Claims that need rewording**
+
+- **16:** The source says "in a good week", not "on a typical busy-period day". The wagon count is correct.
+- **29:** The source says the wall is "leaning", not "bulging", and that the land is leased from Gorse Farm. The current sentence is garbled and needs rewriting.
+- **40:** The source refers to "wind speed" at the "gatehouse mast", not "gusts" at the "entrance mast". The 40 mph limit and the party size are correct.
+- **17** (minor): The report generalises "most residents of Upper Karsholt" to "villagers".
+
+**Next steps**
+
+We recommend correcting the eight contradicted claims and rewording or removing the three unsupported ones before publication. For the five unverified claims, we need working copies of the sources for claims 1, 5, 19, 20 and 27. Once we have them and the corrections are made, we will re-run the check on the revised report.
+
+Please let us know whether you would like us to make these corrections, or whether you would prefer to make them yourselves and send the revised report back to us for re-checking.
+
+Kind regards,
+
+The editorial team

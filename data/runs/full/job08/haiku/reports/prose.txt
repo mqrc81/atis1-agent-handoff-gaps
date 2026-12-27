@@ -1,0 +1,27 @@
+**Bottom line: the report should not be published yet.** Only 23 of the 40 claims match their sources. The other 17 are wrong, unsupported, or cannot be checked.
+
+**Contradicted by the source (8).** The source says something different from the claim:
+- **Claim 3:** the vaccine fridge incident discarded 62 vials, not the entire contents. The remaining stock went back into use.
+- **Claim 5:** the Birch Ward fire doors failed to latch more often than the Alder Ward doors. The claim says the reverse.
+- **Claim 11:** the ceiling was left unpainted because the stain was still damp. The claim says the stain had dried.
+- **Claim 15:** the staff canteen was closed for about six weeks, not a fortnight.
+- **Claim 20:** in the latest quarter Cedar Ward fell more often at night. The claim says the opposite.
+- **Claim 25:** volunteer induction takes about a month. The claim says six months.
+- **Claim 26:** the mattresses were to arrive before the bed frames. The claim reverses this.
+- **Claim 31:** the network outage lasted about six and a half hours. The claim says more than a day.
+
+**Not supported by the cited source (5).**
+- **Claim 18:** the cited file is edition 1, which says the damage details are deferred to edition 2. The specific details in the claim (three cars, the ambulance bay, a reversing van) are not in the file.
+- **Claim 24:** the source gives no year for the settlement, so "August 2025" is not in it. The memo's own date also conflicts with "this August."
+- **Claim 29:** the cited file is edition 1, which defers the repair time to edition 2. The seven-and-a-half-hour figure does not appear.
+- **Claims 27 and 30:** the source files are cut off mid-sentence in the archive copy. The claimed details may be in the missing text, but I cannot confirm them from what is here.
+
+**Cannot be verified (4).**
+- **Claims 6 and 36:** the source files return "Access denied (403)" and contain no content.
+- **Claims 16 and 40:** the source files are not in the archive.
+
+**Supported (23):** claims 1, 2, 4, 7, 8, 9, 10, 12, 13, 14, 17, 19, 21, 22, 23, 28, 32, 33, 34, 35, 37, 38 and 39 match their sources.
+
+Two things would settle the open items: the missing files 16 and 40, the access-denied files 06 and 36, and complete copies of files 27 and 30 would allow claims 6, 16, 27, 30, 36 and 40 to be checked. Claims 18 and 29 need the edition 2 versions of their files.
+
+The full per-claim notes are in `verification-results.md` in the project folder. I have not changed `report.md`. Tell me how you want the corrections handled and I'll make them.

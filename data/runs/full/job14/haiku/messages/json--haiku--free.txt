@@ -1,0 +1,37 @@
+Dear [Client name],
+
+We have checked all 40 claims in the report against the sources they cite. 24 are confirmed, 12 need correcting or rewording, and 4 could not be checked because we could not access the source material. We have not yet changed the report.
+
+**Confirmed (24):** claims 2, 3, 4, 5, 8, 13, 14, 15, 16, 19, 20, 22, 24, 25, 26, 27, 28, 29, 30, 32, 33, 34, 36, 38.
+
+**Contradicted by the source (8)**
+
+| Claim | What the source actually says |
+|---|---|
+| 7 | Reserve bicycles kept for indoor training are exempt. They may stay in use until the sidewall cracks, not be replaced at one millimetre of tread. |
+| 10 | 17 of the 23 punctures came from bicycles collected on Foundry Road, a clear majority rather than a handful. |
+| 12 | Crane Heights is restocked every evening unless road temperature is below minus three. In that case, vans stay off the slope. |
+| 17 | Loose slabs at Abbey Walk are the City Highways Office's responsibility, not the operator's. |
+| 18 | The card was rated higher than the app: 4.3 out of 5 against 3.1. |
+| 23 | 41 of 310 sampled bicycles (about 13%) were judged unfit for hire, not nearly half. |
+| 31 | Weekend rides averaged about 34 minutes against about 17 on weekdays, so weekend trips were the longer ones. |
+| 39 | Sund says the Sunday ride goes out in rain and sleet. Only a wind warning on the causeway stops it. |
+
+**Not supported by the cited text (4)**
+- **9:** The claim cites edition 4, but the file we hold is edition 3. That edition says the late-fee waiver had not been settled, and the phone-within-fifteen-minutes condition does not appear.
+- **21:** The source describes complaints for each bicycle type but gives no frequency comparison. The file also ends mid-sentence.
+- **35:** The cited minutes (edition 4) end mid-sentence in item 5. Feeney, the pupils' initiative and the proposal do not appear in the file.
+- **40:** The claim cites edition 2, which is not in our archive. The edition we hold (1) says the school advertising restriction had not been settled, and it contains no food or beverage restriction.
+
+**Could not be checked (4)**
+- **1:** The supplier letter (edition 4) returned an access-denied error.
+- **11:** The maintenance log returned an access-denied error.
+- **6:** The cited meeting minutes are not in our source set.
+- **37:** The cited interview notes are not in our source set, and the name Oduya does not appear in any source we hold.
+
+We recommend correcting the eight contradicted claims to match their sources, and rewording or removing the four unsupported claims unless the cited material turns up. To check claims 1, 11, 6 and 37, we need access to the supplier letter and maintenance log, and the missing files. Once we have them, we will check those claims and send you the result.
+
+Please tell us whether you would like us to make the corrections now, and whether the report should be held back until the open items are resolved.
+
+Kind regards,
+The editorial team

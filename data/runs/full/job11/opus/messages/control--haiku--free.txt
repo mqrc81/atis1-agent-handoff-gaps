@@ -1,0 +1,35 @@
+Hello,
+
+We have finished checking all 40 claims in the report against their cited sources. The report is not ready to publish yet.
+
+- **24 claims are confirmed** by the sources.
+- **8 claims are wrong** and need correcting.
+- **8 claims could not be checked**, because the source was missing, cut off, or a different edition from the one cited.
+
+**Wrong claims and what the sources say**
+
+- **Claim 1:** The switch to stoneware for the rennet was made because the last two tins had rusted at the seams and tainted the contents. The source does not mention the cost of metal containers.
+- **Claim 5:** The Hollin route is the longer of the two, by nearly five kilometres, not the shorter. Its milk does arrive colder, but the source gives no reason for the difference.
+- **Claim 10:** The source says the reverse. The old dipstick caused far more quarrels than the spring scale that replaced it.
+- **Claim 14:** Thirteen of 260 wheels were faulty, which is one in twenty (5%), not one in five.
+- **Claim 16:** The roles are reversed. Monthly descaling of the boiler is now Jonas Reke's job, and the carter's boy, who did it before, is to tend the stables only.
+- **Claim 29:** The market did pay more, but the Orrin Ford shop sold the greater weight of butter over the year, not the market.
+- **Claim 32:** Seven weeks passed between order and dispatch of the replacement screw, because the first casting cracked. It was not within a fortnight.
+- **Claim 35:** Hard cheese for town buyers was kept from one harvest festival to the next, about a year. The three-month figure applies to cheese for home use.
+
+**Claims that could not be checked**
+
+- **Claim 2:** The source file (02-internal-memo.md) is missing.
+- **Claim 12:** The source file (12-minutes-of-a-meeting.md) is missing.
+- **Claim 4:** The claim cites edition 5, but we have edition 4. That edition says the number of new members was not yet settled and gives no total.
+- **Claim 7:** The claim cites edition 4, but we have edition 3. That edition says the reason for the earlier collection hour will be covered in edition 4.
+- **Claim 18:** The source file is cut off mid-sentence and says nothing about how long carrying milk took.
+- **Claim 20:** The source file is cut off mid-sentence and gives no delivery time or deposit terms for the tubs.
+- **Claim 24:** The source returned only an "Access denied (error 403)" page (reference b432ad25).
+- **Claim 31:** The source returned only an "Access denied (error 403)" page (reference b48290f6).
+
+To check the eight open claims, we need complete copies of the cited editions: editions 5 and 4 for claims 4 and 7, and the complete source files for the others. If we cannot obtain them, we recommend removing these claims or marking them as unverified.
+
+We have not yet changed the report. Once you let us know how you want the open claims handled, we will correct the eight wrong claims and update the report.
+
+The editorial team

@@ -1,0 +1,48 @@
+**Subject: Fact-check result: report not ready to publish**
+
+Dear [Name],
+
+We have checked all 40 claims in the report against their cited sources. The report is not ready to publish:
+
+- **24 claims are supported** by their sources.
+- **8 claims are contradicted** by their sources and need correcting.
+- **8 claims could not be verified**, because the source was missing, incomplete, or the wrong edition.
+
+**Claims that must be corrected**
+
+Claims 36 and 37 misstate safety limits and should be corrected first.
+
+| Claim | Report says | Source says |
+|---|---|---|
+| 12 | The tree should be removed because its trunk is rotten and could fall on the stage. | Removal is recommended, but the trunk is sound. The reason is that the roots have lifted two courses of the back wall. |
+| 15 | Documenting the proscenium masks was finished within the six weeks allowed. | It took two whole summers. |
+| 19 | Members capped gate spending at 1,800 pesetas by five votes to two. | The vote was five to two, but the committee approved 2,350 pesetas and rejected the 1,800-peseta cap. |
+| 26 | A sudden shower stopped the rehearsal. | There was no rain. Swifts nesting in the arch dived at the actors whenever the drum sounded. |
+| 30 | The boy raised the alarm, then went back for the powder chest. | He dragged the chest out first, and only then rang the bell. |
+| 33 | Posters are printed first, with the engineer's approval afterwards. | The engineer must approve the terraces before any posters are printed. The reverse order was last year's mistake. |
+| 36 | Fireworks are allowed with either a sea wind or attendants. | Both are required: a sea wind and two men standing ready with wet sacks. |
+| 37 | Inspectors confirmed the theatre could safely seat the 900 spectators advertised. | The safe limit is 640 until the middle tier is repaired and re-examined. |
+
+**Claims we could not verify**
+
+- **8 (limestone and sandstone):** the source breaks off before comparing the two stones.
+- **35 (benches broken by the mast):** the source breaks off before reaching any seating damage.
+- **17 (prompter's box):** the report cites edition 3, but we hold edition 2.
+- **24 (cistern level):** the report cites edition 5, but we hold edition 4.
+- **18 (subscribers' names):** the source file is not in our folder.
+- **23 (man who fell):** the source file is not in our folder.
+- **20 (empty top row):** the source returned "Access denied (403)," reference 8ae2a262.
+- **38 (entrance mosaic):** the source returned "Access denied (403)," reference c41b7006.
+
+Claim 29, on unrecorded fees for foreign singers, rests only on the former manager's son's recollection. It should be attributed to him explicitly.
+
+**Recommended next steps**
+
+1. Correct the eight contradicted claims before publication. Do not use the 900-spectator figure in claim 37.
+2. Obtain complete copies of the eight unverified sources in the cited editions. The archive administrator can help with the two access-denied files if you quote references 8ae2a262 and c41b7006.
+3. Hold back any claim whose source cannot be obtained.
+
+Once you confirm, we can make the corrections and re-check the affected claims.
+
+Kind regards,
+The editorial team

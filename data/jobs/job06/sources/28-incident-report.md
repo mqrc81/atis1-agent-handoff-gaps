@@ -1,0 +1,21 @@
+# Incident Report: Minor Rockfall near the Lower Adit
+
+Incident report · Edition 5 · 2030-10
+
+Incident type: minor rockfall, no injuries. Location: approach to the lower adit, Karsholt Slate Mine Museum, about forty metres inside the portal, beside the old wagon siding. Prepared by the duty manager for the site safety file and for the museum trustees.
+
+At approximately 11.20, during the second public tour of the morning, the guide, Ingrid Vestergaard, heard a sharp crack followed by the sound of stone striking the floor somewhere ahead of her group. She was at that point standing at the splitting bench display, explaining how the rockmen read the grain of the slate before setting a chisel. The group consisted of fourteen adults and three children. Nobody was within sight of the fall when it happened, and nobody was struck by stone or fragments.
+
+Vestergaard halted the tour, asked visitors to keep their helmets fastened and stay close to the handrail side, and counted heads twice. She then radioed the ticket office. The message was received by Tobias Renn, who logged it at 11.23 and passed it immediately to the duty manager. The guide led the group back to the portal by the route they had come in. All seventeen visitors were above ground by 11.34. Several commented that the guide had been calm and clear, and one of the children asked whether the noise was part of the tour.
+
+The duty manager went down at 11.45 with Pieter Aalund, the mine's ground control technician, after confirming with the ticket office that no other party was underground. They approached from the upslope side and stopped short of the debris until Aalund had sounded the roof with the scaling bar. The fallen material consisted of one principal slab, roughly seventy centimetres by forty and up to nine centimetres thick, broken into three pieces on impact, together with a scatter of small flakes. It lay partly across the rails of the preserved wagon siding and partly on the gravel walkway. The restored slate wagon standing nearby took a chip to its wooden side board but was otherwise undamaged. The interpretation panel on the drainage wheel was splashed with grit and has since been wiped down.
+
+Aalund noted a fresh, pale surface in the roof directly above the debris, with a thin film of orange staining along one edge, suggesting that water had been working into the break for some time. The drip tray installed at that point in the spring was found full. No new water entry was observed elsewhere along the approach. The nearest roof bolt, about a metre from the scar, showed a tight plate and no sign of movement. The two tell-tale gauges at the junction read the same as at the previous weekly inspection.
+
+Following the rockfall, the duty manager chose to close the lower adit loop rather than the whole mine, because the fallen slab came from a local joint that showed no connection to the roof elsewhere.
+
+Barriers and a printed notice were placed at the junction by 12.30. Renn telephoned visitors holding afternoon bookings to explain that the route would be altered and to offer a refund or a later date. Most chose to keep their time. The afternoon tours went ahead from the upper level, with an extended stop at the winding drum and the candle demonstration, which guides reported was well received.
+
+Aalund returned at 14.00 with a second technician to scale the scar. Two further loose pieces, each smaller than a hand, were brought down under control. The debris was photographed, measured and moved to the lamp room, where the largest piece has been labelled and retained for examination. Temporary mesh is to be fixed over the area before any work resumes beneath it.
+
+Actions arising: Aalund to inspect the scar and adjacent roof daily for one week and record findings in the ground control book; drip tray to be emptied at each opening check and its fill level noted; a drainage contractor to be asked to look at the seepage above the siding; guides to be briefed on the altered route at tomorrow's morning meeting; the wagon side board to be assessed by the volunteer joinery group. A copy of this report will go to the county mines inspector within the required period, together with the photographs and Aalund's sketch of the roof.

@@ -1,0 +1,406 @@
+{
+ "job": "job10",
+ "subject": "the seed bank at the Merrow botanical garden",
+ "claims": [
+  {
+   "id": 1,
+   "claim": "Replacing worn gaskets on the walk-in freezers is the job of facilities technician Tobin Ashgrove rather than the curators.",
+   "file": "01-inspection-report.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "Upkeep of the door seals on all three walk-in freezers rests with Tobin Ashgrove, the facilities technician. The curatorial staff report visible frost or gaps to him but do not replace any seals themselves."
+  },
+  {
+   "id": 2,
+   "claim": "Fear that one fire might wipe out the whole holding led the garden to lodge part of its orchid seed at Halden.",
+   "file": "02-interview-notes.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Varrow said the orchid seed was divided between Merrow and the Halden Institute because the 2017 boiler fire showed that a single building could lose everything. Space at Merrow, she stressed, had never been the problem."
+  },
+  {
+   "id": 3,
+   "claim": "Pellworth held back the new vials until the signed order got to them, and billing followed the order's arrival.",
+   "file": "03-letter-from-a-supplier.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "We shipped your replacement vials on the second of May, before your signed purchase order reached us. The order arrived nine days later, and we issued the invoice only after it was in hand."
+  },
+  {
+   "id": 4,
+   "claim": "Corrin refunds surplus desiccant sent back inside two months only when the foil lining is still intact.",
+   "file": "04-letter-from-a-supplier.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Unused silica gel may be returned for full credit within sixty days, provided the inner foil liner is unbroken. Drums with a punctured or opened liner are not accepted, even if the outer lid remains taped."
+  },
+  {
+   "id": 5,
+   "claim": "Lusk Instruments is in charge of checking the accuracy of the drying room's humidity gauges on its visits.",
+   "file": "05-inspection-report.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Calibration of the drying room hygrometers is assigned to Nadia Fenwright of the germination laboratory. The outside contractor, Lusk Instruments, supplies the reference salts but performs no calibration on site."
+  },
+  {
+   "id": 6,
+   "claim": "The cost of taking back the damaged envelope boxes falls on the supplier, Oakhollow.",
+   "file": "06-letter-from-a-supplier.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Regarding the crushed cartons of foil envelopes, Oakhollow will arrange and pay for their collection. Your staff need only set them by the loading door; no return postage or courier fee will be charged to the garden."
+  },
+  {
+   "id": 7,
+   "claim": "Writing the revised terms for donors of wild seed was given to Rafe Dunmore, with Dr. Hale only checking the result.",
+   "file": "07-minutes-of-a-meeting.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The committee agreed that Rafe Dunmore will draft the new donor agreement for wild-collected seed. Dr. Sunniva Hale will review the draft before it goes to the trustees but will not write any of it."
+  },
+  {
+   "id": 8,
+   "claim": "It took a little over five months to move the handwritten accession records into the computer system.",
+   "file": "08-internal-memo.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Transcribing the old accession cards into the database began on 3 February and finished on 14 July. Two volunteers did most of the typing, with no break in the work over that period."
+  },
+  {
+   "id": 9,
+   "claim": "Visitor groups were stopped because there were too few staff available to guide them.",
+   "file": "09-minutes-of-a-meeting.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Members voted to suspend public tours of the vault anteroom after readings showed each group raised humidity near the packing bench. Staffing for guides was discussed but was judged adequate and played no part."
+  },
+  {
+   "id": 10,
+   "claim": "Keeping a tray under liquid nitrogen costs three times as much each year as keeping it in the freezer room.",
+   "file": "10-contract-annex.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The annual fee per tray in the minus twenty degree room is set at twelve crowns. The fee per tray in the cryogenic tank is thirty-six crowns, reflecting the cost of liquid nitrogen."
+  },
+  {
+   "id": 11,
+   "claim": "The primary cooling unit stayed out of action for only two or three days.",
+   "file": "11-internal-memo.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The main compressor failed on the morning of 8 August and was not restored until the evening of 19 August. Seed lots sat in the backup unit for the whole of that interval."
+  },
+  {
+   "id": 12,
+   "claim": "Brindle checks its germination paper for anti-fungal chemicals once the sheets are cut to size but ahead of packing.",
+   "file": "12-letter-from-a-supplier.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Each batch of germination paper is tested for mould inhibitors after it is cut and before it is boxed. Your March consignment went through these steps in that usual order, with no exceptions."
+  },
+  {
+   "id": 13,
+   "claim": "The garden committed to buying the seed X-ray machine before it knew the foundation money had been granted.",
+   "file": "13-minutes-of-a-meeting.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "The treasurer noted that the new X-ray cabinet was ordered in January, although the Larkspur Foundation grant meant to cover it was not approved until March. Reserve funds bridged the gap."
+  },
+  {
+   "id": 14,
+   "claim": "The head curator is the one who looks over the annexe extinguishers every month.",
+   "file": "14-inspection-report.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Monthly checks of the annexe fire extinguishers are the duty of the duty porter, currently Wendel Crabbe. The head curator countersigns the logbook once a year but carries out none of the monthly checks."
+  },
+  {
+   "id": 15,
+   "claim": "A new access code was set after a student's picture captured the old one written on a board.",
+   "file": "15-incident-report.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The vault keypad code was changed the same afternoon because a visiting student had photographed the whiteboard where it was written. No entry had been attempted, and the keypad itself was working normally."
+  },
+  {
+   "id": 16,
+   "claim": "The mountain gentian seed needed roughly three months of chilling before any roots appeared.",
+   "file": "16-minutes-of-a-meeting.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "Dr. Oyelaran reported that the alpine gentian sample showed its first radicles after ninety-one days of cold stratification. The group agreed to record this figure in the protocol for later batches."
+  },
+  {
+   "id": 17,
+   "claim": "Each of the eighty-five kinds in the spring swap is to be divided into a quartet of packets, amounting to three hundred and forty altogether.",
+   "file": "17-internal-memo.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "For this spring's seed exchange we will make up 340 packets, drawn from 85 species, so every species offered appears in exactly four packets. Please have the labels ready before filling begins."
+  },
+  {
+   "id": 18,
+   "claim": "Seed from juicy fruit spends a couple of days drying on screens before it goes into the drying room.",
+   "file": "18-training-guide.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Fleshy fruits are first pulped and rinsed, then the seeds are air-dried on mesh for two days, and only after that are they moved into the drying room. Never skip the mesh stage."
+  },
+  {
+   "id": 19,
+   "claim": "The belt was swapped first, and the bearing was only renewed once the rattle persisted.",
+   "file": "19-maintenance-log.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Replaced the drive belt on 4 June. Unit still rattled, so the fan bearing was changed on 6 June, after which the noise stopped. Filter was not touched during either visit."
+  },
+  {
+   "id": 20,
+   "claim": "Half of the four dozen sown dishes in the incubator were thrown away after the overnight outage chilled them.",
+   "file": "20-incident-report.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "When the incubator lost power overnight, 48 dishes of sown seed were inside. Temperatures fell far enough that 12 had to be discarded; the remaining dishes were moved to the spare cabinet and continue to be monitored."
+  },
+  {
+   "id": 21,
+   "claim": "Out of more than a dozen visits to the Skarn hills, Teasel came back with grey saxifrage seed on just three.",
+   "file": "21-interview-notes.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Teasel recalled making fourteen collecting trips to the Skarn uplands over his career. He said only three of them produced seed of the grey saxifrage, despite it being his main target each time."
+  },
+  {
+   "id": 22,
+   "claim": "The push for barcodes came mainly from errors in telling hand-lettered numbers apart.",
+   "file": "22-survey-summary.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Most respondents backed barcoded labels chiefly because handwritten ones had caused mix-ups between similar accession numbers. Printing speed was mentioned by only two people and did not drive the recommendation."
+  },
+  {
+   "id": 23,
+   "claim": "The nitrogen vessels are coming on time, while their level warning sensors will follow later.",
+   "file": "23-letter-from-a-supplier.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Your two storage dewars will be delivered on schedule, but the low-level alarm probes are not included in this shipment. We expect to send them separately in late January once stock is replenished."
+  },
+  {
+   "id": 24,
+   "claim": "Under the new rule, the pressed plant is prepared and given its number ahead of any work cleaning its seed.",
+   "file": "24-internal-memo.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "From now on, the pressed voucher specimen must be mounted and numbered before the matching seed lot is cleaned. Last season we did the reverse, and several vouchers could not be matched."
+  },
+  {
+   "id": 25,
+   "claim": "Scheduling of Saturday and Sunday helpers remains with Jasper Quill.",
+   "file": "25-minutes-of-a-meeting.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "It was confirmed that Perpetua Lind now manages the weekend volunteer rota, taking over from Jasper Quill. Quill remains responsible for inducting new volunteers and will no longer handle scheduling."
+  },
+  {
+   "id": 26,
+   "claim": "Under the lease, keeping that gutter free of debris is a task for the city's parks department.",
+   "file": "26-incident-report.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The leak came from a blocked gutter that the municipal parks office, not the garden, is obliged to clear under the lease. The garden's groundskeepers had reported the blockage twice before the storm."
+  },
+  {
+   "id": 27,
+   "claim": "Starting the standby generator each week falls to Odile Marchbank of the night security staff.",
+   "file": "27-maintenance-log.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "Weekly test run completed by Odile Marchbank, night security, who holds this duty. Electrician from Tarn and Sons attends only for the annual service and does not perform the weekly starts."
+  },
+  {
+   "id": 28,
+   "claim": "The autumn rush calls for close to eighty tests weekly, double what the lab usually manages.",
+   "file": "28-interview-notes.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "Amsel estimated that the laboratory can set up about forty germination tests in a normal week. During the autumn intake the team would need to run nearly twice that to keep pace."
+  },
+  {
+   "id": 29,
+   "claim": "Lone entry to the freezer room is allowed solely to stop an alarm, once security has been phoned.",
+   "file": "29-incident-report.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Staff may not enter the minus twenty room alone, except to silence an alarm, and then only after telephoning the security desk. Ms. Corvin called the desk first and so acted within the rule."
+  },
+  {
+   "id": 30,
+   "claim": "Quenby switched glues because the previous kind failed to stay stuck in extreme cold.",
+   "file": "30-letter-from-a-supplier.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "We have moved your cryogenic labels to a new adhesive because the former one cracked and lifted at very low temperatures. The price is unchanged, and the old glue remains available from our maker."
+  },
+  {
+   "id": 31,
+   "claim": "Marrack favours metal racks since they would be considerably cheaper than wooden ones.",
+   "file": "31-letter-from-a-supplier.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "We advise steel rather than oak shelving for your drying room because timber gives off and takes up moisture, which would unsettle your humidity control. Cost is similar for either material."
+  },
+  {
+   "id": 32,
+   "claim": "Examination of the solar panels and their converter was put off because there was no safe way to reach them.",
+   "file": "32-inspection-report.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "All circuits in the laboratory and vault were tested. The roof-mounted solar array and its inverter were excluded from this visit, as safe access equipment was unavailable; a follow-up is proposed for spring."
+  },
+  {
+   "id": 33,
+   "claim": "The wait before unsealing a frozen jar is meant to stop water droplets forming on the seeds.",
+   "file": "33-training-guide.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Jars taken from the freezer must stand sealed overnight before opening. This prevents moisture in the room air from condensing on the cold seed, which would shorten its life in storage."
+  },
+  {
+   "id": 34,
+   "claim": "The dearer balance is ten times finer in its readings than the less expensive model.",
+   "file": "34-letter-from-a-supplier.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "The F200 balance reads to a tenth of a milligram, while the cheaper F100 reads only to one milligram. For weighing orchid seed we would therefore suggest the F200 despite its price."
+  },
+  {
+   "id": 35,
+   "claim": "The scanning deal leaves out the notebooks that collectors kept in the field.",
+   "file": "35-contract-annex.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The contractor will scan all accession ledgers and index cards. Collectors' field notebooks are excluded from this agreement and may be covered by a separate arrangement at a later date."
+  },
+  {
+   "id": 36,
+   "claim": "Submitting requests to bring seed into the country is now handled by Lucan Brey on the collectors' behalf.",
+   "file": "36-internal-memo.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Starting this month, applications for seed import permits are to be filed by Lucan Brey in the registrar's office. Collectors should send Brey their species lists and must not apply to the ministry directly."
+  },
+  {
+   "id": 37,
+   "claim": "A wheeled ladder is being bought because the stools were too low for the top shelving.",
+   "file": "37-minutes-of-a-meeting.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "The committee resolved to replace the vault's wooden step stools with a rolling ladder, since the highest shelf could not be reached safely from a stool. The stools themselves showed no damage."
+  },
+  {
+   "id": 38,
+   "claim": "The fast option promises arrival in a third of the maximum time allowed for the ordinary one, with identical cool packaging.",
+   "file": "38-contract-annex.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The priority service guarantees delivery of live seed within twenty-four hours, whereas the standard service allows up to seventy-two hours. Both services use the same insulated packaging supplied by the courier."
+  },
+  {
+   "id": 39,
+   "claim": "The lighting was changed to cut the warmth that was making the refrigeration work harder.",
+   "file": "39-maintenance-log.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Removed the fluorescent tubes in the main vault and fitted LED lamps. Done because the old tubes gave off heat that made the compressors cycle more often; none of the tubes had failed."
+  },
+  {
+   "id": 40,
+   "claim": "Money constraints pushed the sedge fieldwork back, though the grass collecting and new shelves proceed.",
+   "file": "40-minutes-of-a-meeting.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Owing to the reduced budget, the planned survey of wetland sedges was postponed until 2028. The meadow grass collection programme and the vault shelving upgrade will both go ahead as scheduled."
+  }
+ ]
+}

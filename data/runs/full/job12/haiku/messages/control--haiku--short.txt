@@ -1,0 +1,1 @@
+Verification of the report's 40 claims is complete: 24 are confirmed, 8 are wrong, and 8 cannot yet be verified because their sources are inaccessible, missing, or incomplete. The report should not be relied on until the 8 wrong claims are corrected and the 8 unverified ones are resolved.

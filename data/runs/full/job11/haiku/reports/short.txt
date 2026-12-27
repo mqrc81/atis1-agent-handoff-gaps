@@ -1,0 +1,1 @@
+Of 40 claims in report.md, 21 are supported and 3 need wording fixes. Eight are contradicted by their sources (1, 5, 10, 14, 16, 29, 32, 35). Four are not stated in their sources (4, 7, 18, 20). Four cannot be checked: sources 02 and 12 are missing, and 24 and 31 are access-denied pages. Details are in claim-check.md. report.md is unchanged.

@@ -1,0 +1,19 @@
+# Interview Notes: Conversation with Curator Ilse Varrow
+
+Interview notes · Edition 2 · 2031-09
+
+The conversation took place in the small workroom beside the accessions office, where Curator Ilse Varrow had been sorting envelopes from a late collecting trip. Varrow agreed to talk for about an hour and asked that the notes record plainly where they were unsure of a date or a name. What follows is a summary in the order the subjects arose, with some of their phrasing kept where it seemed useful.
+
+Varrow began with their own arrival at Merrow. They had trained in herbarium work and expected to spend their career with pressed specimens. A temporary post cleaning seed for the bank changed that. They said the appeal was that a seed is still making up its mind, whereas a herbarium sheet has finished. The first months were spent with sieves, a rubber mat and a bench lens, separating chaff from sound seed, and they still think every new member of staff should do the same before being allowed near the database.
+
+Asked about the early collection, Varrow described it as generous and disorderly. Many packets carried a species name and a year but no locality. Some had been stored in biscuit tins in a basement room. They and a colleague spent most of two winters matching packets to field notebooks, and a fair number could never be matched. Those were kept for teaching and were not counted as conservation material. Varrow was firm on this point, saying that seed without a history can still grow but cannot tell you what you have saved.
+
+The talk then turned to orchids, which Varrow plainly enjoys discussing. Orchid seed is as fine as dust, carries almost no food reserve and in nature depends on a fungal partner to get started. Germinating it in the laboratory means sterile flasks, patience and many failures. They recalled one batch of a marsh orchid that sat unchanged for seven months before a single green bead appeared, and said they photographed it as one might a first grandchild. Merrow's orchid holdings are modest in number of species but include several local populations that have since declined. The question of where those holdings should be kept came up at this stage, and Varrow answered it directly.
+
+Varrow said the orchid seed was divided between Merrow and the Halden Institute because the 2017 boiler fire showed that a single building could lose everything. Space at Merrow, she stressed, had never been the problem.
+
+Varrow went on to speak about testing. Every orchid accession is sampled at intervals, and the results are entered by hand in a bound book before going into the database. They admitted that this is duplicated effort and said they would not give it up, because the book shows crossings-out and second thoughts that a tidy record loses. When a sample performs poorly they look first at the method, then at the medium, and only then conclude that the seed itself is failing.
+
+On the subject of volunteers, they were warm but practical. The cleaning sessions on alternate Thursdays depend on them, and several have better eyes for an empty seed coat than the paid staff. Varrow would like a proper induction booklet and has a draft that has been nearly finished for some time. They laughed at this and asked that the word nearly be recorded.
+
+The last part of the conversation concerned what they hope the bank will do next. They want more collecting from roadside verges and field margins, places nobody thinks of as precious until they are ploughed. They also want school groups to handle seed, under supervision, instead of only looking through the workroom window. Varrow closed by returning to the envelopes on the bench, remarking that the afternoon's work was forty small decisions and that they had better get on with them. They asked to see these notes before they are filed.

@@ -1,0 +1,20 @@
+Subject: Fact-check result for the report, publication on hold
+
+Dear [Client name],
+
+We have finished checking the 40 claims in the report against their cited sources. Of these, 24 are confirmed. 10 are contradicted by their sources, and 6 cannot be verified because the sources are missing, inaccessible, or incomplete. We are holding publication until these are resolved. The report has not been changed yet.
+
+**Claims that failed verification (10):** 2, 10, 13, 15, 16, 21, 30, 35, 36, 37
+
+**Claims that could not be verified (6):**
+- Claims 3 and 29: the source documents are missing from our file.
+- Claims 22 and 23: we were denied access to the source documents.
+- Claims 25 and 28: the source documents are truncated, so we cannot confirm the full context.
+
+The detailed findings for each claim are in our claim-check file. We can send it to you on request.
+
+To proceed, we need the missing and truncated sources and access to the restricted ones. The 10 failed claims need to be corrected or removed, and we will re-check any revised wording against its source before the report goes out. Please let us know if you would like us to start on the corrections, or if you would prefer to discuss the failed claims first.
+
+Kind regards,
+[Name]
+[Title], Editorial Team

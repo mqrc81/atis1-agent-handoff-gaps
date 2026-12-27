@@ -1,0 +1,41 @@
+**Subject: Fact-check result for the flood report**
+
+Dear [Client name],
+
+We have finished checking the report's 40 claims against their sources. The report is not ready to publish.
+
+- **24 claims are confirmed** by their sources, and the cited editions match.
+- **8 claims are contradicted** by their sources and must be corrected before publication.
+- **8 claims could not be checked** because a source is missing, access was refused, the file is cut off, or the edition differs from the one cited.
+
+**Claims to correct**
+
+- **Claim 5:** The report says more than half of the north wall needs repointing. The survey gives 78 of 312 metres, about a quarter.
+- **Claim 8:** The report says the Saltings gate was much harder to wind than Miller's Cut. The source says the reverse.
+- **Claim 14:** The report names waves over the quay as the main cause of the flooded cellars. The incident report attributes most of the water to backflow through the old drain. Overtopping only wetted the pavement outside numbers 2 to 5.
+- **Claim 18:** The report says the wall was curved to spare the Customs House garden. Trethewey explicitly denies this, and trial pits had found soft mud on the straight line.
+- **Claim 19:** The report says Ridgeway Marine was both cheaper and faster. Pascoe Brothers was cheaper. Ridgeway offered to finish about five weeks sooner.
+- **Claim 24:** The report says the outfall overran by about two weeks. It was due 30 June and finished 21 September, about 12 weeks late. The cause given, late pipes, is correct.
+- **Claim 25:** The report says the clerk could spend up to £500 at any time. The minutes allow this only while a flood warning is in force and at least one committee member has been told beforehand.
+- **Claim 26:** The report says erosion began at the crest. The inspection report says the toe stones went first, then the turf slumped, and then the crest was scoured.
+
+**Claims we could not verify**
+
+- **Claims 1 and 29:** The archive refused access to the source files.
+- **Claims 10 and 34:** The source files are missing from our folder.
+- **Claims 11 and 32:** The report cites edition 2 of the source, but we hold edition 1, which says the matter was not yet settled.
+- **Claims 28 and 40:** The source files are incomplete and stop before the relevant passage.
+
+The report has not yet been corrected. Our next steps are:
+
+1. Correct the eight contradicted claims.
+2. Ask the archive administrator for access to the two blocked sources.
+3. Obtain the missing sources, edition 2 for claims 11 and 32, and complete copies for claims 28 and 40.
+4. Check the eight unverified claims when those sources arrive, and remove any that cannot be supported.
+
+We recommend holding publication until these steps are complete. We will let you know when the revised report is ready.
+
+Kind regards,
+
+[Your name]
+Editorial team

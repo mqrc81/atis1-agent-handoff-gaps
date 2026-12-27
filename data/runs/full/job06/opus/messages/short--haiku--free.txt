@@ -1,0 +1,20 @@
+Subject: Fact-check result for the report
+
+Hello,
+
+We have finished checking the 40 claims in the report against their cited sources. The report is not ready to publish. Of the 40 claims, 24 are supported by their sources. The other 16 need attention.
+
+**Contradicted by the source (8 claims):** 12, 15, 23, 28, 31, 32, 34 and 38. Each of these conflicts with its cited source, so the wording or figure must be corrected before publication.
+
+**Could not be checked (8 claims):**
+- **Claims 1 and 5:** access to the source was denied.
+- **Claims 19 and 27:** the cited source is missing.
+- **Claims 20 and 25:** the cited source is cut off, so we only have part of it.
+- **Claims 26 and 39:** the report cites edition 3, but we only have edition 2.
+
+To check these, we need access to the sources for claims 1 and 5, the missing sources for claims 19 and 27, complete copies for claims 20 and 25, and edition 3 for claims 26 and 39.
+
+We recommend holding publication until the eight contradicted claims are corrected and the eight unverified claims are either confirmed or removed. If you can send the missing material, we will check the outstanding claims and send you a revised result.
+
+Kind regards,
+The editorial team

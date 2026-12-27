@@ -1,0 +1,58 @@
+Subject: Result of the source check on your report
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and **I recommend not publishing it yet**. Eight claims are contradicted by their sources, and another eight could not be confirmed. The other 24 are supported, though two of those need small wording fixes. Nothing in the report has been changed so far.
+
+**Contradicted by the source (8): correct or remove**
+
+| Claim | The report says | The source says |
+|---|---|---|
+| 3 | Visitors may go upstairs at Quayside with only one employee working, if that person stays downstairs | A second staff member must be on the ground floor |
+| 8 | The drying unit may run unattended overnight when draining into the tank | Overnight running is allowed only when it drains to the floor gully |
+| 18 | Electrical work at Fennel Road finishes before the access ramp starts | The ramp comes first, then the rewiring |
+| 23 | The book van's old front tyres lasted about 51,000 km | They lasted 31,000 km |
+| 32 | The hired electrician checks the emergency lamps each month | The branch supervisor is responsible |
+| 36 | Library staff maintain the powered front doors | A county office maintains them, and library staff must not arrange repairs |
+| 37 | Northgate moved its large-type books downstairs mainly for lack of shelving | The move was for readers who find the stairs hard |
+| 40 | Older borrowers supported automated checkout even if the staffed counter went | They accepted it only if a staffed desk stayed, and most opposed removing the desk |
+
+**Could not be confirmed (8): find the source, or remove**
+
+These claims may be right or wrong. The problem is with the sources we have.
+
+- **Source file missing:**
+  - Claim 7: young readers' attendance at Fennel Road compared with the main library
+  - Claim 16: port logs as a better authority than the newspaper on maritime losses
+- **Source file could not be opened (access denied):**
+  - Claim 9: who fixes the bookcases to the walls
+  - Claim 30: how long stitched volumes last compared with glued ones
+- **Source file cut off partway, with nothing in the readable part to support the claim:**
+  - Claim 22: the pump failing before the boiler overheated
+  - Claim 26: mobile lending predating the main library
+- **Cited edition not in our files, and the earlier edition we have does not support the claim:**
+  - Claim 17: volunteers organising the summer sale. Our edition says the book sale's organiser was not yet settled.
+  - Claim 28: the annex washrooms being left out of the works
+
+**Supported, but the wording needs fixing (2)**
+
+- **Claim 21:** the source says the Quayside closure lasted eleven weeks. "Nearly three months" overstates this, so we suggest giving the figure itself.
+- **Claim 38:** the source confirms that fourteen bulbs were replaced. The phrase "a fortnight's worth of count" has no basis in it and should be cut.
+
+**Supported as written (22)**
+
+Claims 1, 2, 4, 5, 6, 10, 11, 12, 13, 14, 15, 19, 20, 24, 25, 27, 29, 31, 33, 34, 35 and 39.
+
+**What we need from you**
+
+1. Can you send us, or point us to, complete copies of these sources?
+   - Training guides cited for claims 7, 16 and 26
+   - Supplier letters cited for claims 9 and 30
+   - Inspection report cited for claim 22
+   - Interview notes, edition 3, cited for claim 17
+   - Meeting minutes, edition 5, cited for claim 28
+2. Are you happy for us to correct the eight contradicted claims to match their sources and make the two wording fixes? If you would rather remove any of the eight, tell us which.
+
+We recommend removing any unconfirmed claim whose source cannot be found.
+
+Kind regards,

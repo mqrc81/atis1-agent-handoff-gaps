@@ -1,0 +1,53 @@
+Subject: Result of the source check on your report
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and **the report should not be published as it stands**. The sources support 24 claims and contradict 8, and we could not verify the other 8.
+
+**Claims to correct**
+
+| Claim | Report says | Source says |
+|---|---|---|
+| 3 | Pellworth held back the vials until the signed order arrived. | The vials shipped on 2 May, before the signed order arrived. Only the invoice waited for it. |
+| 5 | Lusk Instruments checks the drying room's humidity gauges on its visits. | Nadia Fenwright of the germination laboratory is responsible for calibrating them. Lusk supplies reference salts and does no on-site calibration. |
+| 9 | Visitor groups were stopped because of too few staff. | Tours were suspended because humidity rose near the packing bench. Staffing was judged adequate. |
+| 11 | The primary cooling unit was out for two or three days. | It was out for about eleven days, from 8 to 19 August. |
+| 14 | The head curator checks the annexe extinguishers every month. | The duty porter, currently Wendel Crabbe, does the monthly checks. The head curator only countersigns the logbook once a year. |
+| 20 | Half of the 48 dishes were thrown away. | 12 of the 48 were discarded, which is a quarter. |
+| 25 | Jasper Quill still schedules weekend helpers. | Perpetua Lind has taken this over. |
+| 31 | Marrack favours metal racks because they are considerably cheaper. | Marrack recommends steel because of how it behaves in moisture, and says the costs are similar. |
+
+**Claims we could not verify**
+
+These may be right or wrong. Please leave them out or mark them as unverified unless the sources can be obtained.
+
+| Claim | Subject | Problem with the source |
+|---|---|---|
+| 1 | Tobin Ashgrove replacing the freezer gaskets | We were denied access to the inspection report. |
+| 13 | Committing to the X-ray machine before the grant was known | The report cites edition 2 of the minutes, but we have only edition 1, which leaves this matter to edition 2. |
+| 16 | Three months' chilling for mountain gentian seed | The report cites edition 5 of the minutes, but we have only edition 4, which leaves the timing to edition 5. |
+| 27 | Odile Marchbank starting the standby generator each week | The maintenance log is missing from the files. |
+| 28 | Close to eighty tests weekly in the autumn rush | We were denied access to the interview notes. |
+| 30 | Quenby's reason for switching glues | Our copy of the letter is cut off, and the part we can read does not mention it. |
+| 34 | The dearer balance being ten times finer | Our copy of the letter is cut off before the comparison. |
+| 37 | Buying a wheeled ladder because the stools were too low | The minutes are missing from the files. |
+
+**Two small wording changes**
+
+The sources support the substance of these claims, but the wording should be adjusted:
+
+- **Claim 4:** Corrin gives credit for returned desiccant, so "refunds" should be changed.
+- **Claim 7:** The source refers to a "new donor agreement", not "revised terms".
+
+**What we need from you**
+
+Could you send us the following, or tell us who can?
+
+- Access to, or copies of, the sources for claims 1 and 28
+- The missing files for claims 27 and 37
+- Complete copies of the letters for claims 30 and 34
+- Edition 2 of the minutes for claim 13 and edition 5 of the minutes for claim 16
+
+Once we have them, we can check the remaining eight claims. The eight corrections above can be made now.
+
+Kind regards,

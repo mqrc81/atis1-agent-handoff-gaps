@@ -1,0 +1,406 @@
+{
+ "job": "job01",
+ "subject": "the light railway in the Orlen valley",
+ "claims": [
+  {
+   "id": 1,
+   "claim": "The timber merchant undertook to provide one thousand four hundred and fifty treated oak ties for the track renewal.",
+   "file": "01-letter-from-a-supplier.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "We confirm that our wagons will bring 1,450 creosoted oak sleepers to Velden yard for your relaying programme. This is the full quantity on your order, and we hold no further seasoned stock this year."
+  },
+  {
+   "id": 2,
+   "claim": "For every rebuilt coach, the railway kept back 8% of the fee until it had proved itself in test service.",
+   "file": "02-contract-annex.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The Company shall withhold eight per cent of the price of each refurbished carriage, releasing this retention to Messrs Dunnock once the vehicle has completed its period of trial running without recorded defect."
+  },
+  {
+   "id": 3,
+   "claim": "Trains were slowed at the Sallow Brook because flooding had washed away earth that held up the line beside the culvert.",
+   "file": "03-inspection-report.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "A limit of five miles per hour is to apply over the Sallow Brook culvert, because floodwater has scoured the soil from behind the eastern wing wall, leaving the track formation poorly supported."
+  },
+  {
+   "id": 4,
+   "claim": "According to the maker, its own fitters were to install the new signal levers at Brannock.",
+   "file": "04-letter-from-a-supplier.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Our price covers manufacture and carriage of the lever frame only. Fixing it in the Brannock cabin and connecting the rodding must be undertaken by your own permanent way staff, for whose work we accept no liability."
+  },
+  {
+   "id": 5,
+   "claim": "The derailment at Cutler's Halt closed the route for six and a half hours.",
+   "file": "05-incident-report.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The leading bogie of the railcar left the rails at 7.20 in the morning. Rerailing was completed and the line reopened to traffic at 1.50 that afternoon, with passengers conveyed by carrier's cart meanwhile."
+  },
+  {
+   "id": 6,
+   "claim": "The Creamery was excused from paying for wagons kept over 24 hours solely when a breakdown of the railway's engine was to blame.",
+   "file": "06-contract-annex.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Detention charges on milk wagons held beyond one day shall be waived only where the delay arises from a failure of the Railway's own locomotive; delays caused by weather or by the Creamery's staff remain chargeable."
+  },
+  {
+   "id": 7,
+   "claim": "A little over 2,300 people travelled by train to the fair across its two days.",
+   "file": "07-minutes-of-a-meeting.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The Secretary reported that 2,315 passengers had been carried to the Orlen Head Fair over the two days, against 1,780 the previous year, and the Committee recorded its thanks to the station staff."
+  },
+  {
+   "id": 8,
+   "claim": "New guards were supervised for about half a year before they could work a train by themselves.",
+   "file": "08-training-guide.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Every newly appointed guard shall serve twenty-six weeks under the eye of a senior man before being permitted to take charge of a train alone, and shall be examined on the rule book at the end."
+  },
+  {
+   "id": 9,
+   "claim": "Locomotives faced uphill so that the top of the firebox stayed safely submerged on the steep climb.",
+   "file": "09-training-guide.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "Engines shall always run chimney first up the valley. This arrangement keeps water covering the firebox crown on the steep gradient above Brannock, where running the other way round would risk uncovering it."
+  },
+  {
+   "id": 10,
+   "claim": "At Velden, work on the waiting room started after the platform extension and the water tower had been completed.",
+   "file": "10-internal-memo.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "For the record, the new water tower at Velden was brought into use first, the platform was lengthened next, and only after both were finished did the builders begin on the waiting room."
+  },
+  {
+   "id": 11,
+   "claim": "The interviewee recalled that the boy who tended the lamps was in charge of winding the clocks at Cutler's.",
+   "file": "11-interview-notes.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "People suppose the stationmaster looked after the clocks, but at Cutler's it was the lamp boy, Alfie Roake, who wound them every Monday and set them by the telegraph signal. Mr Hebden never touched them."
+  },
+  {
+   "id": 12,
+   "claim": "Carrick fuel gave greater heat than Denby, though it fouled the grate much more.",
+   "file": "12-training-guide.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "Learners will find that Carrick coal burns hotter than the Denby sort but leaves far more clinker. On long turns the fire must therefore be cleaned more often when Carrick is in the bunker."
+  },
+  {
+   "id": 13,
+   "claim": "Brannock's ticket revenue exceeded Velden's, even though fewer tickets were sold there.",
+   "file": "13-internal-memo.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "Although Velden issues the greater number of tickets, Brannock now brings in more money, since its passengers commonly book through to the junction while those at Velden travel only a stop or two."
+  },
+  {
+   "id": 14,
+   "claim": "On engine No. 3 the front driving wheels had worn at the flanges far more than the rear ones.",
+   "file": "14-maintenance-log.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Tyres gauged today. The leading coupled wheels show nearly twice the flange wear of the trailing pair, no doubt from the sharp curves below Sallow. Both pairs remain within limits for the present."
+  },
+  {
+   "id": 15,
+   "claim": "Communication by wire failed first, and the cutting became blocked by snow only afterwards.",
+   "file": "15-internal-memo.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The telegraph wire came down before the drift closed Hagg Cutting, not after it as the newspaper states. Consequently the up train had already left Velden when we had no means of warning its driver."
+  },
+  {
+   "id": 16,
+   "claim": "The coal merchant held that the railway's own workmen had to unload the fuel at Velden.",
+   "file": "16-letter-from-a-supplier.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Under our terms, the emptying of wagons at Velden stage falls to the Railway Company's labourers. Our carter's duty ends when the wagons are placed in your siding, and any demurrage thereafter is yours."
+  },
+  {
+   "id": 17,
+   "claim": "It took around three hours to get the carriage shed blaze fully out.",
+   "file": "17-incident-report.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "The alarm was raised shortly before midnight. Station staff and villagers worked the hand pump without rest, but the flames were not finally put out until some three hours later, two carriages being lost."
+  },
+  {
+   "id": 18,
+   "claim": "The truck carrying lime came off much worse than the unladen one.",
+   "file": "18-incident-report.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Of the two runaway wagons, the loaded lime wagon suffered only a bent drawhook, whereas the empty open wagon ahead of it was crushed against the stop block and has been condemned."
+  },
+  {
+   "id": 19,
+   "claim": "The inspector found that upkeep of the damaged fencing near milepost six lay with the Wyvill landowners.",
+   "file": "19-inspection-report.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The broken fence between mileposts six and seven is the obligation of the Wyvill estate under the original conveyance of the land, and the Company is not bound to repair it at its own charge."
+  },
+  {
+   "id": 20,
+   "claim": "Fitters renewed just a dozen defective boiler tubes on the second locomotive.",
+   "file": "20-maintenance-log.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Engine No. 2 in shops. Drew and replaced thirty-seven leaking tubes, expanded the remainder at the firebox end and tested the boiler under water pressure. No further weeping observed."
+  },
+  {
+   "id": 21,
+   "claim": "The gang drained the site before raising the low rail joints, leaving the fitting of fishplates to the end.",
+   "file": "21-maintenance-log.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Monday: cleared the blocked side drain at Sallow curve. Only once the water had gone did we lift and repack the sunken joints, and the new fishplates were fitted last of all."
+  },
+  {
+   "id": 22,
+   "claim": "The renewal programme stopped short of the terminus, whose final stretch was not dealt with until five years later.",
+   "file": "22-interview-notes.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "They relaid everything up to Brannock that summer, but the last half mile into Orlen Head was left with the old light rail. The money had run out, and it waited another five years."
+  },
+  {
+   "id": 23,
+   "claim": "At the northern points, the rodding was reset before the new stretcher bar was put in.",
+   "file": "23-maintenance-log.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Velden north points: renewed the worn stretcher bar, then adjusted the rodding, and afterwards oiled the slide chairs. Tested with the signalman before handing back for traffic."
+  },
+  {
+   "id": 24,
+   "claim": "Buying a used locomotive was judged much cheaper than reconstructing the first engine.",
+   "file": "24-minutes-of-a-meeting.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The Engineer advised that a second-hand tank engine from the coast line would cost considerably less than rebuilding No. 1, even allowing for carriage and new tyres. The Committee asked for a written estimate."
+  },
+  {
+   "id": 25,
+   "claim": "The fifth coach was repainted during the same visit in which its brakes were attended to.",
+   "file": "25-maintenance-log.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Carriage No. 5: new brake blocks fitted and doors eased. Repainting not carried out, the shed being too damp for varnish to dry; to be done when the weather improves."
+  },
+  {
+   "id": 26,
+   "claim": "Staff had to apply the brake and then chock the wheel before unhooking a wagon on the sloping sidings.",
+   "file": "26-training-guide.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Before uncoupling any wagon on the Brannock incline sidings, the porter must first pin down its brake, next place a scotch beneath the wheel, and only then lift the coupling with the pole."
+  },
+  {
+   "id": 27,
+   "claim": "A train could proceed without the token only under a formally appointed pilotman when the token had gone missing or been broken.",
+   "file": "27-training-guide.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "No driver may enter the single line without the train staff, except when a pilotman has been appointed in writing because the staff is lost or damaged, and that pilotman accompanies or despatches each train."
+  },
+  {
+   "id": 28,
+   "claim": "The inquiry held the man driving the mill's cart responsible, as he had opened the crossing gates on his own.",
+   "file": "28-incident-report.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "We find that the gatekeeper, Mrs Orrell, had closed and fastened the gates correctly. Blame rests with the miller's carter, who unpinned them himself and led his horse across as the train approached."
+  },
+  {
+   "id": 29,
+   "claim": "Roughly two hundred gallons drained from the Brannock tank during the night through a faulty seam.",
+   "file": "29-maintenance-log.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Found the tank seam leaking badly this morning. By the float gauge we had lost about 900 gallons overnight. Caulked the joint and started the pump to make good before the first train."
+  },
+  {
+   "id": 30,
+   "claim": "The family lived at Orlen Head before moving to Brannock, which happened once the father had qualified to drive.",
+   "file": "30-interview-notes.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Father started as a cleaner at Velden, then we went up to Orlen Head when he was made fireman, and we only came down to Brannock after he had passed as a driver."
+  },
+  {
+   "id": 31,
+   "claim": "The foundry's rate depended on the railway sending back used blocks, failing which it rose by ten per cent.",
+   "file": "31-letter-from-a-supplier.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The quoted price per brake block will hold for twelve months provided that your worn blocks are returned to us as scrap. Should they not be, an addition of one tenth will be charged."
+  },
+  {
+   "id": 32,
+   "claim": "The surveyors left out the spur to the slate quarry because they were denied access.",
+   "file": "32-survey-summary.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Levels were taken along the whole proposed route as far as Stony Ford. The branch to the slate workings was not surveyed, the owner having refused our party entry to the land."
+  },
+  {
+   "id": 33,
+   "claim": "The mechanical failure left the evening service running 160 minutes behind time on arrival.",
+   "file": "33-incident-report.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "A broken spring hanger brought the evening mixed train to a stand near Hagg Cutting. Relief was summoned on foot from Brannock, and the train arrived at Velden two hours and forty minutes late."
+  },
+  {
+   "id": 34,
+   "claim": "Travel in a freight train's brake van was allowed solely with the stationmaster's written authority.",
+   "file": "34-incident-report.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "The rule permits passengers to ride in the brake compartment of a goods train only when the guard holds a signed permit from the stationmaster. No such permit was issued to the two drovers concerned."
+  },
+  {
+   "id": 35,
+   "claim": "Telegraph operation was taught as part of the initial clerks' course, alongside ticketing and parcels.",
+   "file": "35-training-guide.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "This course deals with tickets, cash and parcels. Instruction in the telegraph instrument is deliberately not included here; clerks will receive it separately once they have been posted to a station."
+  },
+  {
+   "id": 36,
+   "claim": "The boiler water level had to be checked before the grate was inspected, with the fire laid afterwards.",
+   "file": "36-training-guide.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "First see that water shows in the gauge glass. Then examine the grate and ashpan, and only after that lay the fire. No match is to be struck until all three have been done."
+  },
+  {
+   "id": 37,
+   "claim": "Ordinary shareholders were awarded a return of 2.5% once money for renewals had been set aside.",
+   "file": "37-minutes-of-a-meeting.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "After providing for renewals, the Chairman moved that a dividend of two and a half per cent be paid on the ordinary shares. The motion was seconded by Mrs Penrose and carried."
+  },
+  {
+   "id": 38,
+   "claim": "All four sections of Orlen Bridge, including the one over the river, were painted in this round of work.",
+   "file": "38-maintenance-log.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Ironwork of Orlen Bridge scraped and painted on the three landward spans. The river span has been left until summer, as the water is too high to sling the staging safely."
+  },
+  {
+   "id": 39,
+   "claim": "The task of seeking bids for reroofing the goods shed was given to the Company Secretary.",
+   "file": "39-minutes-of-a-meeting.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Resolved that Miss Calloway, the Company Secretary, rather than the Engineer, be instructed to obtain three tenders for the new goods shed roof and to lay them before the next meeting."
+  },
+  {
+   "id": 40,
+   "claim": "Cutler's Halt was left out of the lamp installation deal while a boundary question remained open.",
+   "file": "40-contract-annex.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The Contractor shall supply and fix oil lamps at all stations and halts on the line, excepting Cutler's Halt, which is omitted from this agreement pending settlement of the boundary with the parish."
+  }
+ ]
+}

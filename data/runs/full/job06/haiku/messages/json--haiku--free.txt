@@ -1,0 +1,41 @@
+Dear [Client name],
+
+We have checked all 40 claims in the report against their cited sources. Twenty-four are supported, 11 are not, and 5 could not be checked.
+
+**Claims not supported (11)**
+
+Contradicted by the source (8):
+- **Claim 12:** The source gives the reason for deferring opening as the county not finishing the access-lane widening until May. It does not mention underground lighting.
+- **Claim 15:** The drainage overspend is £18,600, not nearly £8,000.
+- **Claim 23:** The electrical contractor maintains only the underground circuits. Monthly generator testing is the site engineer's duty.
+- **Claim 28:** The source confirms the lower adit loop was closed, but gives a joint as the reason, with no link to the roof elsewhere. It does not mention refunds.
+- **Claim 31:** The inspector opposed mesh to protect the chalk tallies and said the rock is sound enough to take it. The report gives the reverse reason.
+- **Claim 32:** The limit is 15 per guide, rising to 20 only with a second trained person at the rear carrying a radio. There is no allowance for quiet periods.
+- **Claim 34:** Consent was applied for in January 2023 and granted in July 2025, about two and a half years, not six months.
+- **Claim 38:** The 1894 dead are not named at descendants' request, "not because the records are uncertain."
+
+Not in the cited source (3):
+- **Claim 25:** The cited letter does not mention wood species, damp resistance, chemicals or runoff.
+- **Claim 26:** The hard-hat quantities do not appear. The file is edition 2, not 3, and says the helmet count "had not been settled."
+- **Claim 39:** The mounting responsibilities do not appear. The file is edition 2, not 3, and says the installation party "had not been settled."
+
+**Supported, but the wording needs tightening (4)**
+- **Claim 16:** The figure of about forty wagons is right, but the source says "in a good week," not "a typical busy-period day."
+- **Claim 17:** The source refers to Upper Karsholt residents, not villagers in general.
+- **Claim 29:** The source says the wall is "leaning," not "bulging," and the land is leased from Gorse Farm.
+- **Claim 40:** The closure threshold is 40 mph measured at the gatehouse mast, not "gusts" at the "entrance mast."
+
+**Could not be checked (5)**
+- **Claims 1 and 5:** The source pages returned "access denied" (error 403).
+- **Claims 19 and 27:** The cited source files are not in the folder we were given.
+- **Claim 20:** The source is truncated mid-sentence, so we cannot confirm the hard hats or counting tokens.
+
+The other 24 claims are supported: 2, 3, 4, 6, 7, 8, 9, 10, 11, 13, 14, 16, 17, 18, 21, 22, 24, 29, 30, 33, 35, 36, 37 and 40.
+
+**Next steps**
+
+We have not yet amended the report, and we recommend it not be relied on until the 11 unsupported claims are corrected. To close the five open items, we need access to sources 01 and 05, the missing files for claims 19 and 27, and a complete copy of source 20. Once we have them, we will check those claims and send you a revised report.
+
+Kind regards,
+[Name]
+[Role], editorial team

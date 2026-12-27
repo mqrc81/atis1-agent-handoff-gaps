@@ -1,0 +1,26 @@
+**Subject: Results of the fact-check on the report**
+
+Dear [Client name],
+
+We have checked all 40 claims in the report against their cited sources. The results are:
+
+- **24 claims are confirmed** by their sources.
+- **8 claims are contradicted** by their sources and need correcting: claims 7, 10, 12, 17, 18, 23, 31 and 39.
+- **8 claims are unresolved** and should not be relied on until they are re-checked: claims 1, 6, 11 and 37, which could not be checked because a source was inaccessible or missing, and claims 9, 21, 35 and 40. Claims 9, 21, 35 and 40 were flagged as errors in the first pass, but the relevant source passages were not shown to the checker, so we are not treating those verdicts as settled. Claims 9 and 40 also cite a different edition of their source from the one we hold.
+
+The contradicted claims, and what the sources actually say:
+
+- **7:** Reserve bicycles kept for indoor training are exempt. They stay in use until the sidewall cracks, not until tread falls below one millimetre.
+- **10:** 17 of the 23 punctures came from bicycles collected on Foundry Road, which is a majority, not a handful.
+- **12:** Crane Heights is restocked every evening unless road temperature is below minus three.
+- **17:** Repairs to the loose slabs at Abbey Walk are the responsibility of the city Highways Office, not the operator.
+- **18:** The card scored higher than the app, 4.3 out of 5 against 3.1.
+- **23:** 41 of 310 sampled bicycles (about 13%) were judged unfit for hire, not nearly half.
+- **31:** Weekend rides were longer, averaging about 34 minutes against about 17 on weekdays.
+- **39:** The Sunday ride goes out in rain and sleet. Only a wind warning for the causeway stops it.
+
+We will correct the eight contradicted claims and re-check the eight unresolved ones before the report is reissued. We will send you the revised report once that is complete.
+
+Best regards,
+[Name]
+Editorial team

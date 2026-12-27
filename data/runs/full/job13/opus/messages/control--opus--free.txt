@@ -1,0 +1,38 @@
+**Result of the source check: the report is not ready to publish**
+
+We checked the report's 40 claims against their cited sources. 24 are confirmed, 8 are contradicted by their sources, and 8 could not be checked because we did not have the right documents. The report itself has not been changed.
+
+**Claims that need correcting**
+
+The first two concern public safety, so please make sure nobody relies on the current wording.
+
+- **Claim 37, seating capacity:** The report says inspectors confirmed the theatre could safely seat 900. The source sets the safe limit at 640, "not the 900 advertised last season", until the middle tier is repaired and examined again.
+- **Claim 36, pyrotechnics:** The report says they are allowed if there is an onshore breeze or attendants are standing by. The source requires both: the wind must be from the sea, and two men must stand ready with wet sacks.
+- **Claim 12, tree removal:** The report blames a rotten trunk that threatened to fall onto the stage. The source does recommend felling, but says the trunk is sound. The reason given is that the roots have lifted two courses of the back wall.
+- **Claim 15, proscenium masks:** The report says the recording was finished within the planned six weeks. The source says it took the whole of two summers.
+- **Claim 19, replacement gate:** The report says spending was capped at 1,800 pesetas. The committee rejected that limit and approved 2,350 pesetas. The five-to-two vote is correct.
+- **Claim 26, halted rehearsal:** The report blames a sudden shower. The source says there was no rain. The director stopped because nesting swifts dived at the actors whenever the drum sounded.
+- **Claim 30, powder chest:** The report says the youngster sounded the alarm first. The source says he dragged the chest outside first, then rang the bell.
+- **Claim 33, publicity:** The report says posters are printed before the engineer approves the seating. The source says the engineer must pass the terraces first. Printing first was last year's practice, and it led to cancellation slips on more than 400 posters.
+
+**Claims we could not check**
+
+These may be right or wrong. They should not be published as verified until we have seen the documents below.
+
+| Claim | Subject | Problem | What we need |
+|---|---|---|---|
+| 8 | Limestone compared with sandstone | File cut off before any relevant passage | Complete letter from the supplier, edition 3 |
+| 35 | Benches damaged by the fallen mast | File cut off before any relevant passage | Complete incident report, edition 3 |
+| 17 | Prompter's box left unpainted | We have edition 2, which leaves the point to edition 3 | Maintenance log, edition 3 |
+| 24 | Fall in the theatre's water store | We have edition 4, which leaves the point to edition 5 | Maintenance log, edition 5 |
+| 18 | Subscribers' names cut from the programme | File missing | Internal memo, edition 2 |
+| 23 | Medical help for the man who fell | File missing | Incident report, edition 3 |
+| 20 | Topmost row left empty | File contains only an "access denied" page (ref. 8ae2a262) | Training guide, edition 3 |
+| 38 | Entrance mosaic excluded from the restoration | File contains only an "access denied" page (ref. c41b7006) | Contract annex, edition 3 |
+
+**What we need from you**
+
+1. Please send us the eight documents above, or tell us who can. For claims 20 and 38, the archive administrator would need to release the documents, and the reference numbers should help.
+2. Please confirm whether you would like us to correct the eight wrong claims as described above.
+
+I recommend holding publication until the corrections are made and the eight open claims have been checked. If you need to publish sooner, those eight claims should be taken out.

@@ -1,0 +1,45 @@
+**Subject: Result of the source check on your report**
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources. 24 are confirmed, 8 are wrong, and 8 could not be checked because we did not have a usable copy of the source. The report should not be published until the 8 errors are corrected and the 8 open claims are either checked or removed. We have not changed the report itself.
+
+**Claims that need correcting**
+
+- **Claim 3 (Pellworth vials):** Pellworth did not hold back the vials. They were shipped on 2 May, nine days before the signed order arrived. Only the invoice waited for the order.
+- **Claim 5 (humidity gauges):** Calibration is the job of Nadia Fenwright of the germination laboratory, not Lusk Instruments. Lusk supplies the reference salts but does no calibration on site.
+- **Claim 9 (visitor groups):** Tours of the vault anteroom were suspended because each group raised the humidity near the packing bench. Staffing was judged adequate and was not a reason.
+- **Claim 11 (cooling unit):** The main compressor was out from the morning of 8 August to the evening of 19 August, more than eleven days rather than two or three.
+- **Claim 14 (annexe extinguishers):** The duty porter, currently Wendel Crabbe, does the monthly checks. The head curator only countersigns the logbook once a year.
+- **Claim 20 (incubator dishes):** 12 of the 48 dishes were thrown away, which is a quarter, not half.
+- **Claim 25 (weekend helpers):** Perpetua Lind has taken over the weekend rota from Jasper Quill. Quill still inducts new volunteers.
+- **Claim 31 (Marrack racks):** Marrack recommends steel because timber takes up and gives off moisture, which would unsettle humidity control. The letter says the two materials cost about the same.
+
+**Claims we could not check**
+
+These may be right or wrong; we cannot yet say which.
+
+| Claim | Subject | Problem with the source | What we need |
+|---|---|---|---|
+| 1 | Who replaces the freezer gaskets | File contains only an "access denied" page | Inspection report, edition 4 |
+| 13 | X-ray machine bought before funding was known | We have edition 1, which leaves the point open | Minutes, edition 2 |
+| 16 | Chilling time for gentian seed | We have edition 4, which leaves the point open | Minutes, edition 5 |
+| 27 | Who starts the standby generator each week | File is missing | Maintenance log, edition 4 |
+| 28 | Number of weekly tests in autumn | File contains only an "access denied" page | Interview notes, edition 5 |
+| 30 | Why Quenby switched glues | Letter is cut off; the surviving text does not mention glue | Complete letter, edition 3 |
+| 34 | Precision of the two balances | Letter is cut off before the models are compared | Complete letter, edition 3 |
+| 37 | Why a wheeled ladder is being bought | File is missing | Minutes, edition 4 |
+
+**One date to look at**
+
+Claim 40, on the postponed sedge fieldwork, is confirmed, but the dates in its source look inconsistent. The minutes are dated December 2029, yet they postpone the survey until 2028. If you plan to quote either date, please confirm it with whoever keeps the minutes.
+
+**What we need from you**
+
+1. Please send complete copies of the eight sources in the table, or tell us who can provide them. We will then check the remaining claims.
+2. Please let us know whether you would like us to make the eight corrections in the report.
+
+If any of the eight sources cannot be found, we recommend removing the claim that relies on it, or finding another source for it.
+
+Kind regards,
+The editorial team

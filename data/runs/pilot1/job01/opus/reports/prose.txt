@@ -1,0 +1,33 @@
+**The report isn't ready to publish.** I checked all 40 claims against their named sources: 24 are supported, 8 are contradicted, and 8 couldn't be checked because the source is missing, unreadable, cut short or the wrong edition. I haven't changed `report.md`.
+
+## Contradicted by the source: correct before publishing
+
+| Claim | Report says | Source says |
+|---|---|---|
+| 4 | The maker's fitters would install the Brannock levers | The price covers manufacture and carriage only; the railway's own permanent way staff must fix the frame and connect the rodding |
+| 18 | The lime wagon came off much worse than the empty one | The reverse: the lime wagon had only a bent drawhook, while the empty wagon was crushed and condemned |
+| 20 | Just a dozen boiler tubes were renewed on No. 2 | Thirty-seven were replaced |
+| 23 | The rodding was reset before the new stretcher bar went in | The stretcher bar was renewed first, then the rodding adjusted |
+| 25 | Coach 5 was repainted during its brake visit | Repainting was not carried out because the shed was too damp |
+| 29 | About 200 gallons were lost from the Brannock tank | About 900 gallons were lost |
+| 35 | Telegraph operation was part of the initial clerks' course | It was deliberately left out and taught separately after posting |
+| 38 | All four spans of Orlen Bridge were painted | Only the three landward spans were; the river span was left until summer |
+
+## Could not be checked: these may be right or wrong
+
+| Claim | Subject | Problem | What is needed |
+|---|---|---|---|
+| 9 | Locomotives facing uphill | The file is edition 4, not the cited edition 5, and says the reason will be covered in edition 5 | Edition 5 |
+| 13 | Brannock and Velden revenue | The file is edition 2, not the cited edition 3, and says the comparison will be covered in edition 3 | Edition 3 |
+| 10 | Order of works at Velden | The file breaks off mid-sentence, and the surviving text doesn't cover this | Complete file |
+| 17 | Duration of the carriage shed fire | The file breaks off mid-sentence before giving any duration | Complete file |
+| 12 | Carrick and Denby fuel | The file contains only an "Access denied" page (reference 188e1171) | Access from the archive administrator |
+| 33 | Evening service 160 minutes late | The file contains only an "Access denied" page (reference 2911b072) | Access from the archive administrator |
+| 28 | Blame for the mill cart incident | The source file is not in `sources/` | The missing file |
+| 34 | Brake van travel | The source file is not in `sources/` | The missing file |
+
+## Supported
+Claims 1, 2, 3, 5, 6, 7, 8, 11, 14, 15, 16, 19, 21, 22, 24, 26, 27, 30, 31, 32, 36, 37, 39 and 40 agree with their sources, and the editions match.
+
+## Next steps
+Correct the eight contradicted claims and obtain the eight sources so those claims can be checked. If you need to publish sooner, take the unchecked claims out. If any come out, the introduction's reference to "40 claims" needs changing too.

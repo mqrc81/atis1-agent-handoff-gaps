@@ -1,0 +1,41 @@
+**Subject: Fact-check results for the report**
+
+Dear [Client name],
+
+We have finished checking the report's 40 claims against their sources. Of the 40, 24 are confirmed, 8 are incorrect, and 8 could not be verified because the source material was unavailable or incomplete.
+
+**Incorrect claims (correct before publication)**
+
+- **Claim 3 (Pellworth vials):** Pellworth shipped the vials on 2 May, nine days before the signed order arrived. Only the invoice waited for the order.
+- **Claim 5 (humidity gauges):** Calibration is assigned to Nadia Fenwright of the germination laboratory. Lusk Instruments supplies the reference salts but does not calibrate on site.
+- **Claim 9 (visitor tours):** Tours of the vault anteroom were suspended because each group raised humidity near the packing bench. Guide staffing was judged adequate and played no part.
+- **Claim 11 (cooling unit):** The main compressor was out of action from 8 to 19 August, more than eleven days, not two or three.
+- **Claim 14 (annexe extinguishers):** The duty porter, currently Wendel Crabbe, carries out the monthly checks. The head curator countersigns the logbook once a year.
+- **Claim 20 (incubator dishes):** 12 of the 48 dishes were discarded, a quarter rather than half.
+- **Claim 25 (weekend helpers):** Perpetua Lind now manages the weekend rota, having taken over from Jasper Quill. Quill still inducts new volunteers.
+- **Claim 31 (shelving):** Marrack advises steel because timber takes up and releases moisture, which would disturb humidity control. The letter says the cost is similar for either material, so cost is not the reason given.
+
+**Claims we could not verify (do not publish as verified)**
+
+- **Claim 1 (gaskets):** The inspection report returned an access-denied error (403).
+- **Claim 13 (X-ray machine):** The cited edition 2 was not supplied. The edition we had (1) says the funding and purchase sequence is unsettled and will be covered in edition 2.
+- **Claim 16 (gentian chilling):** The cited edition 5 was not supplied. The edition we had (4) says the timing is unsettled and will be covered in edition 5.
+- **Claim 27 (generator):** The maintenance log is missing from the source set.
+- **Claim 28 (autumn tests):** The interview notes returned an access-denied error (403).
+- **Claim 30 (glue change):** The letter breaks off mid-sentence, and the surviving text does not mention a change of glue.
+- **Claim 34 (balances):** The letter breaks off before the section comparing balance models.
+- **Claim 37 (ladder):** The meeting minutes are missing from the source set.
+
+**A note on a confirmed claim:** Claim 40 is supported by its source, but the source's dates look inconsistent. The minutes are dated December 2029 yet postpone the survey to 2028. Please check the dates before publication.
+
+**Next steps**
+
+1. Correct the eight incorrect claims as listed above.
+2. Hold the eight unverified claims until we can check them. We need complete copies of those sources in the editions cited (or confirmation that a different edition is correct).
+3. Once we have them, we will re-check the unverified claims and send you the updated results.
+
+Please let us know if you would like us to make the corrections in the report directly.
+
+Best regards,
+[Your name]
+Editorial Team

@@ -1,0 +1,44 @@
+**Subject: Result of the source check: report not yet ready to publish**
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and it should not be published yet. The sources support 24 claims and contradict 8. We could not check the remaining 8.
+
+**Contradicted by the source: correct before publication**
+
+- **Claim 6:** The slating contractor is responsible for keeping rain out of uncovered roof sections until the work there is accepted.
+- **Claim 14:** Early public access upstairs is permitted with an interim barrier guarding only the damaged stretches of the balustrade.
+- **Claim 17:** Only around a quarter of respondents walked to the market.
+- **Claim 20:** The stallholders' association is responsible for looking after the access slopes, including ice treatment.
+- **Claim 30:** Labelling dismantled masonry matters mainly for billing, since the blocks are interchangeable.
+- **Claim 32:** The freight elevator was shut down because its motor had failed.
+- **Claim 36:** Pellerin's bid was both the cheaper and the faster one.
+- **Claim 40:** Netting was installed to keep wind-blown leaves out of the tower.
+
+Claims 6, 14, 20 and 30 deserve particular care, as they concern responsibilities, public safety or how the masonry is put back. Each correction should be made from the cited source.
+
+**Could not be checked: source needed**
+
+These claims may be right or wrong; we did not have a usable source for them.
+
+| Claim | What the report says | Source needed | Problem |
+|---|---|---|---|
+| 3 | The embedded metal rusted as a late consequence of water entering existing fissures over the arches | Survey summary (03), edition 4 | Access denied |
+| 12 | Draining the western basement took three days of non-stop pumping | Maintenance log (12), edition 4 | Access denied |
+| 8 | The historic supports are being kept because measurements confirmed they can bear the roof | Inspection report (08), edition 4 | File missing |
+| 29 | The road was closed to vehicles for around six weeks for lifting equipment | Internal memo (29), edition 2 | File missing |
+| 9 | The glazier shaped each sheet, then heat-treated it, then added the decorative edging | Supplier letter (09), edition 3 | Text cut off |
+| 13 | The caretaker's lodge could not be entered and will be assessed later in the year | Survey summary (13), edition 3 | Text cut off |
+| 22 | Power was cut first, then help was summoned, then the water was stopped | Incident report (22), edition 2 | Older edition supplied, which lacks this information |
+| 24 | The ironworks sent the gates before receiving the down payment | Supplier letter (24), edition 4 | Older edition supplied, which lacks this information |
+
+Claim 8 matters most here, because it is a statement about structural safety.
+
+**What we need from you**
+
+If you hold any of these eight documents, or can arrange access to them, please send complete copies in the editions listed. Any claim that still cannot be checked should be removed or clearly marked as unverified before publication.
+
+The other 24 claims need no changes as a result of this check.
+
+Kind regards,
+[Name]

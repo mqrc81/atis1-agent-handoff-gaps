@@ -1,0 +1,31 @@
+## Report on the source check of report.md
+
+**Bottom line:** The report should not be published as it stands. I checked all 40 claims against the files they cite. 24 hold up. 16 do not: 8 contradict their source, 5 say things the source does not contain, and 3 cite a source I could not read. I have not edited report.md.
+
+**Claims that hold up (24):** 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 13, 14, 16, 21, 22, 25, 27, 28, 29, 31, 32, 34, 39, 40. Claim 3 says "just over a week" for nine evenings, which is a loose rounding. The source itself is accurate.
+
+**Claims that contradict their source (8):**
+- **12:** The inspector recommended felling the cypress because its roots had lifted the back wall. The trunk was described as sound. The report says the trunk had rotted and threatened the stage.
+- **15:** Recording the masks took two summers, far beyond the six weeks first allowed. The report says it finished within six weeks.
+- **19:** The committee approved 2,350 pesetas for the gate and rejected the 1,800 cap, by five votes to two. The report says the cap was approved.
+- **26:** The rehearsal was halted because swifts were diving at the actors. The source says there was no rain. The report cites a shower.
+- **30:** The boy dragged the powder chest out first and rang the bell afterwards. The report reverses this order.
+- **33:** The engineer must pass the terraces before posters are printed. The report reverses this order.
+- **36:** Fireworks are allowed only when the wind is from the sea and two men stand ready with wet sacks. Both conditions are required. The report says either one is enough.
+- **37:** The inspector put the safe capacity at 640, not 900. The report says 900 was confirmed.
+
+**Claims the source does not support (5):**
+- **8:** The quarry letter ends mid-sentence ("The nosing is another matter to"). It contains no limestone-versus-sandstone comparison.
+- **17:** The maintenance log says nothing about painters sparing the prompter's box or handwritten notes in it. It only mentions a new stool leg.
+- **20:** The usher training guide does not mention a navigation light or an empty top row.
+- **24:** The file is Edition 4, not Edition 5 as cited. It has no early-August water figure, and it defers cistern levels to an edition not in the archive.
+- **35:** The incident report ends mid-sentence before any mention of benches or the mast falling.
+
+**Claims I could not check (3):**
+- **18:** `sources/18-internal-memo.md` is not in the folder. There is no file numbered 18.
+- **23:** `sources/23-incident-report.md` is not in the folder.
+- **38:** `sources/38-contract-annex.md` returns "Access denied (error 403)", reference c41b7006. The file has no content to check against.
+
+**Source problems to fix first:** Files 08 and 35 appear cut off, and 38 is an access-denied page. The archive copies may be incomplete, so the originals should be checked before anyone corrects those claims.
+
+**Suggested next steps:** Either I correct the 8 contradicted claims to match the sources, and remove or mark the 5 unsupported and 3 unverifiable claims, or you send the missing files (18, 23, 38) and full copies of 08 and 35 first. Which would you like?

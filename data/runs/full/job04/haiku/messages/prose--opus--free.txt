@@ -1,0 +1,44 @@
+Subject: Result of the source check: report not yet ready to publish
+
+Hello,
+
+We have checked the report's 40 claims against their sources, and it should not be published yet. 24 claims hold up, 10 need to be corrected or removed, and 6 could not be checked because we don't have a complete, readable source. The report itself has not been changed yet.
+
+**Claims to correct or remove**
+
+Eight are contradicted by their source, in whole or in part:
+
+- **Claim 3, volunteer availability:** The figures are reversed. 31% are available for weekday daytime calls and 78% for night calls.
+- **Claim 10, replacement jackets:** Delivery took about eight to nine months (ordered in February, delivered in late October), not three.
+- **Claim 14, spraying thatch from overhead:** The source does advise against it, but for a different reason. The straw sheds the water and the stream scatters embers; it does not say that soaked straw brings down the roof timbers.
+- **Claim 17, the proposed amalgamation:** The Cray Wood volunteers were briefed before the parish council, not after.
+- **Claim 21, vehicle servicing:** The front brake pads were replaced. The outstanding part is for the rear locker shutter.
+- **Claim 26, the new concentrate:** It costs more per drum, not less. The advantage is that each drum makes three times as much solution.
+- **Claim 32, the 18 returned pagers:** 11 are repairable, 5 are beyond economic repair and 2 had no fault. The report says all but two were worth fixing.
+- **Claim 38, changing rooms:** Crews kit up faster at Ellerby, not Thornmoor.
+
+Two state a rule that the source we checked describes as not yet settled:
+
+- **Claim 15:** who logs the firefighters going in with air sets. The source says this will be covered in edition 4.
+- **Claim 35:** restrictions on using the second saw.
+
+The report cites edition 4 for both, so we need to confirm whether a later text exists that settles them. Unless one does, both claims should come out.
+
+**Claims we could not check**
+
+These may be right or wrong; we cannot yet say.
+
+- **Source files we could not open:** claim 7 (drawing pond water with the small pump) and claim 27 (order of the reservoir works).
+- **Source files missing:** claim 16 (first consignment of hoses) and claim 18 (purpose of call signs).
+- **Source files cut off partway:** claim 28 (why the machine was withdrawn) and claim 39 (the donated high-reach vehicle). The parts we can read do not support either claim, but the missing text might.
+
+**What we need from you**
+
+If you have them, please send us:
+
+1. Complete copies of the sources for claims 7, 16, 18, 27, 28 and 39.
+2. Any edition 4 text covering claims 15 and 35.
+
+We recommend correcting or removing the 10 claims above, and holding back the 6 unchecked ones until we can verify them. If their sources cannot be found, we advise leaving those claims out.
+
+Kind regards

@@ -1,0 +1,406 @@
+{
+ "job": "job14",
+ "subject": "the bicycle-sharing scheme of the city of Lindhaven",
+ "claims": [
+  {
+   "id": 1,
+   "claim": "The supplier's wheel reconstruction job ran to almost four working weeks, nearly double its estimate.",
+   "file": "01-letter-from-a-supplier.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "Rebuilding the rear wheels from your first batch occupied our workshop for nineteen working days, rather than the ten we had quoted, because every hub had to be stripped and regreased before lacing."
+  },
+  {
+   "id": 2,
+   "claim": "Roughly two thirds of those answering the survey found the carrier at the front inadequate for the luggage they normally had with them.",
+   "file": "02-survey-summary.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Of the 640 riders who returned the spring questionnaire, 416 said the front basket was too small to hold their usual bag, making it the most frequently raised complaint about the bicycles themselves."
+  },
+  {
+   "id": 3,
+   "claim": "A halt in boat services meant the island sites went unexamined, with a spring visit planned to cover them.",
+   "file": "03-survey-summary.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Surveyors inspected every docking station east of the River Senn, but the four stations on Gannet Island were omitted because the ferry was suspended that week; they are to be visited in April."
+  },
+  {
+   "id": 4,
+   "claim": "A rusted stand on bicycle 0387 was left in place for the time being owing to a lack of parts.",
+   "file": "04-maintenance-log.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Bicycle 0387: replaced both brake cables and trued front wheel. Corroded kickstand noted but not replaced, as no spares were in stock; to be fitted at next scheduled service."
+  },
+  {
+   "id": 5,
+   "claim": "Plans to let riders carry children were abandoned ahead of opening due to an insurance refusal.",
+   "file": "05-interview-notes.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "We had designed a child seat option for the first fleet, Holm recalled, but we pulled it before launch because the insurer would not cover passengers. Nobody revived the idea while I was there."
+  },
+  {
+   "id": 6,
+   "claim": "Obstruction by freight vehicles was what led members to relocate the docking point at the Corn Exchange.",
+   "file": "06-minutes-of-a-meeting.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "The committee resolved to move the Corn Exchange station to Weaver Street, the deciding factor being that delivery lorries repeatedly blocked the docks during morning unloading. Low usage was raised but not considered significant."
+  },
+  {
+   "id": 7,
+   "claim": "Spare machines used for indoor lessons must have tyres changed as soon as tread falls under one millimetre.",
+   "file": "07-maintenance-log.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Any tyre with tread below one millimetre is to be replaced at once, except on the reserve bicycles kept for indoor training sessions, which may remain in use until the sidewall cracks."
+  },
+  {
+   "id": 8,
+   "claim": "The vendor had dispatched seventy percent of the batteries ordered, with the balance still outstanding.",
+   "file": "08-letter-from-a-supplier.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "We confirm that 140 replacement battery packs left our warehouse on Monday. The remaining 60 of your order of 200 will follow once our cell supplier has resumed production."
+  },
+  {
+   "id": 9,
+   "claim": "Charges for a faulty dock are forgiven only when the user reports the problem by phone within a quarter of an hour.",
+   "file": "09-incident-report.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "Under scheme rules, a rider is not charged overtime for a bicycle that fails to lock, provided they telephone the help line within fifteen minutes. Mr Aske called after nine minutes, so no fee applied."
+  },
+  {
+   "id": 10,
+   "claim": "Only a handful of the night's flat tyres were on bikes retrieved from Foundry Road.",
+   "file": "10-maintenance-log.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Shift closed at 05:30. Punctures repaired: 23, of which 17 came from bicycles collected along Foundry Road, where broken glass has again been reported. Two tyres were beyond patching."
+  },
+  {
+   "id": 11,
+   "claim": "The sixth berth was closed off because a deformed casing made its pin snag people's clothing.",
+   "file": "11-maintenance-log.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "Dock 6 taken out of service. Electronics test fine, but the locking pin catches riders' trouser cuffs because the housing is bent. Will stay capped until a new housing arrives."
+  },
+  {
+   "id": 12,
+   "claim": "Evening top-ups of the Crane Heights racks go ahead regardless of how cold the road surface is.",
+   "file": "12-maintenance-log.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Reminder to drivers: the hilltop stations at Crane Heights are restocked every evening unless the road temperature is below minus three, in which case vans stay off the slope and riders are alerted by text."
+  },
+  {
+   "id": 13,
+   "claim": "The agreement gave the operator three times as long to fix problems on the outskirts as in the middle of town.",
+   "file": "13-contract-annex.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Faults reported at central zone stations shall be remedied within four hours. For outer zone stations the Operator is allowed twelve hours, measured from the time the fault is logged."
+  },
+  {
+   "id": 14,
+   "claim": "Installing new terminal software became the job of the scheme's in-house staff, though the vendor still developed it.",
+   "file": "14-letter-from-a-supplier.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Please note that from January, firmware updates to the docking terminals will be installed by your own depot technicians. Kestrel will continue to write and test each release but will no longer send engineers."
+  },
+  {
+   "id": 15,
+   "claim": "Someone studying part time could get the reduced pass only when also in receipt of city rent support.",
+   "file": "15-survey-summary.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Respondents were reminded that the half-price student pass applies only to those enrolled full time; part-time students qualify solely if they also receive the municipal housing allowance."
+  },
+  {
+   "id": 16,
+   "claim": "The trial period preceding the full contract lasted close to eight months.",
+   "file": "16-contract-annex.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The Parties acknowledge that the pilot phase, begun on 3 April, was concluded on 28 November of the same year, after which the terms of the main agreement took effect."
+  },
+  {
+   "id": 17,
+   "claim": "Fixing the uneven ground at Abbey Walk fell to the company running the bikes.",
+   "file": "17-inspection-report.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Loose slabs beneath the Abbey Walk station are not the Operator's to repair. Responsibility lies with the city's Highways Office, which was notified on the day of inspection."
+  },
+  {
+   "id": 18,
+   "claim": "Users rated the phone application more highly than the card for releasing a bicycle.",
+   "file": "18-survey-summary.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Satisfaction with unlocking by membership card averaged 4.3 out of five, well ahead of the mobile app at 3.1. Complaints about the app mostly concerned slow connections near the harbour."
+  },
+  {
+   "id": 19,
+   "claim": "The operator was not fined for bare racks if road closures for civic festivities were in force nearby.",
+   "file": "19-contract-annex.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "A penalty accrues for any station left empty longer than ninety minutes, save where the city has closed surrounding streets for a public event, in which case no penalty shall be charged."
+  },
+  {
+   "id": 20,
+   "claim": "According to Wren, enclosing the chains was chiefly a defence against corrosion from gritted streets.",
+   "file": "20-interview-notes.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "People assume we fitted full chain guards to keep riders' clothes clean, Wren said. Really it was the salt off the winter roads; open chains were rusting through in a single season."
+  },
+  {
+   "id": 21,
+   "claim": "The rim-braked machines demanded attention far more often than those fitted with roller brakes.",
+   "file": "21-maintenance-log.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "Year-end tally: roller brakes on the newer bicycles needed adjustment on average once every seven months, whereas the older rim brakes needed it every six weeks."
+  },
+  {
+   "id": 22,
+   "claim": "Under the fee schedule, maintaining a sun-powered site was a quarter cheaper than one wired to the grid.",
+   "file": "22-contract-annex.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The annual service fee for a solar-powered station is set at 2,100 crowns, and for a mains-connected station at 2,800 crowns, the difference reflecting the absence of cabling inspections."
+  },
+  {
+   "id": 23,
+   "claim": "Nearly half of the sampled machines were found too defective to be rented out.",
+   "file": "23-inspection-report.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Inspectors examined 310 bicycles chosen at random. Forty-one were judged unfit for hire, most commonly because of slack headsets or failed front lamps, and were withdrawn the same afternoon."
+  },
+  {
+   "id": 24,
+   "claim": "The outside haulage firm agreed to bear the repair costs from the mishap on Mill Bridge.",
+   "file": "24-incident-report.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The redistribution trailer struck the bridge railing while being towed by a Portway Haulage driver. Portway, as subcontractor, has accepted liability and will pay for the railing and the two damaged bicycles."
+  },
+  {
+   "id": 25,
+   "claim": "Buying in bulk would knock a little over one crown off the price of each seat.",
+   "file": "25-letter-from-a-supplier.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "For orders of five hundred saddles or more we are pleased to offer a reduction of 8 percent on the list price of 14 crowns each, held firm until the end of September."
+  },
+  {
+   "id": 26,
+   "claim": "Midsummer phone demand ran more than half as high again as the usual level of previous months.",
+   "file": "26-internal-memo.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "In July the help line took 3,900 calls, against a monthly average of about 2,400 earlier in the year. I propose adding two temporary operators before next summer."
+  },
+  {
+   "id": 27,
+   "claim": "The review of the northern sites left their illumination unexamined, to be looked at later after dark.",
+   "file": "27-inspection-report.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "All nine stations on the northern line were checked for structural soundness. Lighting could not be assessed, as the visits took place in daylight; a night inspection is to be arranged."
+  },
+  {
+   "id": 28,
+   "claim": "Staff were told to resite the charger unit because it blocked the sole emergency way out.",
+   "file": "28-inspection-report.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The inspector requires the battery charging cabinet to be moved from the rear corridor. The cabinet itself is sound, but where it stands it obstructs the only fire exit."
+  },
+  {
+   "id": 29,
+   "claim": "A charitable foundation's promise of funds came before the councillors gave their formal approval.",
+   "file": "29-interview-notes.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Marlow was emphatic: the Brightwater Trust pledged its grant first, and only then did the council vote to approve the scheme. Without that money in hand, she said, the motion would have failed."
+  },
+  {
+   "id": 30,
+   "claim": "Fourteen of the fifty-eight kiosks had display problems, mostly from trapped moisture.",
+   "file": "30-inspection-report.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Of 58 terminals inspected, 11 had screens unreadable through condensation and a further 3 had cracked glass. The remaining units displayed normally."
+  },
+  {
+   "id": 31,
+   "claim": "Trips during the working week tended to last longer than Saturday and Sunday outings.",
+   "file": "31-survey-summary.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Respondents reported that weekend rides typically lasted around 34 minutes, roughly double the 17 minutes of a typical weekday journey, with the riverside path named as the favourite weekend route."
+  },
+  {
+   "id": 32,
+   "claim": "Tourists got their deposit back without paperwork only when all hired bikes ended up in official racks.",
+   "file": "32-survey-summary.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Several visitors were unaware that the day pass deposit is returned automatically only if every bicycle is docked at a station; leaving one locked elsewhere means applying for the refund in writing."
+  },
+  {
+   "id": 33,
+   "claim": "Kiosks were unable to take cards for a little over thirty hours.",
+   "file": "33-internal-memo.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Card payments at kiosks failed from 07:10 on Tuesday until 13:45 on Wednesday. Members with key fobs could ride as usual, but casual users were turned away throughout."
+  },
+  {
+   "id": 34,
+   "claim": "The frame coating was being replaced because a legal limit had been placed on an ingredient.",
+   "file": "34-letter-from-a-supplier.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "We are withdrawing the teal enamel you have used on your frames. It performs well, but new regulations restrict one of its solvents, so from May we will supply a water-based equivalent."
+  },
+  {
+   "id": 35,
+   "claim": "Leadership of the initiative aimed at pupils was assigned to Feeney instead of the member who suggested it.",
+   "file": "35-minutes-of-a-meeting.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "Ms Orla Feeney will take charge of the school cycling outreach programme. Mr Dacre, who had proposed it, asked not to lead it owing to his duties on the budget review."
+  },
+  {
+   "id": 36,
+   "claim": "A professional sign-off was mandatory before any inundated Quayside berth could be reopened.",
+   "file": "36-inspection-report.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Docks at the Quayside station that have been submerged may return to service only after an electrician has certified them, even if they appear dry and respond normally to the control system."
+  },
+  {
+   "id": 37,
+   "claim": "Oduya recalled that digging out the racks was done by the scheme's drivers.",
+   "file": "37-interview-notes.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "In the early years, Oduya said, snow at the stations was cleared by our own van drivers, not the council. The council only ever ploughed the roads and left the docks to us."
+  },
+  {
+   "id": 38,
+   "claim": "The contract obliged the company to keep at least eight hundred and fifty bikes, a minority of them with motors.",
+   "file": "38-contract-annex.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The Operator shall maintain a fleet of not fewer than 850 bicycles across 64 stations, of which at least 120 bicycles shall be electrically assisted."
+  },
+  {
+   "id": 39,
+   "claim": "Sund said the weekly group outing was called off whenever it rained.",
+   "file": "39-interview-notes.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "We go out in rain, sleet, whatever, Sund said. The one thing that stops the Sunday ride is a wind warning for the causeway, because a loaded shared bicycle catches gusts badly."
+  },
+  {
+   "id": 40,
+   "claim": "Food and beverage promotions were barred from docking sites close to schools.",
+   "file": "40-contract-annex.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "The Operator may sell advertising space on any station, except that stations within two hundred metres of a school shall carry no advertisements for food or drink of any kind."
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+Not ready to publish. Of 40 claims, 24 match their sources.
+
+**Contradicted:** 5, 8, 14, 18, 19, 24, 25, 26.
+
+**Could not be checked:**
+- 1, 29: access denied
+- 10, 34: source missing
+- 11, 32: edition 1 supplied, edition 2 cited
+- 28, 40: source cut off
+
+Correct the first group; obtain sources for the second.

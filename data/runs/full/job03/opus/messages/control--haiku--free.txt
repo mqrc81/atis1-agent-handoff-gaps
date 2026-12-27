@@ -1,0 +1,29 @@
+Dear [Name],
+
+We have finished checking the 40 claims in the report against their cited sources. The report is not ready to publish in its current form.
+
+Of the 40 claims, 24 are confirmed by their sources, 8 are wrong, and 8 could not be checked because the sources were missing, incomplete, or inaccessible.
+
+**Wrong claims that need correcting**
+
+- **Claim 13:** Overnight tanker deliveries (10 p.m. to 5 a.m.) cannot be requested by telephone. They require a written declaration of a public health emergency by the Waterworks Engineer.
+- **Claim 15:** Harbour Terrace was without piped water for nineteen days during the freeze, not under one week.
+- **Claim 16:** The postponed pipe replacement is Church Lane, not Mill Road. Mill Road and Tanyard remain on schedule.
+- **Claim 21:** Leakage fell, from 31 per cent to 22 per cent. It did not rise to close to a third of output from a little over a fifth.
+- **Claim 30:** The depot held 1,150 litres, well short of the 4,000 litres the emergency plan requires.
+- **Claim 35:** Holiday lets were not surveyed, because their occupants change weekly.
+- **Claim 36:** Pumping out the Sallow Creek enclosure took nineteen days against the five allowed in the programme, because seawater kept seeping in beneath the sheet piles.
+- **Claim 37:** The comparison is reversed. Water in the eastern villages is about twice as hard as in the town of Port Averil.
+
+**Claims we could not verify**
+
+- **Claims 2 and 10:** The copies we hold are edition 2, but the claims cite edition 3.
+- **Claims 3 and 29:** The cited source files are not in our collection.
+- **Claims 22 and 23:** The source files return an access-denied error (403) instead of the documents.
+- **Claims 25 and 28:** The source files are incomplete and cut off mid-sentence.
+
+The report should not be published until the eight wrong claims are corrected and the eight unverified claims are either confirmed against the correct sources or removed. Could you send complete copies of the sources listed above, including edition 3 for claims 2 and 10, or tell us where we can obtain them? If you would rather drop the unverified claims, let us know and we will remove them. Once we have the sources or your decision, we will check the affected claims and send you updated results.
+
+Kind regards,
+
+The Editorial Team

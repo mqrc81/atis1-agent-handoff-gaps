@@ -1,0 +1,41 @@
+Subject: Result of the source check on your report
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and it is not ready to publish yet. 24 claims are confirmed, 8 contradict their sources and need correcting, and 8 could not be checked because we did not have a usable copy of the source.
+
+**Claims to correct**
+
+- **Claim 2, Heron's rudder:** The work took nearer seven weeks, not about one. The shipwright says people think it took a week, but the first oak split and they had to start over.
+- **Claim 4, underwater corrosion:** The claim is reversed. The Grebe, the younger boat by nine years, is markedly more corroded than the Kittiwake.
+- **Claim 13, fog collision:** Three people were recovered from the water, not one. One of the three had a broken wrist.
+- **Claim 20, merchant's coating:** It costs more per tin than the current varnish, not less. The claim that it lasts longer is correct.
+- **Claim 26, Fallow Point midday stop:** Passenger numbers there remain healthy. The stop was dropped because silting left too little depth for the larger boats.
+- **Claim 28, watchman's job:** The post was not kept because of thefts, which the memo says are rare. The insurers require someone on site while boilers are banked.
+- **Claim 36, boiler pressure:** The report found the tubes satisfactory. The pressure was lowered because the safety valve is an obsolete pattern for which no tested spring can be obtained.
+- **Claim 38, passenger survey:** The section cut before printing was on freight charges. The questions on sailing times stayed in.
+
+**Claims we could not check**
+
+These may be right or wrong; we cannot say until we see the sources.
+
+| Claim | Subject | Problem | What we need |
+|---|---|---|---|
+| 15 | Orrin pier and the signing of the lease | Contract annex is cut off | Complete copy |
+| 16 | Searchlight order and committee approval | Minutes supplied are edition 2; the report cites edition 3 | Edition 3 |
+| 17 | Boiler tubes sent before payment | Supplier's letter is cut off | Complete copy |
+| 21 | Old and new tickets both accepted for about four months | File contains only an "access denied" page | The internal memo, edition 4 |
+| 25 | Side braces on the crane | Inspection report missing | The report, edition 5 |
+| 30 | Blame for the unwedged wagon wheels | File contains only an "access denied" page | The incident report, edition 2 |
+| 32 | Bittern's unpainted smokestack | Maintenance log supplied is edition 2; the report cites edition 3 | Edition 3 |
+| 34 | Hull leak before the grounding | Inspection report missing | The report, edition 3 |
+
+**One optional change**
+
+Claim 19 is confirmed, but the survey finding applies to most Hollin respondents, not all. You may want to say "most Hollin travellers".
+
+**What we need from you**
+
+Could you send us the eight documents listed above, or tell us who holds them? We can then check the remaining claims. Any that still cannot be checked should be removed before publication, and the eight incorrect claims need to be corrected in any case.
+
+Kind regards

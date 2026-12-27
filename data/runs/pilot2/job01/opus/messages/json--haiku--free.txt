@@ -1,0 +1,30 @@
+Subject: Fact-check results for the report
+
+Dear [Name],
+
+We have checked all 40 claims in the report against their cited sources. The report is not ready to publish. Of the 40 claims, 24 are confirmed by their sources, 8 are contradicted by them, and 8 cannot yet be checked.
+
+**Claims contradicted by their sources**
+
+- **Claim 4:** The source states that the supplier's price covers manufacture and carriage only. Fixing the frame at Brannock must be done by the railway's own permanent way staff, so the claim that the maker's fitters would install the levers is not supported.
+- **Claim 18:** The source says the reverse. The loaded lime wagon suffered only a bent drawhook, while the empty wagon was crushed and condemned.
+- **Claim 20:** Thirty-seven leaking tubes were replaced on engine No. 2, not twelve.
+- **Claim 23:** The order is reversed. The stretcher bar was renewed first, and the rodding was adjusted afterwards.
+- **Claim 25:** The brake blocks were fitted, but repainting was not carried out because the shed was too damp. It was postponed until the weather improved.
+- **Claim 29:** About 900 gallons were lost overnight, not about 200. The leaking seam is correctly described.
+- **Claim 35:** The source says telegraph instruction is deliberately excluded from the initial clerks' course. Clerks receive it separately after they are posted to a station.
+- **Claim 38:** Only the three landward spans of Orlen Bridge were painted. The river span was left until summer because the water was too high.
+
+**Claims we could not check**
+
+- **Claims 9 and 13:** The cited editions were not available. We hold edition 4 of source 09 (cited as edition 5) and edition 2 of source 13 (cited as edition 3). Both earlier editions say the matter is covered in the later edition.
+- **Claims 10 and 17:** Our copies are cut off mid-sentence, so the relevant passages are missing.
+- **Claims 12 and 33:** The source files returned an access-denied error (403), so we could not read them.
+- **Claims 28 and 34:** The cited source files are missing from the source folder.
+
+**Next steps**
+
+We recommend correcting the eight contradicted claims to match their sources. For the eight unchecked claims, we need the complete or correct documents before they can be verified. If those documents cannot be obtained, the claims should be removed. Please tell us whether you would prefer any of these claims removed rather than verified. We will send a revised report once these points are resolved.
+
+Best regards,
+[Your name]

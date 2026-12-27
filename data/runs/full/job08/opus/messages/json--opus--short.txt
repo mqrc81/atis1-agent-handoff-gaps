@@ -1,0 +1,1 @@
+We checked the report's 40 claims against their sources: 24 are confirmed, 8 are wrong (3, 5, 11, 15, 20, 25, 26, 31) and 8 could not be checked because sources were missing, unreadable, incomplete or outdated (6, 16, 18, 27, 29, 30, 36, 40). Please don't publish yet.

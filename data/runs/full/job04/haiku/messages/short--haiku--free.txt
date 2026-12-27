@@ -1,0 +1,14 @@
+Subject: Fact-check results for the report
+
+Hello,
+
+We have checked all 40 claims in the report against their cited sources. The results are:
+
+- **24 claims are supported** by their sources.
+- **10 claims are wrong or unsupported** by their sources.
+- **6 claims could not be verified**, because several of their sources were inaccessible, missing, or incomplete.
+
+We recommend that the report not be published yet. The 10 incorrect or unsupported claims need to be corrected or removed, and the 6 unverified claims need either their sources obtained or their wording revised. We can send you the claim-by-claim breakdown if that would help. We will confirm once the checks are complete and the report is ready to publish.
+
+Kind regards,
+The editorial team

@@ -1,0 +1,38 @@
+Subject: Fact-check result for the report
+
+Dear [Client name],
+
+We have checked all 40 claims in the report against their source documents. The report is not ready to publish yet, and we have not changed it.
+
+- **24 claims** are supported by their sources.
+- **8 claims** are contradicted by their sources and need correcting.
+- **8 claims** could not be verified because the source was missing, unreadable, incomplete, or the wrong edition.
+
+**Claims to correct**
+
+| Claim | Report says | Source says |
+|---|---|---|
+| 3 | Pellworth held the vials until the signed order arrived. | The vials shipped on 2 May, before the order, which arrived nine days later. Only the invoice waited for the order. |
+| 5 | Lusk Instruments checks the humidity gauges. | Nadia Fenwright of the germination laboratory calibrates them. Lusk supplies reference salts only. |
+| 9 | Tours stopped because there were too few staff. | Tours were suspended because groups raised humidity near the packing bench. Staffing was judged adequate. |
+| 11 | The main compressor was out for two or three days. | It was out from 8 to 19 August, more than 11 days. |
+| 14 | The head curator checks the extinguishers monthly. | The duty porter, currently Wendel Crabbe, does. The head curator countersigns the logbook once a year. |
+| 20 | Half of the 48 dishes were thrown away. | 12 were discarded, a quarter of the total. |
+| 25 | Jasper Quill still schedules weekend volunteers. | Perpetua Lind has taken over the rota. Quill now only inducts new volunteers. |
+| 31 | Marrack prefers metal racks because they are cheaper. | Marrack advises steel because timber would unsettle humidity control. The cost is similar. |
+
+**Claims we could not verify**
+
+- **Claims 1 and 28:** The files contain only an "Access denied (403)" page. We need the documents, with archive references 8c8818e2 (claim 1) and b97d95c6 (claim 28).
+- **Claims 27 and 37:** The source files were not in the archive. We need both.
+- **Claim 13:** The report cites edition 2, but we hold edition 1, which says the funding and purchase sequence was not yet settled. We need edition 2.
+- **Claim 16:** The report cites edition 5, but we hold edition 4, which says the gentian timing was not yet settled. We need edition 5.
+- **Claims 30 and 34:** The files break off before the relevant passages. We need complete copies.
+
+**Note on claim 40:** The claim is supported, but the source minutes have a date problem. They are dated December 2029 yet refer to the sedge survey being postponed "until 2028." The report does not repeat the year, so the claim stands, but we would like the archive to confirm the date.
+
+**Next steps:** We will correct the eight claims above and obtain the eight missing sources or editions. If the report must be published before then, we recommend removing claims 1, 13, 16, 27, 28, 30, 34 and 37 or marking them as unverified. Please let us know which option you prefer.
+
+Kind regards,
+[Your name]
+Editorial team

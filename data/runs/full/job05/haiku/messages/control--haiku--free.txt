@@ -1,0 +1,35 @@
+Dear [Client name],
+
+We have finished checking all 40 claims in the report against their cited sources. The report is not ready to publish.
+
+- **22 claims are confirmed** as written. One of them (claim 5) should say "split downpipe" instead of "leaking pipe," to match the source.
+- **10 claims are wrong** and need correcting, listed below.
+- **8 claims could not be verified.** Some source files are missing, blocked, or cut off. For two of them (claims 17 and 28), the relevant source passages were never shown to the checker, so the cited editions do not match the files we hold and we cannot yet say whether the claims are right.
+
+**Claims that need correcting**
+
+- **Claim 3 (Quayside):** The source allows upstairs access only while a second member of staff is on the ground floor. With one member of staff, the stair gate must stay locked.
+- **Claim 8 (drying unit):** Overnight running is allowed only if the outflow drains to the floor gully. If it drains to the collection tank, the unit must be switched off at closing.
+- **Claim 18 (Fennel Road):** The access ramp is built first, and rewiring starts only once the ramp is complete. The claim reverses this order.
+- **Claim 21 (Quayside storm):** The closure lasted eleven weeks, not "nearly three months."
+- **Claim 23 (book van):** The previous front tyres covered 31,000 km, not 51,000 km.
+- **Claim 32 (emergency lamps):** The branch supervisor carries out the monthly tests. The electrician attends only for the annual certification.
+- **Claim 36 (powered doors):** The county property office maintains the automatic doors under its own contract. Library staff must not arrange repairs.
+- **Claim 37 (Northgate):** Large-print books moved downstairs because readers found the stairs difficult. The source says the move was not about shelf space.
+- **Claim 38 (reading hall lamps):** The fourteen failed lamps were replaced in the main reading room, as stated. "A fortnight's worth of count" does not appear in the source and should be removed.
+- **Claim 40 (automated checkout):** Older respondents would accept self-issue only if a staffed desk remained, and most opposed removing the desk. The claim misstates this.
+
+**Claims that could not be verified**
+
+- **Claims 7 and 16:** The cited source files are missing.
+- **Claims 9 and 30:** The cited supplier letters returned "access denied."
+- **Claims 22 and 26:** The cited files are cut off mid-sentence. The visible text of claim 22's source describes a thermostat shutdown and says nothing about a pump failure. The visible text of claim 26's source does not mention mobile lending.
+- **Claims 17 and 28:** The cited editions are not on file (edition 3 for claim 17, edition 5 for claim 28). The checker did not see the relevant passages, so the "wrong" flags on these two claims are not reliable until they are re-checked.
+
+**What we need to finish**
+
+Please send the missing or complete versions of the sources listed above, or confirm whether they exist. With those, we can resolve the eight open claims and re-check claims 17 and 28. We will then send you a revised report with the corrections applied. Until then, we recommend holding publication.
+
+Best regards,
+[Your name]
+Editorial Team

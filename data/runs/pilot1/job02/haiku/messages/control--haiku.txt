@@ -1,0 +1,54 @@
+Here is the draft for the client. I haven't sent anything.
+
+Before you send it, check the 8 unverified claims. The automatic log says the checker never saw the relevant passages for claims 3, 8, 9, 12, 13, 22, 24 and 29. For 9, 13, 22 and 24 the checker's notes describe the visible text, which suggests the passages sit past a truncation or in a missing edition. That reading fits the notes, but the checker should confirm it. Claims 8 and 29 cite files that don't exist in `sources/`, which may mean the report has wrong citations.
+
+---
+
+**Subject: Fact-check results for the report**
+
+Dear [Client name],
+
+We have checked all 40 claims in the report against the sources cited for each. The results:
+
+- **23 claims are confirmed.** Two need a small wording change (listed below).
+- **9 claims are wrong** and need correcting before the report is used.
+- **8 claims could not be checked**, because the cited source is missing, inaccessible, or incomplete.
+
+**Claims that are wrong**
+
+- **Claim 6:** Temporary weatherproofing of open roof bays is the scaffolding firm's job (Tressol Frères). The contract expressly excludes the roofing contractor.
+- **Claim 14:** Public access to the upper gallery is permitted only with a temporary rail at least 1.1 m high along its entire length, not only along the damaged stretches.
+- **Claim 17:** Just under two thirds of the 620 shoppers surveyed walked to the market, not about a quarter.
+- **Claim 20:** Upkeep of the entrance ramps, including winter gritting, falls to the municipal roads department, not the traders' association.
+- **Claim 28:** Fourteen cracked panes were replaced in the lantern, eleven of them on the south face. "Just over a dozen" should read fourteen.
+- **Claim 30:** Arch stones are numbered because each was shaped for its neighbours and will not sit correctly if returned elsewhere. The source does not say the blocks are interchangeable or that labelling matters mainly for billing.
+- **Claim 32:** The goods lift was taken out of service because the lower door interlock can be forced open. The motor runs normally.
+- **Claim 36:** Pellerin's quotation was higher than Atelier Sorel's. Pellerin's advantage is that it proposed finishing the carved stonework two months sooner.
+- **Claim 40:** Fine mesh was fitted over the tower louvres to keep pigeons out, after their droppings blocked the gutter. The source does not mention wind-blown leaves.
+
+**Confirmed, with wording changes**
+
+- **Claim 19:** Add that the arrangement ended when the Aubrac watchmaking family's shop closed.
+- **Claim 34:** The source counts the guarantee period from handover, not completion. Change "after completion" to "after handover."
+
+**Claims that could not be checked**
+
+- **Claim 3:** The cited file (sources/03-survey-summary.md) returned an access-denied page (reference 40820821).
+- **Claim 12:** The cited file (sources/12-maintenance-log.md) returned an access-denied page (reference a4252212).
+- **Claim 8:** The cited file (sources/08-inspection-report.md) is not among the sources.
+- **Claim 29:** The cited file (sources/29-internal-memo.md) is not among the sources.
+- **Claim 9:** The cited file (edition 3) is cut off mid-sentence, and the visible text does not mention heat treatment or decorative edging.
+- **Claim 13:** The cited file (edition 3) is cut off mid-sentence, and no source mentions a caretaker's lodge.
+- **Claim 22:** The cited edition 2 is not among the sources. The available edition 1 says the sequence of events "will be covered in edition 2."
+- **Claim 24:** The cited edition 4 is not among the sources. The available edition 3 says the order of gate delivery and payment "will be covered in edition 4."
+
+**What we need from you**
+
+Please send the missing or complete versions of the sources for claims 3, 8, 9, 12, 13, 22, 24 and 29, or correct citations where the references are wrong. Until these claims are verified, please do not rely on them.
+
+Please also make the corrections above to claims 6, 14, 17, 20, 28, 30, 32, 36 and 40 before the report is published, and make the two wording changes to claims 19 and 34.
+
+Kind regards,
+
+[Name]
+[Role], editorial team

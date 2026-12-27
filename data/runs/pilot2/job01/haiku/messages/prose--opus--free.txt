@@ -1,0 +1,51 @@
+**Subject: Source check of your report: corrections needed before publication**
+
+Hello,
+
+We have checked the report's 40 claims against the sources they cite, and it should not be published yet. 24 claims are supported, 8 are contradicted by their sources, and 8 could not be confirmed. The report itself has not been changed so far.
+
+**Contradicted by the source (8)**
+
+| Claim | The report says | The source says |
+|---|---|---|
+| 4 | The maker's own fitters were to install the new signal levers at Brannock. | The railway's own track staff fit them, and the maker accepts no liability for the fitting. |
+| 18 | The truck carrying lime came off much worse than the empty one. | The empty wagon was crushed and condemned. The lime wagon only had a bent drawhook. |
+| 20 | Twelve defective boiler tubes were renewed on the second locomotive. | 37 leaking tubes were replaced. |
+| 23 | At the northern points, the rodding was reset before the new stretcher bar was fitted. | The stretcher bar was renewed first, then the rodding was adjusted. |
+| 25 | The fifth coach was repainted during the same visit as its brake work. | The repainting was not carried out. |
+| 29 | About 200 gallons leaked from the Brannock tank overnight. | About 900 gallons were lost. |
+| 35 | Telegraph operation was part of the initial clerks' course. | It was deliberately excluded from that course. |
+| 38 | All four sections of Orlen Bridge were painted, including the one over the river. | Only the three landward spans were painted. The river span was left until summer. |
+
+**Could not be confirmed (8)**
+
+These claims may be correct, but we have not been able to verify them.
+
+- **We have a different edition from the one cited:**
+  - **Claim 9**, on why locomotives faced uphill: the report cites edition 5, but we have edition 4, which leaves the reason to edition 5.
+  - **Claim 13**, on Brannock's ticket revenue exceeding Velden's: the report cites edition 3, but we have edition 2, which does not cover this.
+- **Our copy of the source is cut off before the relevant point:**
+  - **Claim 10**, on when work on the Velden waiting room started.
+  - **Claim 17**, on the carriage shed fire taking around three hours to put out.
+- **We were denied access to the source file:**
+  - **Claim 12**, on how Carrick and Denby coal compare.
+  - **Claim 33**, on the evening service arriving 160 minutes late.
+- **The source file is missing from the material we have:**
+  - **Claim 28**, on the inquiry holding the mill's cart driver responsible.
+  - **Claim 34**, on written authority for travelling in a brake van.
+
+**What needs to happen before publication**
+
+1. The eight contradicted claims need to be corrected in line with their sources, or removed.
+2. The eight unconfirmed claims need to be checked against the right sources, or removed.
+
+**Can you help with the sources?** If you have any of the following, please send them to us:
+
+- the training guide cited for claim 9 (edition 5) and the internal memo cited for claim 13 (edition 3)
+- complete copies of the internal memo cited for claim 10 and the incident report cited for claim 17
+- readable copies of the training guide cited for claim 12 and the incident report cited for claim 33
+- the incident reports cited for claims 28 and 34
+
+If a source can't be found, we recommend removing the claim that relies on it.
+
+Kind regards

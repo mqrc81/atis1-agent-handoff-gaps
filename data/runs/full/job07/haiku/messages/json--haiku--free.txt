@@ -1,0 +1,44 @@
+Hello,
+
+We have finished checking the 40 claims in the report against their sources. 24 are confirmed, 12 are not supported by the sources, and 4 could not be checked because the source files were unavailable. The report should not be treated as verified until the points below are resolved. We have not yet revised the report.
+
+**Contradicted by the sources (8)**
+
+- **Claim 2:** The Heron's repair took nearly seven weeks, not about a week. The source refers to the rudder, not a steering blade.
+- **Claim 4:** Reversed. The Grebe, the younger vessel, has suffered markedly more below-waterline corrosion than the Kittiwake.
+- **Claim 13:** Three people were recovered from the water, not one. One of them had a broken wrist.
+- **Claim 20:** The coating's roughly twice-as-long life is correct, but it costs more per tin than the current varnish, not less.
+- **Claim 26:** The Fallow Point midday call was discontinued because silting left too little depth. Passenger numbers remained healthy.
+- **Claim 28:** Theft at the quay is described as rare. The watchman is kept because insurers require a person on site while boilers are banked.
+- **Claim 36:** The pressure was lowered to 80 psi because the safety valve is an obsolete pattern. The source finds the shell and tubes satisfactory.
+- **Claim 38:** The survey did cover sailing times. The section dropped before printing covered freight charges.
+
+**Not supported by the sources provided (4)**
+
+- **Claim 15:** Edition 4 of the source breaks off mid-sentence and does not say the pier was standing when the lease was executed.
+- **Claim 16:** Cites edition 3, which is not in our source set. Edition 2 defers the approval sequence to edition 3 and does not mention a searchlight.
+- **Claim 17:** Edition 2 of the letter concerns a weeping joint, gauge glasses and water samples. It says nothing about new tubes or payment, and the text is cut off.
+- **Claim 32:** Cites edition 3, which is not in our source set. Edition 2 says nothing about wet weather, a smokestack or paint.
+
+Claims 16 and 32 could still be confirmed if the missing edition supports them.
+
+**Could not be checked (4)**
+
+- **Claims 21 and 30:** The source files returned access denied (references 11ed86a8 and 631842eb).
+- **Claims 25 and 34:** The source files are missing from the sources folder.
+
+**Confirmed, with wording changes (2)**
+
+- **Claim 7:** The figure is right, but the clerk should be referred to as "they" and "their," not "her."
+- **Claim 33:** The source says "wagons," not "carts." The substance is correct.
+
+**Recommended next steps**
+
+1. Correct the 8 contradicted claims.
+2. Remove or reword the 4 unsupported claims, or provide the missing editions (16 and 32) that would support them.
+3. Supply the access-restricted and missing files (21, 25, 30, 34), and complete copies of sources 15 and 17, so we can re-check those claims.
+4. Make the pronoun change in claim 7 and the wording change in claim 33.
+
+We can re-run the check once the revised report and the outstanding sources are available.
+
+The editorial team

@@ -1,0 +1,37 @@
+Subject: Fact-check result for the report
+
+Dear [Client name],
+
+We have finished checking the 40 claims in the report against their source documents. The report is not ready to publish. Of the 40 claims, 24 are confirmed, 8 are contradicted by their sources, and 8 we could not verify.
+
+**Claims to correct (contradicted by sources)**
+
+- **16:** Leaf sweeping is excluded from the contractor's services. It remains with the city's street cleansing department.
+- **17:** Ward volunteers only distributed the questionnaires. Students from Valdorne Polytechnic, supervised by Dr Imre Castellan, carried out the analysis.
+- **22:** The canopy totals leave out trees in private gardens, because they could not be reliably distinguished in the aerial imagery.
+- **23:** The inspector recommended pollarding and keeping the willow, but the reason is a roosting colony of pipistrelle bats, not roots holding up the riverbank.
+- **25:** Two additional three-person crews (six workers) were brought in, not twelve workers in four teams.
+- **26:** The deferred street is Lantern Street. Bell Street goes ahead in spring as planned.
+- **32:** The grates were removed because the trunks had thickened and the inner rings were cutting into the bark, not because pedestrians were tripping.
+- **38:** The nursery is holding back the twenty-five whitebeams, not the maples. The maples are being delivered with the limes.
+
+**Claims we could not verify**
+
+- **3 and 15:** The source files are missing from our records.
+- **9 and 35:** The copies we hold are access-denied pages (references 0d99a70a and dcc90fb8). We need the full documents from the archive administrator.
+- **7 and 24:** We could not locate the relevant passages in the copies we hold.
+- **13 and 34:** The report cites edition 3, but we hold only edition 2. We need edition 3.
+
+**Confirmed, with one wording point**
+
+- **18:** The figure of 145 additional drip bags is correct. However, the memo only asks for the order to be raised. It does not confirm that the purchase was made, so "had to buy" overstates the source. Please reword unless we receive confirmation of the purchase.
+
+**Next steps**
+
+To finish the check, we need complete copies of the eight unverified sources in the editions cited. If they cannot be obtained, we recommend removing claims 3, 7, 9, 13, 15, 24, 34 and 35 from the report.
+
+Once the corrections are made and the open claims are resolved, we will re-check the report before it is published. We can send revised wording for the corrected claims if that would help.
+
+Kind regards,
+
+The editorial team

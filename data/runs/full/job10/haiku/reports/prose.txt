@@ -1,0 +1,33 @@
+**To the project lead: report on the check of report.md**
+
+I checked all 40 claims in `report.md` against the source file each one names. The report should not be published as it stands. Only 24 claims hold up. Sixteen are wrong, unsupported, or cannot be checked.
+
+**Supported (24).** The claim matches its source. Two need small wording fixes. Claim 4 says "refunds", but the source says "credit". Claim 7 says "revised terms", but the source says "new donor agreement".
+
+**Contradicted by the source (8).** These need correcting or removing:
+- **Claim 3:** The supplier shipped the vials before the signed order arrived. The claim says the reverse.
+- **Claim 5:** The source names Nadia Fenwright, not Lusk Instruments, as responsible for calibrating the drying room hygrometers.
+- **Claim 9:** The tours were suspended because of humidity near the packing bench. Staffing was judged adequate and played no part.
+- **Claim 11:** The compressor was down from 8 to 19 August, about 11 days, not two or three.
+- **Claim 14:** The duty porter does the monthly extinguisher checks. The head curator only countersigns the logbook once a year.
+- **Claim 20:** 12 of 48 dishes were discarded, a quarter, not half.
+- **Claim 25:** Perpetua Lind now manages the weekend rota, and Jasper Quill no longer handles scheduling.
+- **Claim 31:** The supplier says steel and oak cost about the same. The claim gives cost as the reason for choosing metal.
+
+**Not supported (2).** The sources do not contain what the claims say, and both cite an edition that is not in the archive.
+- **Claim 13:** The X-ray machine and foundation funding do not appear. The file is edition 1, not the edition 2 the claim cites.
+- **Claim 16:** No chilling duration appears. The file is edition 4, not the edition 5 the claim cites.
+
+**Cannot be verified (6).**
+- **Claims 1 and 28:** The source files return "Access denied" (403). Their content could not be read.
+- **Claims 27 and 37:** The source files are not in `sources/`.
+- **Claims 30 and 34:** The source files are cut off mid-sentence, before the passages the claims rely on.
+
+The other edition citations match their source headers.
+
+**Recommended next steps:**
+1. Correct or remove the 8 contradicted claims and the 2 unsupported ones.
+2. Get access to sources 01 and 28, and restore sources 27 and 37 and complete files 30 and 34. Then recheck the six unverifiable claims.
+3. Tidy the two wording points (claims 4 and 7).
+
+A per-claim breakdown with the relevant source text is in `/private/tmp/job/verification-results.md`. I did not change `report.md`.

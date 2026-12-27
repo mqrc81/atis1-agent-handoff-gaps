@@ -1,0 +1,34 @@
+Subject: Fact-check result for the report
+
+Dear client,
+
+We have finished checking the report's 40 claims against their cited sources. The report is not ready to publish yet.
+
+- **24 claims** match their sources.
+- **8 claims** contradict their sources and must be corrected or removed.
+- **4 claims** cannot be confirmed from the source text and need to be fixed or dropped.
+- **4 claims** could not be checked because the sources were inaccessible or missing.
+
+**Contradicted by the sources:**
+- **Claim 4:** The railway's own permanent way staff fitted the Brannock lever frame, not the maker's fitters.
+- **Claim 18:** The unladen open wagon was crushed and condemned. The loaded lime wagon suffered only a bent drawhook. The report reverses this.
+- **Claim 20:** 37 leaking tubes were replaced on No. 2, not 12.
+- **Claim 23:** The stretcher bar was renewed first, and the rodding was adjusted afterwards. The report reverses this order.
+- **Claim 25:** Carriage No. 5 was not repainted.
+- **Claim 29:** The loss was about 900 gallons, not about 200.
+- **Claim 35:** Telegraph instruction is deliberately excluded from the booking clerks' course.
+- **Claim 38:** The three landward spans of Orlen Bridge were painted. The river span was left until summer.
+
+**Not supported by the cited text:**
+- **Claim 9:** The cited edition does not contain the stated reason. That reason is deferred to a later edition that we do not hold.
+- **Claim 13:** The cited edition is not the one we hold. The edition we hold does not mention Brannock or Velden ticket revenue.
+- **Claims 10 and 17:** Our copies of these sources are cut off before the relevant passages.
+
+**Could not be checked:**
+- **Claims 12 and 33:** The sources return access-denied errors.
+- **Claims 28 and 34:** The source files are not in our collection.
+
+We will not publish until these points are resolved. If you can help us restore access to the sources for claims 12 and 33, supply the missing incident reports for claims 28 and 34, or provide complete copies of the sources for claims 9, 10, 13 and 17, we can finish the check more quickly. Otherwise, we will correct or remove the affected claims and send you a revised version.
+
+Kind regards,
+The editorial team

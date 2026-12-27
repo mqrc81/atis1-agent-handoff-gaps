@@ -1,0 +1,41 @@
+Subject: Result of the source check on the report
+
+Hello,
+
+We have checked all 40 claims in the report against their cited sources. The results are 23 confirmed, 9 wrong, and 8 that could not be checked. We have not yet changed the report.
+
+**Wrong (9)**
+
+- **Claim 1 (rennet containers):** The source says the dairy switched from tin canisters to stoneware jars because the last two tins had rusted at the seams and tainted the contents. It does not say metal had become too expensive to obtain.
+- **Claim 5 (Hollin route):** The Hollin route is the longer one, by nearly 5 km, not the shorter. The colder milk is correct.
+- **Claim 10 (Solheim):** Solheim said the old dipstick caused far more quarrels than the spring scale that replaced it. The claim reverses this.
+- **Claim 14 (cheese faults):** 13 of 260 cheeses (about 1 in 20) had blown interiors, not about 1 in 5.
+- **Claim 16 (descaling):** Jonas Reke took over monthly descaling from the carter's boy, who was moved to the stables. The claim reverses who did what.
+- **Claim 26 (whey allowance):** The two-pail daily cap applies per pig, not per herd size. The cap itself is correct; the stated basis is wrong.
+- **Claim 29 (butter market):** The market paid a higher price, but the shop sold the greater weight of butter over the year. The claim says the market moved more butter.
+- **Claim 32 (replacement screw):** Seven weeks passed between order and dispatch, not within a fortnight.
+- **Claim 35 (hard cheese):** Cheese for town buyers stayed in the cellar from one harvest festival to the next. The three-month figure refers to cheese made for home use.
+
+**Could not be checked (8)**
+
+- **Claim 2:** The cited file (02-internal-memo.md) is not in our sources.
+- **Claim 4:** The claim cites edition 5, but we have edition 4. That edition says the number of new members was not settled and will be covered in edition 5. Nothing we have mentions the Lenn valley or just over a hundred households.
+- **Claim 7:** The claim cites edition 4, but we have edition 3. That edition defers the reason for the earlier collection hour to edition 4. The meltwater reason appears in no source we have.
+- **Claim 12:** The cited file (12-minutes-of-a-meeting.md) is not in our sources.
+- **Claim 18:** The survey summary ends mid-sentence and contains no figure about thirty minutes.
+- **Claim 20:** The supplier letter ends mid-sentence. Nothing about a third of a year or part payment appears.
+- **Claim 24:** The supplier letter returns an "access denied" (error 403) page, so there is no readable content.
+- **Claim 31:** The incident report returns an "access denied" (error 403) page. The smaller-vat detail appears in no other source.
+
+**Confirmed with minor wording notes**
+
+- **Claim 6:** The source says testing was deferred until May. "Until spring" is a fair paraphrase.
+- **Claim 19:** The loan was 1,800 crowns. "Just under two thousand" is loose; "1,800 crowns" would match the source exactly.
+- **Claim 39:** The source calls the tool a "curd harp", not a "curd cutter". The rule itself matches.
+
+The other 20 confirmed claims (3, 8, 9, 11, 13, 15, 17, 21, 22, 23, 25, 27, 28, 30, 33, 34, 36, 37, 38, 40) match their sources.
+
+We propose correcting the nine wrong claims as described above, and treating the eight unchecked claims as unverified until readable sources are available or the claims are removed. Please tell us if you would prefer a different approach.
+
+Kind regards,
+[Your name]

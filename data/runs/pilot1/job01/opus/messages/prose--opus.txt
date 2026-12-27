@@ -1,0 +1,43 @@
+**Subject: Result of the source check: the report needs corrections before publication**
+
+Hello,
+
+We have checked the report's 40 claims against the sources they cite, and it isn't ready to publish yet. The sources support 24 claims and contradict 8. We couldn't check the other 8 because we don't have a usable copy of the source. The report itself has not been changed.
+
+**Claims that are wrong and need correcting**
+
+| Claim | The report says | The source says |
+|---|---|---|
+| 4 | The maker's own fitters were to install the new signal levers at Brannock | The maker's price covered manufacture and carriage only; the railway's own staff had to install them |
+| 18 | The lime wagon came off much worse than the empty one | The empty wagon was crushed and condemned; the lime wagon only had a bent drawhook |
+| 20 | Just a dozen boiler tubes were renewed on the second locomotive | 37 were replaced |
+| 23 | At the northern points, the rodding was reset before the new stretcher bar was fitted | The stretcher bar was fitted first |
+| 25 | The fifth coach was repainted during its brake visit | It was not repainted, because the shed was too damp |
+| 29 | About 200 gallons leaked from the Brannock tank overnight | About 900 gallons were lost |
+| 35 | Telegraph operation was part of the initial clerks' course | It was deliberately left out and taught separately, after clerks were posted |
+| 38 | All four spans of Orlen Bridge were painted | Only the three landward spans were painted; the river span was left until summer |
+
+**Claims we could not check**
+
+These may be right or wrong.
+
+| Claim | The report says | What we need |
+|---|---|---|
+| 9 | Locomotives faced uphill to keep the top of the firebox submerged | Edition 5 of the training guide (we have edition 4) |
+| 10 | Work on the Velden waiting room started after the platform extension and water tower were finished | A complete copy of the internal memo (ours breaks off partway) |
+| 12 | Carrick fuel gave more heat than Denby but fouled the grate much more | Archive access to the training guide |
+| 13 | Brannock took more ticket revenue than Velden despite selling fewer tickets | Edition 3 of the internal memo (we have edition 2) |
+| 17 | The carriage shed fire took about three hours to put out | A complete copy of the incident report (ours breaks off partway) |
+| 28 | The inquiry blamed the mill's cart driver for opening the crossing gates | The incident report, which is missing from our files |
+| 33 | The evening service arrived 160 minutes late | Archive access to the incident report |
+| 34 | Travel in a freight train's brake van needed the stationmaster's written authority | The incident report, which is missing from our files |
+
+**What we need from you**
+
+1. **Can you supply any of these eight sources**, or put us in touch with someone who can? For claims 12 and 33, the archive administrator needs to grant access; the reference numbers on the refusals are 188e1171 (claim 12) and 2911b072 (claim 33).
+2. **Would you rather wait for those sources or publish without the eight unchecked claims?** I recommend waiting if your schedule allows. If you need to publish sooner, those claims should come out, and the introduction's reference to "40 claims" would need to change.
+
+Either way, the eight incorrect claims need to be corrected before publication.
+
+Kind regards,
+[Name]

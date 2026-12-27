@@ -1,0 +1,19 @@
+# Incident Report: Fallen Limb on Mercer Avenue
+
+Incident report · Edition 2 · 2027-01
+
+This report concerns a limb failure on Mercer Avenue in the central district of Valdorne. It was prepared by the duty officer of the Street Tree Programme from the crew's notes, photographs taken at the scene and statements from two residents. The tree involved is a mature horse chestnut standing in the pavement outside number 48, recorded in the programme register as MA-17. Its girth at chest height was last measured at 2.4 metres, and its crown overhangs both the footway and the parking bays on the eastern side of the street.
+
+Mercer Avenue is a residential street with a primary school at its northern end and a row of small shops near the junction with Pallister Road. The horse chestnuts there were planted as a single avenue and are among the older stock still maintained by the city. Several have been reduced in the past, and MA-17 shows old pruning wounds on its southern side, some of which have not fully closed. The weather on the day was dry, with a light westerly wind that residents described as unremarkable. There had been two days of heavy rain earlier in the week.
+
+One resident, who lives on the first floor of number 46, reported hearing a sharp crack followed by a heavy impact and the sound of breaking glass. A second resident, walking a dog on the opposite pavement, said that the foliage appeared to sag for a moment before the wood gave way. Neither saw anyone beneath the tree. No injuries have been reported to the programme.
+
+A large limb from a horse chestnut fell onto a parked van at 07:10. Police closed Mercer Avenue at 07:35, and the tree crew reached the site at 08:20 to remove the debris.
+
+Photographs show that the break occurred about half a metre out from the union with the main stem. The exposed face is largely pale and sound around the outer ring, but a darker pocket of softened wood is visible in the upper part of the section. The pocket appears to extend back towards the union. It was not visible from the ground, and the bark above it showed only a slight ridge. Water may have been entering through an old wound a short distance further along the limb.
+
+The van sustained damage to its roof, windscreen and nearside mirror. Its registered keeper, a self-employed glazier, was informed by neighbours and attended in person. Contact details for the city's claims office were passed on, and the keeper was advised to retain any repair estimates. A garden wall at number 48 lost two coping stones, and the occupier has been told how to report this.
+
+The register shows that MA-17 received a routine visual inspection last spring, at which the crown was noted as dense but without obvious defects. No request from the public concerning this tree is on file for the past twelve months. A shop owner mentioned that children often wait under the avenue at the end of the school day, which should be weighed when setting the priority for follow-up work.
+
+The following actions are recommended. A climbing arborist should examine the remaining limbs on MA-17, with particular attention to the union from which the failed limb grew and to the old southern wounds. Decay detection equipment should be used on the main stem if the climber finds any softening. The two neighbouring chestnuts, MA-16 and MA-18, were planted at the same time and should be inspected from the canopy as well. Parking in the bays directly beneath MA-17 should be suspended until the climbing inspection has been completed and its findings recorded. A short notice should be delivered to households between numbers 40 and 56 explaining the suspension and giving the programme's telephone line. Timber from the limb has been retained at the Cobden Street depot so that the decayed section can be examined.

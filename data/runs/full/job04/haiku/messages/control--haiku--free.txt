@@ -1,0 +1,42 @@
+Hello,
+
+We have finished checking the 40 claims in the report against their sources. The report is not yet accurate. Please do not publish or circulate it in its current form until the corrections below are made and the unresolved items are checked.
+
+**Summary**
+
+- **24 claims are confirmed** by their sources. Two need minor wording changes (13 and 30).
+- **8 claims are contradicted** by their sources and need correcting (3, 10, 14, 17, 21, 26, 32, 38).
+- **8 claims are unresolved** because the source is missing, blocked, or incomplete, or because the relevant passage was not fully reviewed (7, 15, 16, 18, 27, 28, 35, 39).
+
+**Contradicted claims**
+
+- **3:** The reverse is true. Source 03 gives 31% availability for weekday daytime calls and 78% for night calls, so volunteers were more likely to be available after dark.
+- **10:** Replacement jackets took about eight to nine months to arrive, not three (ordered early February, delivered late October; source 10).
+- **14:** Source 14 does advise against jetting water onto thatch from above, but its reason is that the straw sheds water and the stream scatters embers. It does not say soaked straw brings down roof timbers.
+- **17:** The order is reversed. Cray Wood volunteers were briefed before the parish council (source 17).
+- **21:** Front brake pads were replaced. The part still awaited is for the rear locker shutter (source 21).
+- **26:** The new concentrate costs more per drum. It is cheaper to use because each drum makes three times as much solution (source 26).
+- **32:** Of the 18 devices returned, 11 were repairable, 5 were beyond economic repair, and 2 had no fault. The claim that all but two were worth fixing is incorrect (source 32).
+- **38:** The order is reversed. Ellerby's changing area lets crews dress faster, so Ellerby is quicker than Thornmoor (source 38).
+
+**Unresolved claims**
+
+- **7:** Source 07 returned an access-denied error, so we could not read it.
+- **27:** Source 27 returned an access-denied error, so we could not read it.
+- **16:** No source file for this claim is in our records.
+- **18:** No source file for this claim is in our records.
+- **28:** Source 28 is cut off before the relevant entry, and the readable text does not mention withdrawal or damp air.
+- **39:** Source 39 is cut off mid-item, and the readable text does not mention a high-reach vehicle.
+- **15 and 35:** Our initial notes flagged both as incorrect, but the relevant passages were not fully reviewed, and both claims appear to rely on edition 4 of their sources, which we do not have. We are re-checking them before treating them as errors.
+
+**Minor wording corrections (claims confirmed)**
+
+- **13:** The source says "officer in charge," not "commanding officer."
+- **30:** The source says "old culvert," not "buried drain channel."
+
+**Next steps**
+
+We recommend correcting the eight contradicted claims as listed above and providing the missing or incomplete sources (7, 15 edition 4, 16, 18, 27, 28, 35 edition 4, and 39). Once we have them, we will complete the check on the unresolved claims and send you an updated result.
+
+Best regards,
+The editorial team

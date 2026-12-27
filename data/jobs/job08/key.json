@@ -1,0 +1,406 @@
+{
+ "job": "job08",
+ "subject": "the community hospital in Dunmere Falls",
+ "claims": [
+  {
+   "id": 1,
+   "claim": "At the time the porter joined the night shift, the hospital's entire stock of wheelchairs came to fewer than ten, some of them frequently unusable.",
+   "file": "01-interview-notes.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "When I started on nights at Dunmere Falls Community, we had just seven wheelchairs for the whole building, and two of those had flat tyres more often than not."
+  },
+  {
+   "id": 2,
+   "claim": "The February service on the second boiler left the old safety valve in place because an incompatible component had been supplied, with the swap put off until spring.",
+   "file": "02-maintenance-log.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Serviced No. 2 boiler: cleaned burner, replaced gaskets, tested low-water cutoff. Safety valve replacement not carried out, as the delivered part had the wrong thread. Rescheduled for April shutdown."
+  },
+  {
+   "id": 3,
+   "claim": "Following the overnight warming of the vaccine fridge, the entire contents had to be thrown away and none were cleared for further use.",
+   "file": "03-incident-report.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The vaccine refrigerator reached 14 degrees overnight before the alarm was noticed. After consulting the manufacturer, pharmacy staff discarded 62 vials; the remaining stock was relabelled and returned to use."
+  },
+  {
+   "id": 4,
+   "claim": "The lift in the east wing was withdrawn because it failed to level properly at landings, putting people with mobility aids at risk of tripping.",
+   "file": "04-maintenance-log.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Took east lift out of service until further notice. Motor runs normally, but the car is stopping about 4 cm below floor level, which is a trip hazard for patients using walking frames."
+  },
+  {
+   "id": 5,
+   "claim": "Birch Ward's fire doors, being the newer set, proved more reliable at latching than the ones on Alder Ward.",
+   "file": "05-inspection-report.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Fire doors on Alder Ward closed and latched fully in every test. Those on Birch Ward performed noticeably worse, with three of five failing to latch, despite having been fitted more recently."
+  },
+  {
+   "id": 6,
+   "claim": "After eight in the evening, the sole visitors allowed to remain are family members of dying patients, provided the nurse in charge is aware.",
+   "file": "06-internal-memo.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "Visitors must leave the wards by 8 p.m. The only exception is for relatives of patients receiving end-of-life care, who may stay overnight with the charge nurse's knowledge."
+  },
+  {
+   "id": 7,
+   "claim": "Where a track is installed, the overhead hoist is preferred because it saves both time and room compared with the portable model.",
+   "file": "07-training-guide.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Staff often assume the ceiling hoist is slower than the mobile one. In practice it is quicker to use and needs less floor space, so choose it whenever the room has a track."
+  },
+  {
+   "id": 8,
+   "claim": "The former sister judged meals from the earlier on-site kitchen superior to the present ones, which are brought in from elsewhere and have lost their heat.",
+   "file": "08-interview-notes.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "People praise the new kitchen, but the food was better from the old one. It was cooked downstairs and reached us hot. Now it travels from Harrow Bridge and arrives lukewarm."
+  },
+  {
+   "id": 9,
+   "claim": "Trustees were told that resurfacing of the parking area would come last, after the maternity roof and then the outpatients' waiting space had been dealt with.",
+   "file": "09-minutes-of-a-meeting.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The chair confirmed the revised programme: the roof over maternity will be repaired first, the outpatient waiting room refurbished second, and the car park resurfaced only once both are complete."
+  },
+  {
+   "id": 10,
+   "claim": "After the October load test, the backup generator's tank was only a little over half full, prompting an order for more diesel.",
+   "file": "10-maintenance-log.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Ran standby generator under load for ninety minutes, no faults. Diesel tank dipped afterwards at 1,150 litres, down from full capacity of 2,000. Refill order placed with the depot."
+  },
+  {
+   "id": 11,
+   "claim": "The redecoration of the young patients' waiting area covered the ceiling too, painting over an old stain that had long since dried.",
+   "file": "11-maintenance-log.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Repainted walls and door frames in the children's waiting room and refitted skirting. Ceiling left unpainted: brown stain near the window is still damp, so source of leak must be found first."
+  },
+  {
+   "id": 12,
+   "claim": "Bringing electronic records into use throughout the hospital was a process lasting more than a year.",
+   "file": "12-training-guide.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Do not be discouraged if the electronic records system feels unfamiliar. Introducing it across all departments took fourteen months, and even experienced staff needed repeated refresher sessions during that period."
+  },
+  {
+   "id": 13,
+   "claim": "According to the linen supplier, the blended sheets carry a somewhat higher price yet last about two times as long through laundering as all-cotton ones.",
+   "file": "13-letter-from-a-supplier.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "You asked about switching fabrics. Our polycotton sheets cost slightly more per piece than the pure cotton ones, but they withstand roughly twice as many washes before needing replacement."
+  },
+  {
+   "id": 14,
+   "claim": "The July check found the more recently fitted pump performing worse than its older partner, with shaking and higher electrical draw.",
+   "file": "14-maintenance-log.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Checked both circulation pumps. Pump A, the older unit, is running cool and quiet. Pump B, installed last year, is vibrating and drawing noticeably more current than A. Supplier to be contacted."
+  },
+  {
+   "id": 15,
+   "claim": "Water damage kept the staff canteen out of action for only about a fortnight, during which volunteers provided refreshments.",
+   "file": "15-minutes-of-a-meeting.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Ms. Orla Penrose reported that the staff canteen, shut after the burst pipe on 4 September, reopened on 16 October. She thanked volunteers who ran the tea trolley in the meantime."
+  },
+  {
+   "id": 16,
+   "claim": "Custody of each ward's controlled drug keys rests with whichever nurse is leading the shift.",
+   "file": "16-internal-memo.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "From Monday, the keys to the controlled drugs cabinet on each ward are to be held by the nurse in charge of the shift, not by the ward clerk or the visiting pharmacist."
+  },
+  {
+   "id": 17,
+   "claim": "In the phone upgrade, office staff are to be moved over only after emergency and inpatient areas have changed and clinical problems are fixed.",
+   "file": "17-internal-memo.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The new telephone system goes live in the emergency department first, followed by the wards a week later. Administrative offices will be switched last, once any faults on clinical lines are resolved."
+  },
+  {
+   "id": 18,
+   "claim": "Three parked cars were caught up in the reversing accident by the ambulance bay, though nobody was hurt and the van came away unmarked.",
+   "file": "18-incident-report.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "A delivery van reversing near the ambulance bay struck a parked car, which was pushed into two others. No one was injured. The van itself sustained no visible damage."
+  },
+  {
+   "id": 19,
+   "claim": "Even after bleeding the radiators, side room 6 remained several degrees colder than the day room that shares its heating loop.",
+   "file": "19-maintenance-log.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Radiators bled on second floor. Afterwards the day room measured 22 degrees but side room 6 only 17, although both are on the same circuit. Suspect a sludge blockage at side room."
+  },
+  {
+   "id": 20,
+   "claim": "In the latest quarter, Cedar Ward patients fell far more often during the day than overnight, unlike in the three months before.",
+   "file": "20-incident-report.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Of the falls recorded on Cedar Ward this quarter, night shifts accounted for considerably more than day shifts, reversing the pattern seen in the previous quarter. Most occurred on the way to toilets."
+  },
+  {
+   "id": 21,
+   "claim": "Keeping the spill kits replenished and inspected is the job of whoever supervises the porters, with those who use one obliged to flag it.",
+   "file": "21-incident-report.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Following the pharmacy corridor spill, it was confirmed that restocking and checking the spill kits falls to the portering supervisor, not to pharmacy staff or the domestic team, although any user must report a kit they have opened."
+  },
+  {
+   "id": 22,
+   "claim": "Staff looking after a patient with diarrhoea are required to wash with soap rather than rely on sanitiser, regardless of glove use.",
+   "file": "22-training-guide.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Alcohol gel is acceptable between patient contacts when hands look clean. It must not replace soap and water when caring for anyone with diarrhoea, even if gloves were worn throughout."
+  },
+  {
+   "id": 23,
+   "claim": "The first operating theatre was unavailable for about ten days while its ventilation motor was replaced and checked.",
+   "file": "23-maintenance-log.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Fan motor in Theatre 1 ventilation failed Monday morning. Temporary repair not possible. New motor fitted and airflow certified the following Thursday week, when theatre was handed back for use."
+  },
+  {
+   "id": 24,
+   "claim": "The quarrel with the laundry firm about missing linen dragged on for more than two and a half years if it closed in August 2025.",
+   "file": "24-internal-memo.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "I am pleased to report that the disagreement with our laundry contractor over lost items, which began in January 2023, was finally settled this August. No further deductions will be made."
+  },
+  {
+   "id": 25,
+   "claim": "New volunteers typically need around six months to become fully inducted, combining weekend sessions with supervised ward time.",
+   "file": "25-training-guide.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Before helping on the wards, each volunteer completes induction. This consists of three Saturday mornings, followed by two supervised shifts. Most people finish the whole process within a month."
+  },
+  {
+   "id": 26,
+   "claim": "The supplier planned for the bed frames to reach the hospital first, with mattresses following once they left the factory.",
+   "file": "26-letter-from-a-supplier.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "We will deliver the twelve mattresses ahead of the bed frames, since the frames are still at the factory. Side rails will follow last, about a fortnight after the frames arrive."
+  },
+  {
+   "id": 27,
+   "claim": "Sealed single portions were written into the catering agreement because allergic patients had been exposed to contaminants when food was served from open trolleys.",
+   "file": "27-contract-annex.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "The contractor shall supply all ward meals in individually sealed trays. This requirement is introduced following two cases in which patients with allergies received food contaminated during open trolley service."
+  },
+  {
+   "id": 28,
+   "claim": "During the winter months the ramp used by ambulances gets salted nightly whatever the weather, whereas the front path depends on a cold forecast.",
+   "file": "28-maintenance-log.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Note for weekend cover: grit the main entrance path only if the forecast shows below 2 degrees overnight. The ambulance ramp is to be gritted every evening from November to March regardless."
+  },
+  {
+   "id": 29,
+   "claim": "The broken sterilizer was back in service after roughly seven and a half hours.",
+   "file": "29-maintenance-log.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "Autoclave door seal failed at 07:40. Engineer from Bramford attended, fitted new seal and ran two test cycles. Unit returned to sterile services at 15:10 the same day."
+  },
+  {
+   "id": 30,
+   "claim": "The gas supplier agreed to raise the monthly oxygen supply by fifteen cylinders, with free removal of the empties.",
+   "file": "30-letter-from-a-supplier.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "Under the revised schedule we shall deliver forty oxygen cylinders each month instead of the previous twenty-five. Empty cylinders will be collected on the same visit, at no additional charge."
+  },
+  {
+   "id": 31,
+   "claim": "Clinical staff had to work on paper for more than a full day while the computer network was unavailable.",
+   "file": "31-incident-report.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The hospital network went down at 22:15 on Friday. Staff reverted to paper charts until service was restored at 04:45 on Saturday. No patient harm has been identified."
+  },
+  {
+   "id": 32,
+   "claim": "Financial pressure led management to push back buying a new X-ray machine, while still funding the pumps and call system.",
+   "file": "32-internal-memo.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Given the shortfall, we will proceed with new infusion pumps and the nurse call upgrade. Replacement of the X-ray unit is postponed to next financial year; it will be serviced meanwhile."
+  },
+  {
+   "id": 33,
+   "claim": "Replacing the laundry's flat roof was finished in under two weeks, despite a brief weather interruption.",
+   "file": "33-maintenance-log.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Contractors began stripping the flat roof above the laundry on 8 May. Membrane laid and signed off on 19 May. Two days lost to rain, otherwise no delays."
+  },
+  {
+   "id": 34,
+   "claim": "The call to police came after both the ward and the outdoor areas had already been searched for the absent patient.",
+   "file": "34-incident-report.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "On finding the bed empty, the nurse searched the ward, then alerted the porters, who checked the grounds. Police were telephoned only afterwards, shortly before the patient was found in the chapel."
+  },
+  {
+   "id": 35,
+   "claim": "The contaminated ward shower was out of use for nearly two months before repeat testing allowed it to reopen.",
+   "file": "35-maintenance-log.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Shower on Alder Ward closed 3 March after positive legionella sample. Pipework disinfected and resampled twice. Second clear result received and shower reopened 28 April."
+  },
+  {
+   "id": 36,
+   "claim": "According to the ex-administrator, unreliable lift service was the chief motive for relocating the maternity unit downstairs.",
+   "file": "36-interview-notes.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "We moved maternity to the ground floor mainly because the lift kept breaking. Nobody wanted a woman in labour carried up the stairs again. The extra space was just a bonus."
+  },
+  {
+   "id": 37,
+   "claim": "The hospital keeps a quartet of crash carts, spread across emergency, post-operative recovery and both ward levels.",
+   "file": "37-training-guide.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Learn where the resuscitation trolleys are before your first shift. There are four: one in the emergency department, one in theatre recovery, and one on each of the two inpatient floors."
+  },
+  {
+   "id": 38,
+   "claim": "The kitchen was cited for a handful of shortcomings, five in all, but was allowed to stay open pending a follow-up visit.",
+   "file": "38-inspection-report.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Inspectors recorded five breaches in the main kitchen, among them a torn fridge seal and missing temperature records. None was judged serious enough to require closure. Reinspection is due in six weeks."
+  },
+  {
+   "id": 39,
+   "claim": "The Birch Ward call system check omitted the emergency cords in the bathrooms, which were in use at the time, leaving them for later.",
+   "file": "39-maintenance-log.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Tested call buttons in all bays and side rooms on Birch Ward; two replaced. Bathroom pull cords not tested as rooms were occupied throughout visit. To be completed Friday."
+  },
+  {
+   "id": 40,
+   "claim": "Visiting therapy dogs are permitted only with same-day consent from the sister and where nobody nearby is allergic or unwilling.",
+   "file": "40-minutes-of-a-meeting.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "Members approved therapy dog visits to inpatient wards, provided the ward sister agrees on the day and no patient in the bay has a recorded allergy or objects."
+  }
+ ]
+}

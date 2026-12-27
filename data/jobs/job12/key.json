@@ -1,0 +1,406 @@
+{
+ "job": "job12",
+ "subject": "the flood defences of the village of Nether Quay",
+ "claims": [
+  {
+   "id": 1,
+   "claim": "Stone protection was to be the final stage at Eel Stairs, following a clay core that could not be started until the steel piling had been finished.",
+   "file": "01-contract-annex.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "The Contractor shall drive the sheet piles along the Eel Stairs section first. Placing of the clay core shall begin only after piling is complete, and the stone facing shall be laid last."
+  },
+  {
+   "id": 2,
+   "claim": "According to Penhallow, the autumn flood reached a greater depth in Chapel Lane than the better-known Candlemas one, yet receded more quickly.",
+   "file": "02-interview-notes.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "People always talk about the Candlemas flood, but the one in the autumn of my second year as warden was worse. The water in Chapel Lane stood a good hand higher, though it drained away sooner."
+  },
+  {
+   "id": 3,
+   "claim": "With the outfall flap closed, the backup diesel unit could be run only if the engineer on duty had already diverted flow by opening the penstock to Gannet Dyke.",
+   "file": "03-maintenance-log.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Reminder entered for all attendants: the reserve diesel pump is not to be started while the outfall flap is shut, unless the duty engineer has first opened the relief penstock into Gannet Dyke."
+  },
+  {
+   "id": 4,
+   "claim": "The harbour master could hold the gate open past the usual 4.2 m trigger, up to a reading of 4.5 m, only when a boat was being unloaded at the quay.",
+   "file": "04-incident-report.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Standing instructions require the quay gate to be closed when the tide gauge reads 4.2 metres, except where a vessel is discharging alongside, in which case the harbour master may delay closure until 4.5 metres."
+  },
+  {
+   "id": 5,
+   "claim": "More than half of the surveyed north wall needed its mortar joints renewed ahead of winter.",
+   "file": "05-survey-summary.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Of the 312 metres of masonry wall examined between the lifeboat slip and Curlew Point, 78 metres showed open or missing joints requiring repointing before the winter."
+  },
+  {
+   "id": 6,
+   "claim": "The clerk found the ready supply of sandbags to be only around two thirds of the agreed target, even before allowing for damaged ones.",
+   "file": "06-internal-memo.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "I have counted the store behind the village hall. We hold 640 filled sandbags, well short of the 1,000 the committee resolved to keep ready, and about fifty of those have split."
+  },
+  {
+   "id": 7,
+   "claim": "Erecting the removable barrier in Fore Street called for half a dozen volunteers, one of whom acted as lookout.",
+   "file": "07-training-guide.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Never attempt to fit the demountable barrier at Fore Street short-handed. A full team is six people: two to carry planks, two to seat them, one to tighten clamps and one to watch the water."
+  },
+  {
+   "id": 8,
+   "claim": "The Saltings gate was considerably harder to wind than the one at Miller's Cut.",
+   "file": "08-training-guide.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Trainees should expect the Miller's Cut sluice to need far more effort than the Saltings sluice. Its screw thread is older and coarser, so allow extra time and never force the wheel with a bar."
+  },
+  {
+   "id": 9,
+   "claim": "Once the works were finished, keeping the Gannet Dyke grilles free of rubbish fell to the parish, not the drainage authority.",
+   "file": "09-contract-annex.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Following completion, clearing of weed and debris from the culvert screens at Gannet Dyke shall rest with the Parish Council. The Drainage Board retains responsibility only for structural repair of the screens and headwall."
+  },
+  {
+   "id": 10,
+   "claim": "Despite being much newer, the west valve's seal had deteriorated further than its counterpart on the east.",
+   "file": "10-maintenance-log.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "Both seals inspected today. The seal on the western flap, fitted only last spring, is already more badly perished than the eastern one, which has been in service for six years."
+  },
+  {
+   "id": 11,
+   "claim": "Automatic tide data were unavailable for about ten weeks, forcing staff to take manual readings.",
+   "file": "11-internal-memo.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "For the record, the remote tide gauge sent no readings from 3 February until 17 April. During that whole period attendants had to read the staff board by eye and telephone the figures through."
+  },
+  {
+   "id": 12,
+   "claim": "Members put off lifting the level of the Curlew Point path until the next year's budget, awaiting more costing.",
+   "file": "12-minutes-of-a-meeting.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The committee approved repairs to the slipway wall and the new warning siren. Raising of the footpath along Curlew Point was deferred to the following financial year pending a further estimate."
+  },
+  {
+   "id": 13,
+   "claim": "It took roughly eight and a half hours of continuous effort to plug the gap in the bank.",
+   "file": "13-incident-report.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The bank gave way shortly after 1 a.m. Volunteers and two farm trailers of stone worked without pause, and the gap was finally closed at about half past nine the same morning."
+  },
+  {
+   "id": 14,
+   "claim": "Waves breaking over the quay were a much larger cause of the flooded cellars than water returning up the old drain.",
+   "file": "14-incident-report.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Although residents blamed waves coming over the quay, far more water entered the cellars by backing up through the old surface drain than by overtopping, which wetted only the pavement outside numbers 2 to 5."
+  },
+  {
+   "id": 15,
+   "claim": "Local donations covered about seventy per cent of the siren's cost, with the council paying the remainder.",
+   "file": "15-internal-memo.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The collection for the new siren has now closed. Households and the two public houses gave £2,870 between them, against a purchase and fitting price of £4,100, leaving the council to find the balance."
+  },
+  {
+   "id": 16,
+   "claim": "The merchant switched to larch because damage to its premises had destroyed the dried oak and unseasoned oak was liable to distort.",
+   "file": "16-letter-from-a-supplier.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "We have supplied the stop planks in larch rather than the oak first discussed. Our seasoned oak was lost when the yard roof failed, and green oak would certainly have warped in your grooves."
+  },
+  {
+   "id": 17,
+   "claim": "Unless communication with the duty officer had failed, the warden needed that officer's consent before raising the alarm.",
+   "file": "17-incident-report.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The warden may sound the siren on their own authority only if the telephone line to the duty officer is dead. At all other times the officer's agreement must be obtained first."
+  },
+  {
+   "id": 18,
+   "claim": "Trethewey said the wall was curved in order to preserve the garden belonging to the Customs House.",
+   "file": "18-interview-notes.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Folk think we bent the new wall to spare the Customs House garden. Not so. We curved it because trial pits struck soft black mud on the straight line, and it would never have borne the weight."
+  },
+  {
+   "id": 19,
+   "claim": "Ridgeway Marine put in the cheaper bid and also promised to finish ahead of Pascoe Brothers.",
+   "file": "19-minutes-of-a-meeting.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The chairman reported that the tender from Pascoe Brothers was lower than that from Ridgeway Marine, but that Ridgeway offered to finish some five weeks sooner. Members asked for both to be circulated."
+  },
+  {
+   "id": 20,
+   "claim": "Fewer than half of the homes with doorsteps under the record tide level lacked an upper floor for refuge.",
+   "file": "20-survey-summary.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Levels were taken at every doorstep below the church. Forty-seven dwellings have thresholds lower than the highest recorded tide, and nineteen of these have no upstairs room to which occupants could retreat."
+  },
+  {
+   "id": 21,
+   "claim": "A different grease was adopted for the gate hinges after the previous one leached into the water and spoiled fishing gear.",
+   "file": "21-maintenance-log.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Changed from the usual black grease to a pale marine compound on the hinge pins. This is because the old grease was washing out into the harbour and the fishermen complained of fouled keep-pots."
+  },
+  {
+   "id": 22,
+   "claim": "The inspector advised against filling the joints because drainage through them relieved water pressure that might otherwise push the stonework out.",
+   "file": "22-inspection-report.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Grouting the loose revetment blocks is not recommended. The open joints let water escape from behind the slope as the tide falls, and sealing them would trap pressure that could burst the facing outwards."
+  },
+  {
+   "id": 23,
+   "claim": "Grazing on the east embankment was allowed all year, apart from spells when a downpour had left the grass surface soft.",
+   "file": "23-maintenance-log.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Note for the tenant: sheep may graze the eastern bank at any season except after heavy rain, when they must be moved to the back meadow until the turf is firm underfoot again."
+  },
+  {
+   "id": 24,
+   "claim": "The outfall overran its programme by only about two weeks owing to the late arrival of pipes.",
+   "file": "24-contract-annex.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The Employer grants an extension for the new outfall. Work due to finish on 30 June was not completed until 21 September, the delay being attributed to late delivery of the precast pipe sections."
+  },
+  {
+   "id": 25,
+   "claim": "The clerk was authorised to spend up to £500 on materials at any time, whether or not a flood warning had been issued.",
+   "file": "25-minutes-of-a-meeting.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Resolved that the clerk may order materials up to £500 without a vote, provided that a flood warning is in force and at least one committee member has been told beforehand."
+  },
+  {
+   "id": 26,
+   "claim": "Water spilling over the top eroded the crest first, and this subsequently undermined the slope and the toe stones.",
+   "file": "26-inspection-report.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The evidence indicates that the toe stones were dislodged first. The turf above then slumped for want of support, and only afterwards did overtopping scour the crest."
+  },
+  {
+   "id": 27,
+   "claim": "Concern that the mooring chain was damaging the fresh pipework, rather than the weather outlook, led to the barge being shifted.",
+   "file": "27-incident-report.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The foreman ordered the stone barge away from the outfall on the evening tide. He did so not on account of the forecast but because its anchor chain was chafing the newly laid pipe."
+  },
+  {
+   "id": 28,
+   "claim": "Crago said a solitary night visit to the sluice was permitted only when levels had reached the danger line and no colleague could be raised.",
+   "file": "28-interview-notes.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "We weren't supposed to go down to the sluice alone after dark. The one exception was if the water was already at the red mark and nobody answered; then you went, but you took the whistle."
+  },
+  {
+   "id": 29,
+   "claim": "The maker would honour the impeller warranty only where documented cleaning of the intake grille had taken place every week or more often.",
+   "file": "29-letter-from-a-supplier.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "Our two-year guarantee on the replacement impeller holds good only if the intake screen is cleared at least weekly and the record of clearing can be produced. Damage from shingle is otherwise not covered."
+  },
+  {
+   "id": 30,
+   "claim": "Nance remembered a power failure preceding the alarm, with the sea only seen topping the quay later.",
+   "file": "30-interview-notes.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "First the lamps went out all along Fore Street. I was pulling my boots on when the siren started, and it wasn't until we reached the chapel that we saw water coming over the quay."
+  },
+  {
+   "id": 31,
+   "claim": "The gate remained immovable for nearly four days before a fitter released it.",
+   "file": "31-incident-report.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The penstock stuck half open on Monday evening and could not be moved until a fitter freed the spindle on Friday afternoon. Tides in the interval were fortunately small."
+  },
+  {
+   "id": 32,
+   "claim": "Wardens were to check on the Harbour Cottages residents before erecting the barrier, leaving the call to the school until last.",
+   "file": "32-training-guide.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "On receiving an amber warning, call first at Harbour Cottages, where residents are least mobile. Next fit the Fore Street planks, and only then telephone the school to open it as a refuge."
+  },
+  {
+   "id": 33,
+   "claim": "Despite its poorer appearance, the north support was in better structural shape than the south, which had a hollow behind it.",
+   "file": "33-inspection-report.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The northern abutment, though visibly stained and mossy, is structurally sounder than the southern. Probing of the southern side found a void behind the lower courses extending nearly half a metre."
+  },
+  {
+   "id": 34,
+   "claim": "Vyvyan favoured the chapel site because a store at the harbour would have been flooded before anywhere else.",
+   "file": "34-interview-notes.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "I pushed for the sandbag store to go by the chapel rather than the harbour. Cost never came into it; the harbour shed was the first place to go under water, so what use would it be?"
+  },
+  {
+   "id": 35,
+   "claim": "The bell was kept as a backup chiefly because, unlike the siren, it would still work during a power cut.",
+   "file": "35-minutes-of-a-meeting.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "It was agreed to retain the chapel bell as a second alarm. Members were moved less by sentiment than by the fact that it needs no electricity, which the new siren does."
+  },
+  {
+   "id": 36,
+   "claim": "The quarry's shipment omitted the shaped capping stones, which were to follow overland in the spring.",
+   "file": "36-letter-from-a-supplier.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The barge leaving this week carries all of your armour stone. We have left off the dressed coping blocks, which are not yet cut, and will send them by road after Easter."
+  },
+  {
+   "id": 37,
+   "claim": "Clearing silt from the harbour channel was not part of this contract and was to be procured afterwards.",
+   "file": "37-contract-annex.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "For the avoidance of doubt, the Works include rebuilding the slipway wall and renewing both flap valves. Dredging of the harbour channel is excluded and will be let separately at a later date."
+  },
+  {
+   "id": 38,
+   "claim": "Purchasing a used pump, maintenance included, was reckoned cheaper than renting a portable unit over the winter.",
+   "file": "38-minutes-of-a-meeting.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The treasurer noted that hiring a mobile pump for the winter would cost more than buying a second-hand one outright, even allowing for a year's servicing. The committee asked for a condition report."
+  },
+  {
+   "id": 39,
+   "claim": "The guidance required a minimum stock of roughly 120 litres of pump fuel to be on hand before work with the pumps started, set aside solely for that purpose.",
+   "file": "39-training-guide.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Before any pumping session begins, trainees must confirm that the store holds at least six full jerrycans of diesel. Each contains twenty litres, and this reserve is not to be drawn on for other parish machinery."
+  },
+  {
+   "id": 40,
+   "claim": "The supplier's suggested fabric resisted tearing by sharp stone better than the earlier one, at the price of poorer drainage.",
+   "file": "40-letter-from-a-supplier.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "The heavier membrane we now propose is stronger against puncture than the grade you ordered before, but it lets water through more slowly. Please ask your engineer whether that is acceptable behind the revetment."
+  }
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "job": "job02",
+ "subject": "the restoration of the covered market in Sant Aldric",
+ "claims": [
+  {
+   "id": 1,
+   "claim": "According to one trader, reglazing reversed the old pattern, leaving the area where fishmongers sell noisier than the dairy section.",
+   "file": "01-interview-notes.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Berta Quillon said the fish aisle had become noticeably louder than the cheese aisle since the glazed roof panels were fitted, although before the works it had always been the quieter of the two."
+  },
+  {
+   "id": 2,
+   "claim": "With the nave scaffolded, vehicles are allowed inside only in the early hours, before 07:00, and must be guided by a person on foot.",
+   "file": "02-incident-report.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Delivery vans may not enter the market hall while scaffolding stands in the nave, except before seven in the morning and only when a banksman walks ahead of the vehicle. The driver on 14 May had no escort."
+  },
+  {
+   "id": 3,
+   "claim": "Analysis suggests the rusting of the embedded metal was a late consequence of water getting into fissures that already existed over the arches.",
+   "file": "03-survey-summary.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "Mortar analysis indicates that the cracks above the north arches opened first, rainwater then entered through them, and only afterwards did the iron cramps corrode and split the surrounding stone."
+  },
+  {
+   "id": 4,
+   "claim": "In March, the question of what to do about redecorating the tower with the clock was put off pending laboratory results on its paint.",
+   "file": "04-minutes-of-a-meeting.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The committee approved the new drainage and the slate order but deferred any decision on repainting the clock tower until the paint analysis had been received from the laboratory in Verenne."
+  },
+  {
+   "id": 5,
+   "claim": "Because of the limit on grant money, refurbishing the lavatories was left out of the initial stage and postponed to a possible later funding round.",
+   "file": "05-minutes-of-a-meeting.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Mr Ferrand noted that the public toilets had been removed from the first phase of works to keep within the grant ceiling, and would be reconsidered when the second round of funding opened."
+  },
+  {
+   "id": 6,
+   "claim": "Keeping rain out of uncovered sections of roof is the job of the slating contractor until the work there is accepted.",
+   "file": "06-contract-annex.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Responsibility for temporary weatherproofing of open roof bays rests with the scaffolding firm, Tressol Frères, and not with the roofing contractor, from the erection of each bay until its slates are signed off."
+  },
+  {
+   "id": 7,
+   "claim": "The quarry can currently supply just three quarters of the roofing slate requested for the southern slope.",
+   "file": "07-letter-from-a-supplier.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "We regret that of the 12,000 slates ordered for the south pitch, we can deliver only 9,000 this quarter. The remainder will follow once the lower gallery of our quarry reopens."
+  },
+  {
+   "id": 8,
+   "claim": "The historic supports are being retained since measurements confirmed they remain structurally sound enough to bear the roof.",
+   "file": "08-inspection-report.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "It was decided to repair the original cast-iron columns rather than replace them, because ultrasonic testing showed the metal walls were still thick enough to carry the roof load with a comfortable margin."
+  },
+  {
+   "id": 9,
+   "claim": "The glazier shaped each sheet first, heat-treated it next, and only then added the decorative edging.",
+   "file": "09-letter-from-a-supplier.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "Please note that we cut the replacement panes to your templates before toughening them, since toughened glass cannot be cut. The etched border was applied last, after the panes returned from the furnace."
+  },
+  {
+   "id": 10,
+   "claim": "The interim site in the square provides space for fewer than fifty sellers' stands, compared with 54 inside the hall.",
+   "file": "10-internal-memo.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The temporary market in Place Orvane will have 46 stalls. This is eight fewer than the hall normally holds, so some part-week traders will be asked to share a pitch."
+  },
+  {
+   "id": 11,
+   "claim": "Two-way radios were chosen since mobile reception fails in the vaults under the hall.",
+   "file": "11-training-guide.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Stewards carry handheld radios instead of relying on mobile phones because the thick stone cellars beneath the market block the phone signal, and a warning from below might otherwise never reach the surface."
+  },
+  {
+   "id": 12,
+   "claim": "It took three days of non-stop pumping to drain the water from the western basement.",
+   "file": "12-maintenance-log.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "Pumping of the flooded west cellar began on Monday 3 February at 08:00 and the floor was declared dry on Thursday 6 February at 08:00, with both pumps running continuously."
+  },
+  {
+   "id": 13,
+   "claim": "The lodge used by the caretaker was left unassessed because it could not be entered, and will be looked at later in the year.",
+   "file": "13-survey-summary.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "The survey covered the hall, galleries and cellars but did not examine the caretaker's lodge, which was locked throughout the visit and has been scheduled for a separate inspection in the autumn."
+  },
+  {
+   "id": 14,
+   "claim": "Early public access upstairs is permitted with an interim barrier guarding only the damaged stretches of the balustrade.",
+   "file": "14-inspection-report.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The upper gallery may be opened to the public before the balustrade is fully restored only if a temporary rail at least 1.1 metres high is fixed along its entire length."
+  },
+  {
+   "id": 15,
+   "claim": "Rot is worse in the timbers on the east side than on the weather-facing west side.",
+   "file": "15-inspection-report.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Decay in the eastern trusses is considerably more advanced than in the western ones, even though the western side is more exposed to the prevailing rain. A long-blocked gutter on the east explains the difference."
+  },
+  {
+   "id": 16,
+   "claim": "Approval to change the southern entrance took roughly six months to come through.",
+   "file": "16-internal-memo.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The heritage consent for altering the south doors, submitted in early April, was not granted until the end of September. Please allow for similar waiting times in any further applications."
+  },
+  {
+   "id": 17,
+   "claim": "Only around a quarter of respondents reached the market by walking.",
+   "file": "17-survey-summary.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Of the 620 shoppers questioned on the two survey Saturdays, just under two thirds said they had walked to the market, while most of the others had come by bus or bicycle."
+  },
+  {
+   "id": 18,
+   "claim": "When the market is open for business, welding needs same-day written clearance from the fire officer plus a dedicated fire watcher.",
+   "file": "18-internal-memo.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "No welding is permitted inside the hall on trading days unless the fire officer has issued a written permit that morning and a second worker stands by with an extinguisher for the whole task."
+  },
+  {
+   "id": 19,
+   "claim": "A local clockmaking household, not the building's caretaker, voluntarily kept the timepiece wound each week.",
+   "file": "19-interview-notes.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Osric Vaunel recalled that winding the market clock was never the caretaker's job. The Aubrac family of watchmakers did it every Sunday, unpaid, until their shop closed."
+  },
+  {
+   "id": 20,
+   "claim": "Looking after the access slopes, ice treatment included, is a duty of the association representing stallholders.",
+   "file": "20-survey-summary.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Respondents often assumed the traders' association maintains the entrance ramps, but upkeep, including winter gritting, falls to the municipal roads department under an arrangement dating from before the restoration."
+  },
+  {
+   "id": 21,
+   "claim": "The supplier switched binders because moisture low in the masonry would have prevented the original material from hardening.",
+   "file": "21-letter-from-a-supplier.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "We have substituted a natural hydraulic lime for the pure lime putty first specified, as your walls remain damp at the base and putty would fail to set properly in those conditions."
+  },
+  {
+   "id": 22,
+   "claim": "Power was cut before anything else, help was summoned second, and the water supply was stopped last.",
+   "file": "22-incident-report.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "The night guard first shut off the electricity to the south aisle, then telephoned the duty plumber, and only after that call went to close the water valve in the cellar."
+  },
+  {
+   "id": 23,
+   "claim": "Safety underfoot in wet conditions was the main grounds for preferring granite where fish is sold.",
+   "file": "23-minutes-of-a-meeting.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Members chose granite setts over polished limestone for the fish hall floor, chiefly because the limestone becomes dangerously slippery when wet. Cost was discussed but was not considered decisive."
+  },
+  {
+   "id": 24,
+   "claim": "The ironworks sent the gates off before it had received the down payment.",
+   "file": "24-letter-from-a-supplier.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "The restored gates left our workshop on 9 June. Your deposit reached us a week later, on 16 June, although our terms require it before despatch; we made an exception for the festival."
+  },
+  {
+   "id": 25,
+   "claim": "Getting one's old spot back depends on attending the interim site on no fewer than 50 percent of the days it runs.",
+   "file": "25-survey-summary.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Traders keep the right to return to their former pitch after the works, provided they have traded at the temporary market for at least half of its opening days."
+  },
+  {
+   "id": 26,
+   "claim": "Underground visits require a minimum of two guides, even for a tiny party.",
+   "file": "26-training-guide.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Volunteers may take visitors into the cellars only when at least two guides are present, one leading and one at the rear. A lone guide must keep the group upstairs, however small it is."
+  },
+  {
+   "id": 27,
+   "claim": "The agreed programme runs drainage testing first, then dismantling of the scaffold, and finally the new pavement.",
+   "file": "27-contract-annex.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The contractor shall complete and test the new drains before any scaffolding is struck from the roof, and repaving of the surrounding pavement shall begin only after the scaffolding has been removed."
+  },
+  {
+   "id": 28,
+   "claim": "Just over a dozen broken sheets of glass were renewed in the lantern, most of them facing south.",
+   "file": "28-maintenance-log.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Replaced fourteen cracked panes in the roof lantern, eleven on the south face and three on the north. All other glazing checked and resealed where the putty had lifted."
+  },
+  {
+   "id": 29,
+   "claim": "The road was shut to vehicles for around six weeks to accommodate lifting equipment.",
+   "file": "29-internal-memo.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "Rue des Tanneurs, closed for the crane on 2 March, reopened to traffic on 13 April. Shopkeepers have asked that any repeat closure be announced further in advance."
+  },
+  {
+   "id": 30,
+   "claim": "Labelling dismantled masonry matters mainly for billing, since the blocks are interchangeable and can go back anywhere.",
+   "file": "30-training-guide.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Every stone taken from the arches is numbered before it is moved, because each was individually shaped to its neighbours and will not sit correctly if returned to a different position."
+  },
+  {
+   "id": 31,
+   "claim": "About thirty kilos of material came down from above, damaging goods containers but injuring no one.",
+   "file": "31-incident-report.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "A section of ceiling plaster weighing roughly 30 kilograms fell onto the closed flower stall overnight. Two wooden crates were crushed; nobody was in the hall at the time."
+  },
+  {
+   "id": 32,
+   "claim": "The freight elevator was shut down because its motor had failed.",
+   "file": "32-maintenance-log.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Goods lift taken out of service today. The motor runs normally, but the lower door interlock can be forced open while the car is upstairs, leaving the shaft exposed."
+  },
+  {
+   "id": 33,
+   "claim": "Fresh plaster in the arcade cured for over a month before it was first coated.",
+   "file": "33-training-guide.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "On this site the new lime plaster in the arcade was left for five weeks before the first coat of limewash. Apprentices should expect a similar wait on the remaining bays."
+  },
+  {
+   "id": 34,
+   "claim": "General masonry carries a two-year guarantee after completion, with a longer one for the sculpted crowning stones of the arches.",
+   "file": "34-contract-annex.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The stonemason shall remedy at no charge any defect appearing within twenty-four months of handover. For the carved keystones alone, this period is extended to five years."
+  },
+  {
+   "id": 35,
+   "claim": "Disposal of food scraps now falls to the individual traders instead of the porters.",
+   "file": "35-survey-summary.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The survey found that since January each stallholder has been responsible for carrying their own organic waste to the compactor; the market porters now handle only cardboard and glass."
+  },
+  {
+   "id": 36,
+   "claim": "Pellerin's bid was both the cheaper one and the faster one.",
+   "file": "36-minutes-of-a-meeting.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The treasurer reported that the quotation from Atelier Sorel was lower than that from Maison Pellerin, but that Pellerin proposed to finish the carved stonework two months sooner."
+  },
+  {
+   "id": 37,
+   "claim": "Music played through speakers must end at 22:00, though acoustic acts have an extra hour.",
+   "file": "37-survey-summary.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Evening concerts in the hall are acceptable to most neighbouring residents and are permitted by the bylaw, provided amplified sound stops by ten o'clock; unamplified performances may continue until eleven."
+  },
+  {
+   "id": 38,
+   "claim": "The mason counted one more sculpted head than published sources record, making seventeen in all.",
+   "file": "38-interview-notes.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Ilke Varenholt said there are seventeen carved faces around the hall, not the sixteen listed in the old guidebook; the extra one was hidden behind a drainpipe on the west side."
+  },
+  {
+   "id": 39,
+   "claim": "Overhead radiant heating is dearer to fit yet cheaper to operate than blowing warm air.",
+   "file": "39-internal-memo.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Radiant panels above the stalls would cost more to install than warm-air blowers but considerably less to run, since the hall's height lets heated air escape upward before it benefits anyone."
+  },
+  {
+   "id": 40,
+   "claim": "Netting was installed to stop wind-blown leaves from entering the tower.",
+   "file": "40-maintenance-log.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Fitted fine mesh over the tower louvres. Droppings from roosting pigeons had been blocking the gutter below and staining the newly cleaned stone, so the openings are now closed to birds."
+  }
+ ]
+}

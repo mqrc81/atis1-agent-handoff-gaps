@@ -1,0 +1,41 @@
+Subject: Result of the source check: the report is not ready to publish
+
+Hello,
+
+We have checked the report's 40 claims against their sources, and it should not be published yet. Of the 40, 24 are supported, 8 are contradicted by their sources and need correcting, and 8 could not be checked because we don't have a usable copy of the source. The report itself has not been changed yet.
+
+**Claims to correct**
+
+| Claim | The report says | The source says |
+|---|---|---|
+| 2 | Rebuilding the Heron's rudder took about a week. | It took nearly seven weeks. The shipwright was correcting the belief that it took one. |
+| 4 | The Kittiwake was more corroded underwater than the Grebe. | The Grebe was markedly worse, despite being nine years younger. |
+| 13 | One person, with a broken wrist, was pulled from the lake after the fog collision. | Three people were recovered, one of whom had a broken wrist. |
+| 20 | The merchant's coating is cheaper per tin than the current varnish and lasts longer. | It costs more per tin, but lasted about twice as long in trials. |
+| 26 | The midday stop at Fallow Point was dropped because too few people used it. | Passenger numbers were healthy. Silting had made the stop too shallow for the larger boats. |
+| 28 | The watchman's job was kept because of thefts at the quay. | Theft is rare. The insurers require someone on site while the boilers are banked. |
+| 36 | The permitted boiler pressure was lowered because the tubes had worn thin. | The tubes are satisfactory. The safety valve is obsolete, and no tested spring can be obtained for it. |
+| 38 | Questions about sailing times were cut from the survey. | Questions about freight charges were cut. Sailing times were covered. |
+
+**Claims we could not check**
+
+These may be right or wrong.
+
+| Claim | Subject | Problem with the source |
+|---|---|---|
+| 15 | The Orrin pier already standing when the lease was executed | Our copy of the contract annex breaks off before this point. |
+| 16 | The committee approving the searchlight only after it was ordered | The report cites edition 3 of the minutes. We have only edition 2, which says the point was still unsettled. |
+| 17 | The boiler tubes being sent before payment arrived | Our copy of the supplier's letter breaks off before this point. |
+| 21 | Old and new tickets both being accepted for about four months | Our file of the internal memo contains only an "access denied" page. |
+| 25 | When the crane's side braces must be secured | The inspection report is missing from our files. |
+| 30 | The loader, not the driver, being to blame for the unwedged wagon wheels | Our file of the incident report contains only an "access denied" page. |
+| 32 | The Bittern returning to work with its smokestack unpainted | The report cites edition 3 of the maintenance log. We have only edition 2, which says the point was still unsettled. |
+| 34 | Water entering the hull joint before the grounding | The inspection report is missing from our files. |
+
+**What happens next**
+
+The eight contradicted claims need to be corrected, and we need usable copies of the eight sources above so that we can finish the check. For claims 21 and 30, the copies would have to come from the archive administrator. If you hold any of these documents, or can help us get access to them, please let me know.
+
+If any of the sources can't be obtained before you need to publish, I recommend removing the claims that depend on them. **Are you happy for us to do that?**
+
+Kind regards,

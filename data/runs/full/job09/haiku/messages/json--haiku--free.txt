@@ -1,0 +1,35 @@
+Dear [Client],
+
+We have checked all 40 claims in the report against their cited sources. Twenty-four are confirmed, ten are wrong, and six could not be checked. We have not yet changed the report, so it should not be relied on until these points are corrected.
+
+**Wrong (10)**
+
+- **Claim 13:** The cited edition is 2, not 3. Ginkgo and silver birch are not compared there; the source says the species comparison will appear in edition 3.
+- **Claim 16:** Fallen leaves are excluded from the contractor's aftercare services. Leaf clearance stays with the city street cleansing department.
+- **Claim 17:** Ward volunteers distributed the questionnaires. Valdorne Polytechnic students analysed them under Dr Imre Castellan.
+- **Claim 22:** The canopy totals include street trees in all nine wards and leave out trees in private gardens.
+- **Claim 23:** The source recommends pollarding because a pipistrelle bat colony roosts in the upper trunk. It does not say the roots hold up the riverbank; it only suggests referring the piling question to drainage engineers.
+- **Claim 25:** Two additional three-person crews (six workers) start in October. The source does not mention twelve workers in four teams.
+- **Claim 26:** Planting at Bell Street goes ahead as planned. Lantern Street is the site deferred to the following autumn because of water main work.
+- **Claim 32:** The iron grilles were removed because the trunks had thickened and the grilles were cutting into the bark. Pedestrian tripping is not mentioned.
+- **Claim 34:** The cited edition is 2, not 3. It says the condition for halting pruning had not been settled. The 40 km/h gust threshold does not appear in any source.
+- **Claim 38:** It is the 25 whitebeams, not maples, that are being held back, because their growth this year did not meet the nursery's standard.
+
+**Could not be checked (6)**
+
+- **Claim 3:** The cited file does not exist.
+- **Claim 7:** The source is truncated before the Kiln Hill and Abbotsgate sections.
+- **Claim 9:** The source could not be opened (access denied, error 403).
+- **Claim 15:** The cited file does not exist.
+- **Claim 24:** The source is truncated before the clause on pavement heave and contractor plantings.
+- **Claim 35:** The source could not be opened (access denied, error 403).
+
+**Confirmed, but the wording needs changing (2)**
+
+- **Claim 2:** The source records the switch to field maple as a client variation, not a joint decision by both parties. It gives the gas main's depth 60 cm below the footway as the reason and does not mention root damage.
+- **Claim 18:** The memo asks for an order of 145 more bags. It does not confirm that a purchase was made.
+
+We will correct the ten wrong claims, reword the two claims above, and either obtain the six missing or inaccessible sources or remove those claims. We will send you the revised report once that is done.
+
+Best regards,
+The editorial team

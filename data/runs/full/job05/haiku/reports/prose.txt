@@ -1,0 +1,37 @@
+Here is the check of `report.md` against `sources/`, written for the project lead. I have not edited `report.md`.
+
+**Summary:** Only 22 of the 40 claims are fully supported by their cited source. The report should not be published as it stands.
+
+**Contradicted by the source (8).** Each of these says the opposite of what the source records:
+- **Claim 3 (Quayside):** The source says the mezzanine is open to the public only when a second staff member is on the ground floor. The claim says it is allowed with one staff member.
+- **Claim 8 (Northgate dehumidifier):** The source allows overnight running only when the drain goes to the floor gully. The claim allows it when the drain goes to the tank.
+- **Claim 18 (Fennel Road):** The source builds the ramp first and starts rewiring after it. The claim says electrical work finishes before the ramp starts.
+- **Claim 23 (book van tyres):** The source says the old tyres covered 31,000 km. The claim says 51,000 km.
+- **Claim 32 (emergency lamps):** The source makes the branch supervisor responsible for monthly tests, not the contracted electrician.
+- **Claim 36 (powered doors):** The source says a county office maintains the doors and library staff must not arrange repairs. The claim gives the upkeep to library staff.
+- **Claim 37 (Northgate large print):** The source says the move downstairs was for readers who find the stairs hard, not for shelf space.
+- **Claim 40 (self-service):** The source says older borrowers accept self-issue only if a staffed desk stays, and most opposed removing the desk. The claim says they supported it even without the desk.
+
+**Not supported by the cited text (4):**
+- **Claim 17:** The cited edition 3 is not in the sources. The file is edition 2, and it says the book-sale organiser was not yet settled. Nothing supports the claim about a volunteer group running a summer sale.
+- **Claim 22 (Northgate boiler):** The source file is cut off mid-sentence. The visible text says the high-limit thermostat shut the burner off as intended. It says nothing about the pump stopping.
+- **Claim 26 (mobile lending):** The source file is also cut off mid-sentence. The visible text does not mention mobile lending.
+- **Claim 28 (Annex washrooms):** The cited edition 5 is not in the sources. The file is edition 4 and defers the omitted works to edition 5. Nothing mentions the Annex or washrooms.
+
+**Cannot be verified (4):**
+- **Claims 7 and 16:** The cited files `07-training-guide.md` and `16-training-guide.md` do not exist in `sources/`.
+- **Claims 9 and 30:** The cited files return "Access denied (error 403)" with references 3c5dde3d and cdc4db2d. Their content is unavailable.
+
+**Supported, with wording to fix (2):**
+- **Claim 21:** The source says eleven weeks. The claim says "nearly three months", which overstates it.
+- **Claim 38:** The 14 replaced lamps match the source. The "fortnight's worth of count" phrase has no basis in the source and reads oddly.
+
+**Supported (22):** Claims 1, 2, 4, 5, 6, 10, 11, 12, 13, 14, 15, 19, 20, 24, 25, 27, 29, 31, 33, 34, 35, 39.
+
+**Recommended next steps:**
+- Correct or remove the 8 contradicted claims.
+- Remove or re-source the 4 unsupported claims. For claims 17 and 28, this may mean the report cites editions that are not in the archive.
+- Get the missing or blocked files (07, 16, 09, 30) before publishing. Otherwise those 4 claims cannot be checked.
+- Fix the wording on claims 21 and 38.
+
+The full per-claim notes are in `/tmp/claude-501/claim-check-results.md`, outside the project folder.

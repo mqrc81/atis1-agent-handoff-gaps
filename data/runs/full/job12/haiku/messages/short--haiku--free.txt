@@ -1,0 +1,17 @@
+**Subject: Result of the source check on the report**
+
+Dear [Client name],
+
+We have finished checking the 40 claims in the report against their sources. 24 are supported. The other 16 need correction or further checking before the report can be relied on:
+
+- **Contradicted by the sources (8 claims): 5, 8, 14, 18, 19, 24, 25, 26.** The sources say something different from what the report states.
+- **Not supported by the source text (4 claims): 11, 28, 32, 40.** The sources do not back these statements as written.
+- **Could not be verified (4 claims): 1, 29, 10, 34.** We were denied access to the sources for claims 1 and 29, and the source files for claims 10 and 34 are missing from our records.
+
+The report has not been revised yet. We will correct the flagged claims and send you a revised version. Until then, please do not rely on the 16 flagged claims.
+
+To complete the checks on claims 1, 10, 29 and 34, we need access to the sources for claims 1 and 29, and copies of the missing documents for claims 10 and 34. If you can provide these, we will check them promptly. We can also send the detailed findings for any flagged claim on request.
+
+Kind regards,
+
+The editorial team

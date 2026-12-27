@@ -1,0 +1,42 @@
+Subject: Result of the source check on your report
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and it is not ready to publish yet. 24 claims are confirmed, 8 are wrong and need correcting, and 8 could not be checked because we did not have a usable copy of the source. The report itself has not been changed.
+
+**Claims to correct**
+
+| Claim | What the report says | What the source says |
+|---|---|---|
+| 3 | Volunteers are far more available in the daytime than at night | The reverse: 31% are available for weekday daytime calls, 78% for night calls |
+| 10 | Replacement jackets took about three months to arrive | They were ordered in the first week of February and arrived in late October, so between eight and nine months |
+| 14 | Spraying thatch from overhead is discouraged because soaked straw could bring down the roof timbers | It is ruled out because the straw sheds the water and the force of the jet scatters embers to neighbouring buildings. The weight of wet thatch is mentioned only separately, as a reason to watch for sagging timbers |
+| 17 | Councillors heard about the amalgamation before the Cray Wood firefighters | The firefighters were told first, then the parish council. The public was informed last, as the report says |
+| 21 | Servicing was complete except for the front brakes, which await a part | The front brake pads were replaced. The outstanding job is a sticking rear locker shutter, which awaits a new runner |
+| 26 | The new product is cheaper per drum and goes three times further | It costs more per drum. The threefold yield is correct |
+| 32 | All but two of the 18 returned devices were worth fixing | 11 can be repaired at modest cost, 5 are beyond economic repair and 2 had no fault |
+| 38 | Firefighters kit up faster at Thornmoor, thanks to its larger, better arranged room | They are faster at Ellerby, despite its smaller changing area, because each locker faces the appliance and nobody crosses another's path |
+
+**Claims we could not check**
+
+These may be right or wrong; we cannot say until we have the sources.
+
+| Claim | Subject | Problem | What we need |
+|---|---|---|---|
+| 7 | Drawing pond water with the small pump | File contains only an "access denied" page (reference 3cfe440f) | The inspection report, from the archive administrator |
+| 27 | Order of work on the reservoir | File contains only an "access denied" page (reference ddbe7922) | The contract annex, from the archive administrator |
+| 15 | Who logs crew going in with air sets | We have edition 3 of the training guide, but the report cites edition 4. Edition 3 says the point was not yet settled | Edition 4 |
+| 35 | Restrictions on the second saw | We have edition 3 of the maintenance log, but the report cites edition 4. Edition 3 says the point was not yet settled | Edition 4 |
+| 16 | Size of the first hose consignment | File missing | The supplier's letter |
+| 18 | Purpose of call signs | File missing | The training guide |
+| 28 | Machine withdrawn over damp air | File is cut off, and the surviving text does not mention this | A complete maintenance log |
+| 39 | Donated high-reach vehicle turned down | File is cut off, and the surviving text does not mention this | Complete meeting minutes |
+
+**What we need from you**
+
+1. Please confirm that you are happy for us to correct the eight wrong claims in line with the sources.
+2. Please send us the eight missing or incomplete documents, or tell us who can provide them. We recommend removing any of these claims that cannot be checked before publication.
+
+The other 24 claims match their sources and need no changes.
+
+Kind regards

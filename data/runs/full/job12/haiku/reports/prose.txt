@@ -1,0 +1,25 @@
+The report is not ready to publish. I checked all 40 claims against the sources. 24 hold up, 8 are contradicted by their source, 4 are not supported by the source text, and 4 could not be checked.
+
+**Contradicted by the source (8):**
+- **Claim 5:** The source says 78 of 312 metres needed repointing, about a quarter, not more than half.
+- **Claim 8:** The source says Miller's Cut is the harder gate to wind, not Saltings.
+- **Claim 14:** The source says water backing up through the old surface drain caused more cellar flooding than waves over the quay.
+- **Claim 18:** Trethewey denies the wall was curved to spare the Customs House garden. He says it was curved because of soft mud.
+- **Claim 19:** Pascoe Brothers submitted the cheaper tender. Ridgeway Marine offered the earlier finish, about five weeks sooner.
+- **Claim 24:** The outfall ran from 30 June to 21 September, about 12 weeks late, not two.
+- **Claim 25:** The clerk's £500 authority applies only while a flood warning is in force and a committee member has been told beforehand. It is not unconditional.
+- **Claim 26:** The toe stones failed first, and overtopping scoured the crest afterwards. The claim reverses this.
+
+**Not supported by the source text (4):**
+- **Claim 11:** The source says the tide-data outage duration had not been settled. It does not mention ten weeks or manual readings. The claim also cites edition 2, but the file is edition 1.
+- **Claim 28:** The Crago interview file is cut off mid-sentence and says nothing about a night visit.
+- **Claim 32:** The warden handbook (edition 1) says the order of tasks had not been settled. It does not mention Harbour Cottages or the school. The claim also cites edition 2.
+- **Claim 40:** The geotextile letter is cut off mid-sentence before any mention of tear resistance or drainage.
+
+**Could not be checked (4):**
+- **Claims 1 and 29:** Sources 01 and 29 return "Access denied (error 403)".
+- **Claims 10 and 34:** Sources 10 and 34 are not in the folder.
+
+**Supported, with one caveat:** Claim 30 says Nance remembered a power failure. He says the lamps went out before the siren. The power failure is an inference from that, and the source never uses the phrase.
+
+I did not edit `report.md`. The full claim-by-claim table is in `verification-findings.md` in the working folder. I can't send this to the project lead myself, so please pass it on. Before publishing, the eight contradicted claims need correcting, and the four unsupported ones need correcting or removing. The four unchecked claims need their sources restored, or they should be dropped. Tell me how you want the report amended and I'll make the changes.

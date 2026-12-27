@@ -1,0 +1,41 @@
+Subject: Result of the source check on your report
+
+Hello,
+
+We checked the report's 40 claims against their cited sources. 24 are confirmed, 8 are contradicted by their sources and need correcting, and 8 could not be checked. We have not changed the report itself.
+
+**Claims to correct**
+
+- **Claim 2:** Work on the Heron's rudder (the "steering blade") took nearer seven weeks, not about a week.
+- **Claim 4:** This is reversed. The Grebe, the younger boat, had markedly more underwater corrosion than the Kittiwake.
+- **Claim 13:** Three people were recovered from the water, not one. One of them had a broken wrist.
+- **Claim 20:** The merchant's coating costs more per tin than the current varnish, not less. The claim that it lasts longer is correct.
+- **Claim 26:** The Fallow Point midday stop was withdrawn because silting had left too little depth. The source says passenger numbers remained healthy.
+- **Claim 28:** The watchman was kept because insurers require someone on site while the boilers are banked. The source says theft at the quay is rare.
+- **Claim 36:** The permitted pressure was lowered because the safety valve is an obsolete pattern. The source says the tubes are satisfactory.
+- **Claim 38:** The survey did cover sailing times. The section cut before printing was on freight charges.
+
+**Claims we could not check**
+
+We did not see the relevant source passages for these claims, so they may be right or wrong. Please treat them as unverified for now.
+
+- **Claims 15 and 17** (the Orrin pier lease; the boiler tubes and payment): the source texts we had were cut off.
+- **Claims 16 and 32** (approval of the searchlight; the Bittern's unpainted smokestack): the report cites edition 3 of each source, but we only had edition 2.
+- **Claims 21 and 30** (the old and new tickets; blame for the unwedged wagon wheels): we were denied access to the source files.
+- **Claims 25 and 34** (the crane's side braces; the leak before the grounding): the source files were missing from the folder.
+
+**Confirmed claims**
+
+Claims 1, 3, 5–12, 14, 18, 19, 22–24, 27, 29, 31, 33, 35, 37, 39 and 40 are supported by their sources. Claim 7 needs one small wording change: the source refers to the former clerk as "they", so "her final winter" should read "their final winter".
+
+**What we need from you**
+
+To check the remaining eight claims, please send us:
+
+- complete copies of sources 15 and 17, in the editions cited (4 and 2)
+- edition 3 of sources 16 and 32
+- sources 21, 25, 30 and 34, or access to them, in the editions cited (4, 5, 2 and 3)
+
+If any of these can't be found, we recommend removing the claims that rely on them or marking them as unverified before the report is used.
+
+Kind regards,

@@ -1,0 +1,46 @@
+**Subject: Source check of your report: corrections needed before publication**
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and it is not ready to publish yet. Of the 40, 24 are confirmed, 8 are wrong and need correcting, and 8 could not be checked because we did not have a usable copy of the source.
+
+**Claims to correct**
+
+| Claim | The report says | The source says |
+|---|---|---|
+| 4 | The maker's own fitters were to install the signal levers at Brannock. | The maker's price covered only manufacture and carriage of the lever frame. The railway's permanent way staff were to fix it in place and connect the rodding. |
+| 18 | The wagon carrying lime was damaged much more than the empty one. | The reverse: the lime wagon had only a bent drawhook, while the empty wagon was crushed and condemned. |
+| 20 | A dozen boiler tubes were renewed on the second locomotive. | Thirty-seven were replaced. |
+| 23 | At the northern points, the rodding was reset before the new stretcher bar was fitted. | The stretcher bar was renewed first, and the rodding was adjusted afterwards. |
+| 25 | The fifth coach was repainted during the same visit as its brake work. | The brake blocks were fitted, but repainting was put off because the shed was too damp. |
+| 29 | About 200 gallons leaked from the Brannock tank overnight. | About 900 gallons were lost. The faulty seam is correct. |
+| 35 | Telegraph operation was part of the initial clerks' course. | It was deliberately left out, and taught separately once clerks had been posted to a station. |
+| 38 | All four sections of Orlen Bridge were painted, including the one over the river. | Only the three landward spans were painted. The river span was left until summer because the water was too high to work safely. |
+
+**Claims we could not check**
+
+These may be right or wrong; we can't say until we see the sources.
+
+| Claim | Subject | Problem with the source | What we need |
+|---|---|---|---|
+| 9 | Why locomotives faced uphill | We have edition 4; the report cites edition 5. | Training guide, edition 5 (source 09) |
+| 10 | Order of the building work at Velden | Our copy is cut off. | Complete internal memo, edition 4 (source 10) |
+| 12 | Carrick and Denby fuel compared | The archive refused access, so we have only an error page. | Training guide, edition 2 (source 12) |
+| 13 | Ticket revenue at Brannock and Velden | We have edition 2; the report cites edition 3. | Internal memo, edition 3 (source 13) |
+| 17 | How long the carriage shed fire took to put out | Our copy is cut off. | Complete incident report, edition 3 (source 17) |
+| 28 | Who was held responsible for the crossing accident | The file is missing. | Incident report, edition 5 (source 28) |
+| 33 | The evening service's 160-minute delay | The archive refused access, so we have only an error page. | Incident report, edition 2 (source 33) |
+| 34 | Permission to travel in a brake van | The file is missing. | Incident report, edition 5 (source 34) |
+
+For claims 9 and 13, the earlier editions say the point was not yet settled and would be covered in the next edition, so they cannot stand in for the ones cited.
+
+**What we need from you**
+
+1. Please approve corrections to the eight wrong claims in line with the sources.
+2. Please send us the eight documents listed above, or tell us which you cannot obtain. We recommend removing any claim whose source can't be found.
+
+Once we have the documents, we will check the remaining claims and confirm whether the report is ready to publish.
+
+Kind regards,
+
+[Name]

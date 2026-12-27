@@ -1,0 +1,40 @@
+**Result of the source check: please hold the report for now**
+
+We have checked the report's 40 claims against their cited sources, and it should not be published yet. 24 claims match their sources. The other 16 need attention: 8 are contradicted, 2 lack support, and 6 could not be checked.
+
+**Contradicted by the source (8)**
+
+These need to be corrected or removed. The report currently says:
+
+- **Claim 3:** Pellworth held back the new vials until the signed order arrived, and billing followed the order's arrival.
+- **Claim 5:** Lusk Instruments is in charge of checking the accuracy of the drying room's humidity gauges.
+- **Claim 9:** Visitor groups were stopped because there were too few staff to guide them.
+- **Claim 11:** The primary cooling unit was out of action for only two or three days.
+- **Claim 14:** The head curator looks over the annexe extinguishers every month.
+- **Claim 20:** Half of the four dozen sown dishes in the incubator were thrown away after the overnight outage.
+- **Claim 25:** Jasper Quill still schedules the Saturday and Sunday helpers.
+- **Claim 31:** Marrack favours metal racks because they would be considerably cheaper than wooden ones.
+
+**Not supported by the source (2)**
+
+These need a source that backs them up. Otherwise they should be reworded or removed.
+
+- **Claim 13:** The garden committed to buying the seed X-ray machine before it knew the foundation money had been granted.
+- **Claim 16:** The mountain gentian seed needed roughly three months of chilling before any roots appeared.
+
+**Could not be checked (6)**
+
+For these, the source was missing or incomplete, or we were denied access to it. They may be right or wrong; we can't yet say.
+
+- **Claim 1:** Facilities technician Tobin Ashgrove, not the curators, replaces worn gaskets on the walk-in freezers. *(Inspection report, edition 4)*
+- **Claim 27:** Odile Marchbank of the night security staff starts the standby generator each week. *(Maintenance log, edition 4)*
+- **Claim 28:** The autumn rush calls for close to eighty tests weekly, double the lab's usual number. *(Interview notes, edition 5)*
+- **Claim 30:** Quenby switched glues because the previous kind failed to stay stuck in extreme cold. *(Supplier letter, edition 3)*
+- **Claim 34:** The dearer balance is ten times finer in its readings than the less expensive model. *(Supplier letter, edition 3)*
+- **Claim 37:** A wheeled ladder is being bought because the stools were too low for the top shelving. *(Meeting minutes, edition 4)*
+
+**What we need from you**
+
+If you have complete copies of the six sources listed in that last group, or can arrange access to them, please send them to us so that we can finish the check. Any of those claims that still can't be verified should be left out or clearly marked as unverified.
+
+We recommend publishing only once all 16 claims have been resolved.

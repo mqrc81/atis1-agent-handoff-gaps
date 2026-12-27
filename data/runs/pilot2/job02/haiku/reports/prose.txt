@@ -1,0 +1,24 @@
+The report is not ready to publish. Of the 40 claims, 24 match their sources, 8 contradict them, 2 are not supported by the cited edition, and 6 cannot be checked because the source is missing, blocked, or cut off.
+
+**Claims that contradict their sources (fix these):**
+- **6:** The source gives temporary weatherproofing of open roof bays to the scaffolding firm, Tressol Frères, not the roofing contractor.
+- **14:** The source requires the temporary rail on the upper gallery to run the full length, not only along the damaged stretches.
+- **17:** Just under two thirds of shoppers walked to the market, not about a quarter.
+- **20:** Ramp upkeep and winter gritting belong to the municipal roads department, not the traders' association.
+- **30:** Arch stones are numbered because each was shaped for its place and will not fit elsewhere. The blocks are not interchangeable.
+- **32:** The goods lift was taken out of service over a faulty door interlock. The source says the motor runs normally.
+- **36:** Atelier Sorel had the lower bid. Pellerin was only the faster one.
+- **40:** The netting was fitted to keep pigeons out of the tower louvres, not to stop leaves.
+
+**Claims the cited edition does not support:**
+- **22:** The cited file is edition 1, not edition 2, and it says the sequence of events is not settled. The claimed order (power, then help, then water) does not appear in it.
+- **24:** The cited edition is 4, but the file is edition 3, which says the order of delivery and payment is not yet settled and will be covered in edition 4. Edition 4 is not in the archive.
+
+**Claims I could not check:**
+- **3 and 12:** The files are "access denied" pages (references 40820821 and a4252212).
+- **8 and 29:** The files `sources/08-…` and `sources/29-…` are not in the folder.
+- **9 and 13:** The files stop mid-sentence, so the relevant passages may be missing.
+
+The other 24 claims match their sources. Claim 34 says "after completion", but the source runs the two-year period from handover. That is close enough to keep, but the wording could be tightened.
+
+Before publishing, the three access-denied files and the two missing files need to be replaced with readable copies, and the two truncated files need their full text. I also need the missing edition 4 of the gates letter if claim 24 is to stay. The full claim-by-claim table, with the quoted source text for each, is in `check-results.md` in the project folder. I did not change `report.md`.

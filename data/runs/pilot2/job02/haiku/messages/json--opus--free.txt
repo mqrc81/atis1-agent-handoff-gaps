@@ -1,0 +1,42 @@
+**Subject: Result of the source check on your report**
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources. The report is not ready to publish: 24 claims are confirmed, 8 are wrong and need correcting, and 8 could not be verified because we did not have a complete copy of the right source.
+
+**Claims to correct**
+
+- **Claim 6, keeping rain out of open roof sections:** the source gives this job to the scaffolding firm, Tressol Frères, not the slating contractor.
+- **Claim 14, early public access upstairs:** the temporary barrier must run the entire length of the upper gallery, not only the damaged stretches. As this is a safety condition, please make sure the current wording is not relied on.
+- **Claim 17, visitors arriving on foot:** just under two thirds of shoppers walked, not around a quarter.
+- **Claim 20, upkeep and ice treatment of the access slopes:** this falls to the municipal roads department, not the stallholders' association.
+- **Claim 30, labelling dismantled masonry:** the arch stones are not interchangeable. They are numbered because each was shaped to fit its neighbours and will not sit correctly elsewhere.
+- **Claim 32, freight elevator:** the motor runs normally. The lift was taken out of service because the lower door interlock could be forced open.
+- **Claim 36, the competing bids:** Pellerin's bid was faster, by two months, but Atelier Sorel's was cheaper.
+- **Claim 40, netting on the tower:** it was fitted to keep pigeons out, not leaves.
+
+**Claims we could not verify**
+
+These may be right or wrong; we can't yet say.
+
+| Claim | Subject | What we need |
+|---|---|---|
+| 3 | Cause of the rusting embedded metal | Survey summary (source 03); our copy is only an "access denied" page |
+| 8 | Soundness of the historic supports | Inspection report (source 08); missing from the archive |
+| 9 | Order of work on the glass sheets | Complete supplier letter (source 09); our copy is cut off |
+| 12 | Three days of pumping in the western basement | Maintenance log (source 12); our copy is only an "access denied" page |
+| 13 | The unassessed caretaker's lodge | Complete survey summary (source 13); our copy is cut off |
+| 22 | Order of the emergency response | Edition 2 of the incident report (source 22); we have only edition 1, which says the sequence was not yet settled |
+| 24 | Gates sent before the down payment arrived | Edition 4 of the supplier letter (source 24); we have only edition 3, which says the order of delivery and payment was not yet settled |
+| 29 | Six-week road closure | Internal memo (source 29); missing from the archive |
+
+**One suggested wording change**
+
+Claim 34, on the masonry guarantee, is confirmed in substance, but the source counts the two years from handover rather than completion. We suggest using "handover". You could also state that the longer guarantee on the arch keystones is five years.
+
+**Next steps**
+
+Could you send us the eight documents above, or put us in touch with someone who can? Once we have them, we can check the remaining claims. Any that still can't be verified should be removed or clearly marked as unverified before publication.
+
+Kind regards,
+The editorial team

@@ -1,0 +1,16 @@
+Dear [Client name],
+
+We have finished checking the 40 claims in the report against their sources. The report is not yet ready to publish. Of the 40 claims, 24 are supported by their sources.
+
+**Contradicted by their sources (8):** claims 3, 5, 11, 15, 20, 25, 26 and 31. We will correct these before publication.
+
+**Could not yet be verified (8):**
+- **Claims 6 and 36:** we have been denied access to the sources.
+- **Claims 16 and 40:** the source documents are missing.
+- **Claims 18 and 29:** we were given edition 1 of the source, but the report cites edition 2. The details need to be checked against the correct edition.
+- **Claims 27 and 30:** the source documents are incomplete.
+
+We are working to obtain the missing sources and access and to complete these checks. The eight claims in this group should not be published as they stand. We will confirm to you once each one is resolved.
+
+Regards,
+[Your name]

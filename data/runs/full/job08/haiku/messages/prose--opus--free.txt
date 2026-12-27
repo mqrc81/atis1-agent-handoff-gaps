@@ -1,0 +1,46 @@
+**Subject: Result of the source check: please hold publication for now**
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and I recommend not publishing it yet. 23 claims match their sources, 8 are contradicted by them, 1 rests on a date the source doesn't give, and 8 could not be checked because we lack a complete copy of the right source.
+
+**Claims that need correcting (8)**
+
+| Claim | The report says | The source says |
+|---|---|---|
+| 3 | All the vaccines in the fridge were thrown away | 62 vials were discarded; the rest went back into use |
+| 5 | Birch Ward's fire doors latched more reliably than Alder Ward's | Birch Ward's doors failed to latch more often |
+| 11 | The waiting area ceiling was painted over a long-dried stain | The ceiling was left unpainted because the stain was still damp |
+| 15 | The staff canteen was closed for about a fortnight | It was closed for about six weeks |
+| 20 | Cedar Ward patients fell far more often by day in the latest quarter | They fell more often at night |
+| 25 | Volunteer induction takes around six months | It takes about a month |
+| 26 | Bed frames were to arrive before the mattresses | Mattresses were to arrive first |
+| 31 | The network outage lasted more than a full day | It lasted about six and a half hours |
+
+**Claim with an unsupported date (1)**
+
+- **Claim 24:** the report says the laundry dispute lasted more than two and a half years if it closed in August 2025. The source gives no year for the settlement, and the memo's own date conflicts with its reference to "this August". The duration should come out unless the year can be confirmed.
+
+**Claims we could not check (8)**
+
+These may be correct, but we cannot confirm them from the files we have.
+
+| Claim | Subject | What we need |
+|---|---|---|
+| 6 | Visitors after eight in the evening | Access to file 06, an internal memo |
+| 16 | Custody of controlled drug keys | File 16, an internal memo, which is missing from the archive |
+| 18 | Reversing accident by the ambulance bay | Edition 2 of file 18, an incident report; we have only edition 1 |
+| 27 | Sealed portions in the catering agreement | A complete copy of file 27, a contract annex; ours is cut off |
+| 29 | Sterilizer repair time | Edition 2 of file 29, a maintenance log; we have only edition 1 |
+| 30 | Increase in the oxygen supply | A complete copy of file 30, a supplier letter; ours is cut off |
+| 36 | Reason for moving the maternity unit | Access to file 36, a set of interview notes |
+| 40 | Conditions for therapy dog visits | File 40, minutes of a meeting, which is missing from the archive |
+
+**What we need from you**
+
+1. Please send any of these eight documents you have, or tell us who holds them. If you can also confirm the year the laundry dispute was settled, that would resolve claim 24.
+2. Please confirm that you are happy for us to correct the eight contradicted claims to match their sources. We have not changed the report so far.
+
+If any of the eight documents cannot be found, I recommend removing the claims that depend on them. I can also send you the claim-by-claim notes if you would like to see them.
+
+Kind regards,

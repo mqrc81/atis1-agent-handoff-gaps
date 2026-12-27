@@ -1,0 +1,29 @@
+Dear client,
+
+We have checked the 40 claims in the report against their cited sources. The report is not ready to publish.
+
+**Result:** 24 claims are confirmed, 8 are wrong, and 8 could not be checked.
+
+**Claims that are wrong and need correcting:**
+- **Claim 3 (Quayside mezzanine):** The source allows public access upstairs only while a second member of staff is on the ground floor. With one person on duty, the stair gate must stay locked.
+- **Claim 8 (drying unit):** Overnight running is allowed only if the hose drains to the floor gully. If it drains into the collection tank, the unit must be switched off at closing.
+- **Claim 18 (Fennel Road):** The order is the reverse of what the report says. The access ramp is built first, and rewiring begins only once the ramp is complete.
+- **Claim 23 (book van):** The previous front tyres lasted about 31,000 kilometres, not 51,000.
+- **Claim 32 (emergency lamps):** Monthly testing is the duty of the branch supervisor. The contracted electrician attends only for the annual certification.
+- **Claim 36 (powered front doors):** The county property office maintains the automatic doors under its own contract. Library staff should report faults but must not arrange repairs themselves.
+- **Claim 37 (Northgate large-type collection):** The books were moved because many readers found the stairs difficult, not because of shelf space.
+- **Claim 40 (automated checkout):** Older respondents would accept the machines only if a staffed desk remained available during all opening hours. Most opposed the machines where removal of the desk was proposed.
+
+**Claims that could not be checked:**
+- **Claims 7 and 16:** The source files are missing from the folder.
+- **Claims 9 and 30:** The source files show only "Access denied (error 403)" pages. We need the letters themselves.
+- **Claims 22 and 26:** The source files break off mid-sentence, so the relevant point cannot be confirmed from the surviving text.
+- **Claims 17 and 28:** The report cites a later edition than the file we hold. The files we hold are earlier editions, and they say the matter is to be covered in the later edition.
+
+We will not publish the report until the wrong claims are corrected and the unchecked claims are either verified against usable sources or removed. Please send the missing and inaccessible sources, along with the complete or later editions of files 17 and 28, and we will complete the check.
+
+Some confirmed claims also need small wording changes. Claim 21 should say eleven weeks, not nearly three months. Claim 38 should be reworded, as its phrase "a fortnight's worth of count" implies a time period the source does not give.
+
+Kind regards,
+[Name]
+Editorial Team

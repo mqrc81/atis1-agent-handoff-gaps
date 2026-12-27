@@ -1,0 +1,21 @@
+# Incident Report: Generator Failure on 3 January
+
+Incident report · Edition 5 · 2027-02
+
+This report concerns the loss of backup electrical power at the Grauhorn Pass mountain rescue station during the storm of 3 January. It was compiled from the duty log, the radio record and the accounts of the three people on shift: duty leader Petra Imhof, radio operator Jonas Reber and volunteer medic Sanna Kofler. No one was injured and no rescue was abandoned, but the station operated for several hours with severely reduced capability.
+
+Weather on the pass had deteriorated steadily from midday. By mid-afternoon the wind gauge on the roof was showing sustained speeds that made outdoor movement hazardous, and visibility from the common room window had dropped to less than the length of the woodshed. The road below the second hairpin was closed by the district at 15:40. At that point the station held two stranded ski tourers, both uninjured, who had arrived on foot shortly before the closure and were given soup and bunks.
+
+Mains power failed at 17:12. Imhof records that the lights went out without any preceding flicker, which suggested a line fault some distance down the valley and not a problem inside the hut. The backup generator, housed in the lean-to on the north wall, started automatically after a short delay. It ran for approximately twenty-five minutes. Reber then heard the engine note fall, recover, fall again and stop. The emergency lamps came on and the main radio set switched to its internal battery.
+
+Kofler and Imhof went to the lean-to by the internal passage. They found no smell of burning and no visible fuel leak. The tank gauge read above half. Snow had been driven through the louvred vent and lay in a shallow drift against the base of the unit, though the air intake itself was clear. Two manual restarts were attempted. On the first the engine turned over and caught for a few seconds. On the second it did not fire at all. Imhof ordered that no further attempts be made, to preserve the starter battery.
+
+The station then moved to reduced operation. The radio was kept on listening watch, with transmissions limited to the scheduled checks on the hour. The vaccine and drug refrigerator was left closed. Heating in the dormitory, which depends on an electric circulation pump, stopped, and the tourers were moved into the common room beside the wood stove. Headlamps were issued to everyone, and the handheld radios were collected and ranked by remaining charge.
+
+At 19:05 a call came from the district dispatcher about an overdue snowplough driver on the north ramp. Reber was able to take the call and relay it, but the station could not run the base repeater at full power, and contact with the search party from the lower village was intermittent. The driver was found in the cab of the vehicle at 20:30, cold but well.
+
+Under the current arrangement, servicing of the backup generator lies with the valley electricity cooperative, not with station staff. The cooperative had not attended since the previous spring.
+
+Mains power was restored at 22:48. The circulation pump restarted without difficulty, and dormitory temperatures had returned to normal by early morning. The refrigerator log showed that the contents had remained within the permitted range throughout. The radio batteries were placed on charge, and Reber completed a test transmission to the dispatcher at 23:10.
+
+The following actions are recommended. The vent in the north wall should be fitted with a hood or baffle that admits air while keeping out driven snow. A second set of charged handheld batteries should be stored in the common room, where they will stay warm. The dormitory heating should be reviewed to establish whether the circulation pump can be supplied from a separate battery for a limited period. A written sequence for reduced operation should be posted beside the radio desk, since the order of priorities on the night depended largely on Imhof's experience and might not have been obvious to a newer duty leader. Finally, the event should be discussed at the next station meeting, and Kofler's notes on the condition of the lean-to should be attached to the file copy of this report.

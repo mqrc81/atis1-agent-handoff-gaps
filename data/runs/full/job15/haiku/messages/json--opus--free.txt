@@ -1,0 +1,36 @@
+Subject: Result of the source check on your report
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources. **24 are confirmed, 8 are wrong and 8 could not be verified.** We recommend not publishing until the 8 wrong claims are corrected and the 8 unverified ones are either sourced or removed.
+
+**Wrong: the source says something different**
+
+- **Claim 5 (hoist payment):** Only the stationary load test must be passed before the second instalment. The moving trial takes place after that payment.
+- **Claim 12 (water line):** Digging the trench took eleven weeks, not under a month.
+- **Claim 16 (rescue departure):** The claim reverses both points. The team skipped the radio check in the hurry, but did take the medical pack.
+- **Claim 22 (weather log):** Nadia Kofler says they take the readings and that a missing day is their responsibility, not the warden's.
+- **Claim 23 (stove):** The old stove stays in use until the new one is installed and passed. Only then is it removed.
+- **Claim 31 (temporary bridge):** It stood for fourteen months, not about half a year. The claim is right that rental is due for the whole period.
+- **Claim 32 (split litter):** It was chosen mainly because it can be carried on two backs. It was not the cheapest model tried.
+- **Claim 40 (night roster):** The two-person roster was adopted before Reber gave notice, not after.
+
+**Could not be verified: these may be right or wrong**
+
+- **Claims 2 (six and a half hour evacuation) and 21 (night access to the northern gully):** Our copies of the sources break off before the relevant passage.
+- **Claims 9 (chimney repair) and 10 (search dog qualification):** The cited documents are not in the archive, and nothing else there supports the claims.
+- **Claims 15 (pad charges) and 24 (annual line checks):** The cited editions, edition 5 and edition 3 respectively, are not in the archive. The preceding edition of each says the matter was still unsettled and would be covered in the next one.
+- **Claims 25 (extinguishers and drying room door) and 34 (order of cables, lining and panels):** Our copies contain only an "access denied" page.
+
+**Confirmed, with suggested wording changes**
+
+- **Claim 28 (hut cut off):** The source gives seventeen days, so "over two weeks" would be more accurate than "well over two weeks".
+- **Claim 39 (sixty blankets):** The duty to maintain this stock lies with the supplier, which the claim does not say. We suggest adding it.
+
+The other confirmed claims are 1, 3, 4, 6, 7, 8, 11, 13, 14, 17, 18, 19, 20, 26, 27, 29, 30, 33, 35, 36, 37 and 38.
+
+**What we need from you:** If you have them, please send complete, readable copies of the sources for claims 2, 9, 10, 15, 21, 24, 25 and 34, in the editions the report cites. We can then check those claims. For any source that cannot be obtained, we recommend removing the claim.
+
+The report itself has not been changed.
+
+Kind regards,

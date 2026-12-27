@@ -1,0 +1,44 @@
+Subject: Result of the source check on your report
+
+Hello,
+
+We have checked the 40 claims in the report against the sources they cite, and **the report should not be published yet**. The sources support 24 claims and contradict 8. We could not check the other 8 because we don't have usable copies of the right sources.
+
+**Claims to correct**
+
+| Claim | The report says | The source says |
+|---|---|---|
+| 5 | The hoist must pass both the static load test and the moving test before the second payment. | Only the static load test comes before the payment. The moving test takes place afterwards. |
+| 12 | Under the previous contract, the water line trench was dug in under a month. | It took eleven weeks. |
+| 16 | The rescuers tested the radio before leaving but forgot the medical pack. | They took the medical pack, but did not test the radio until they reached the saddle. |
+| 22 | The warden is accountable for the weather log, and Nadia Kofler only helps with readings. | Nadia Kofler says the log has been their own job for six seasons and that they answer for any missing day. |
+| 23 | The old stove is removed before the new one is fitted. | The old stove stays in use until the new one is installed, connected and passed by the fire officer. |
+| 31 | The temporary bridge stood for only about half a year. | It stood for fourteen months. The report is right that hire is owed for the whole period. |
+| 32 | The two-part stretcher was chosen mainly because it was the cheapest. | It was chosen mainly because two people can carry it up on their backs. It was not the cheapest. |
+| 40 | The two-person night roster was introduced after Reber resigned. | It was adopted before Reber gave notice. |
+
+**Claims we could not check**
+
+These may be right or wrong; we can't yet say which.
+
+| Claim | Subject | Problem with the source |
+|---|---|---|
+| 2 | The time taken to bring the injured skier down | Our copy breaks off before the relevant passage. |
+| 21 | The rule on entering the northern gully at night | Our copy breaks off before the relevant passage. |
+| 9 | Chimney repair being outside the roofer's contract | The source is missing from our files. |
+| 10 | The time the first search dog and Amsel took to qualify | The source is missing from our files. |
+| 15 | Landing fee exemption for flights carrying casualties or search animals | The report cites edition 5, but we have only edition 4, which says the point was still unsettled. |
+| 24 | Who inspects the ropes each year and decides when to retire them | The report cites edition 3, but we have only edition 2, which says the point was still unsettled. |
+| 25 | When the extinguishers and the drying room door were dealt with | Access to the file is blocked (archive reference 192fec21). |
+| 34 | The order of work for cables, insulation and wall panels | Access to the file is blocked (archive reference 2ef18816). |
+
+**What needs to happen before publication**
+
+1. The eight contradicted claims need to be corrected. We have not made any changes to the report so far.
+2. The eight unchecked claims need to be verified against complete copies of the cited editions. Any that can't be verified should be removed or held back.
+
+**Could you send us any of the eight outstanding sources you hold, or tell us who can supply them?** For claims 25 and 34, the archive administrator will need the references above.
+
+The other 24 claims need no correction. Our check compared each claim only with the source it cites, so it does not show whether the sources themselves are accurate.
+
+Kind regards

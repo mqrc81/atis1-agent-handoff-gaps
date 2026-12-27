@@ -1,0 +1,29 @@
+**The report isn't ready to publish.** I checked all 40 claims against their cited sources: 24 are supported, 8 are contradicted, and 8 can't be checked with the files we have. I haven't changed `report.md`.
+
+**Contradicted by the source: correct before publishing**
+
+| Claim | Report says | Source says |
+|---|---|---|
+| 12 | Opening was deferred because of late underground lighting | The county won't finish widening the access lane until May, and coaches can't pass the chapel corner |
+| 15 | Drainage overspend was nearly £8,000 | It was £18,600 |
+| 23 | The electrical contractor does the regular generator checks | Monthly testing is the site engineer's duty, and the contractor maintains only the underground circuits |
+| 28 | The whole mine stayed open to avoid refunds | The slab came from a local joint with no apparent connection to the roof elsewhere. Afternoon visitors were in fact offered refunds |
+| 31 | The rock was too weak for mesh fixings | The rock is sound enough, but mesh would hide the historic chalk tallies |
+| 32 | One leader may take 20 people in quiet periods with nobody following | The limit is 15 per guide. Up to 20 is allowed only with a second trained person at the rear carrying a radio |
+| 34 | Planning approval took about six months | It took about two and a half years, from January 2023 to July 2025 |
+| 38 | The 1894 dead go unnamed because the records are uncertain | Descendants asked for this, and the source expressly rules out uncertain records as the reason |
+
+Claim 32 is the most serious, because it misstates a safety rule.
+
+**Could not be checked: these may be right or wrong**
+
+| Claims | Problem | What is needed |
+|---|---|---|
+| 1, 5 | The source files contain only an "Access denied (403)" page | Accessible copies from the archive (references `e9b65f2e` and `b78cc89b`) |
+| 19, 27 | The source files are missing from `sources/` | The missing files |
+| 20, 25 | The source files break off mid-sentence, before reaching the point claimed | Complete copies |
+| 26, 39 | The report cites edition 3, but we hold edition 2, which says the point wasn't settled and will be covered in edition 3 | Edition 3 of both letters |
+
+**Supported:** claims 2–4, 6–11, 13, 14, 16–18, 21, 22, 24, 29, 30, 33, 35–37 and 40.
+
+**Next steps:** correct the eight contradicted claims, then get the eight sources so I can check the rest. Any claim whose source can't be obtained should be removed or clearly marked as unverified.

@@ -1,0 +1,37 @@
+Subject: Result of the source check on your report
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources. **24 are confirmed, 8 are wrong and need correcting, and 8 could not be verified** because we did not have a usable copy of the cited source. The report itself has not been changed yet.
+
+**Claims that need correcting**
+
+| Claim | The report says | The source says |
+|---|---|---|
+| 13 | The engineer can demand overnight tanker runs by telephone, with no formal declaration. | Deliveries between 22:00 and 05:00 need a written declaration of a public health emergency by the Engineer. |
+| 15 | Harbour Terrace was without tap water for under a week. | It was without piped water for nineteen days. |
+| 16 | The Mill Road pipe replacement was delayed, while the other two stretches stayed on schedule. | Church Lane was postponed. Mill Road and Tanyard are going ahead as scheduled. |
+| 21 | Network losses rose from a little over a fifth to nearly a third. | Leakage fell from 31% to 22%. |
+| 30 | Depot reserves were comfortably above the emergency plan's requirement. | The depot held 1,150 litres, against 4,000 required. |
+| 35 | Holiday lets were included in the survey. | They were left out because their occupants change weekly. |
+| 36 | Draining the enclosure at Sallow Creek took under a week, as planned. | It took nineteen days, against five in the programme. |
+| 37 | The town's water is about twice as hard as that in the east of the island. | The reverse is true: water in the eastern villages is about twice as hard as the town's. |
+
+**Claims we could not verify**
+
+These may be right or wrong, and should not be relied on until we have checked them.
+
+- **Claims 2 (order of works at Brackwater) and 10 (reason for the change to plastic pipe at Marram Flats):** the report cites edition 3 of each source, but we only have edition 2. Edition 2 says these points had not yet been settled, so it neither supports the claims nor shows that edition 3 contradicts them.
+- **Claims 3 (drought-time water collection at Elsby) and 29 (extra time for the builder on the Quillan line):** the source documents are missing from our files.
+- **Claims 22 (Greave's move to night operation) and 23 (roof repair excluded from the relining agreement):** we were denied access to the source documents.
+- **Claims 25 (disconnection for arrears) and 28 (replacement of the wooden lid):** our copies are cut off partway, and the part we have does not cover these points.
+
+One confirmed claim could be worded more precisely. Claim 40 says the new gates will take "well over half a year" to arrive, and the source gives seven months. We suggest using that figure.
+
+**What we need from you**
+
+If you have them, please send us complete copies of the sources for the eight unverified claims, including edition 3 for claims 2 and 10. If you can't supply them, we recommend removing those claims or marking them clearly as unverified.
+
+We also recommend correcting the eight errors before the report is used or circulated further. If you have already relied on any of those points, please look at them again, particularly the emergency reserves (claim 30) and overnight deliveries (claim 13).
+
+Kind regards

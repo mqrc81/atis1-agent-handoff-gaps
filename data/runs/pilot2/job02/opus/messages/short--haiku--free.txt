@@ -1,0 +1,21 @@
+Subject: Source check of the report: not ready for publication
+
+Dear [Client name],
+
+We have finished checking the report's 40 claims against their cited sources. The report is not ready for publication. Of the 40 claims, 24 are supported by their sources. The other 16 need attention:
+
+**Contradicted by their sources (8 claims): 6, 14, 17, 20, 30, 32, 36, 40.** The sources do not support these claims as written. We will correct them.
+
+**Could not be checked (8 claims): 3, 8, 9, 12, 13, 22, 24, 29.** We could not verify these for the following reasons:
+- Access was denied for claims 3 and 12.
+- The source file was missing for claims 8 and 29.
+- The source text was cut off for claims 9 and 13.
+- The edition we received lacks the relevant information for claims 22 and 24.
+
+To complete the check, we need access to the sources for claims 3 and 12, the missing files for claims 8 and 29, complete copies of the sources for claims 9 and 13, and the current editions for claims 22 and 24. Could you send these, or tell us who holds them?
+
+Once we have the corrections and the missing sources, we will check the affected claims again and send you the updated result.
+
+Best regards,
+[Name]
+Editorial Team

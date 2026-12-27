@@ -1,0 +1,36 @@
+**Subject: Fact-check results for the report: not ready to publish**
+
+Dear [Client name],
+
+We have checked all 40 claims in the report against their sources. The report is not ready to publish. Of the 40 claims:
+
+- **24 are confirmed** by their sources.
+- **8 are contradicted** by their sources and must be corrected.
+- **8 could not be verified.** The source documents we need were missing, incomplete, inaccessible, or not the edition cited.
+
+**Claims to correct**
+
+- **Claim 4:** The maker's price covers manufacture and carriage only. Fixing the frame at Brannock must be done by the railway's own permanent way staff, not the maker's fitters.
+- **Claim 18:** This is the reverse of what the source says. The loaded lime wagon suffered only a bent drawhook, while the empty wagon was crushed and condemned.
+- **Claim 20:** Thirty-seven leaking boiler tubes were replaced on engine No. 2, not twelve.
+- **Claim 23:** The order is reversed. The stretcher bar was renewed first, and the rodding was adjusted afterwards.
+- **Claim 25:** The brake blocks were fitted, but repainting was postponed because the shed was too damp, until the weather improved.
+- **Claim 29:** About 900 gallons were lost overnight, not about 200. The leaking seam is correct.
+- **Claim 35:** Telegraph instruction is deliberately excluded from the course. Clerks receive it separately after they are posted to a station.
+- **Claim 38:** Only the three landward spans were painted. The river span was left until summer because the water was too high.
+
+**Claims not verified**
+
+We have neither confirmed nor contradicted these claims.
+
+- **Claims 9 and 13:** The copies we hold are earlier editions than the ones cited.
+- **Claims 10 and 17:** The source files are cut off partway through, so the relevant passages are incomplete.
+- **Claims 12 and 33:** The source files contain only an "access denied" page (error 403).
+- **Claims 28 and 34:** The source files are missing from our folder.
+
+The report has not yet been revised. Before publication, the eight incorrect claims need correcting. For the eight unverified claims, we can either obtain the complete source documents and check them, or remove the claims from the report. Please tell us which you prefer. We will not publish until all 40 claims are resolved.
+
+Kind regards,
+
+[Your name]
+[Title], [Publication]

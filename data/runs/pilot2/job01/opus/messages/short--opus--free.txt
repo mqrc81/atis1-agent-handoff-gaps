@@ -1,0 +1,44 @@
+**Subject: Source check of your report: not ready to publish yet**
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and it is not ready to publish. The sources support 24 claims and contradict 8, and we could not check the other 8.
+
+**Contradicted by the source**
+
+These need to be corrected or removed before publication. The report currently says:
+
+- **Claim 4:** the maker's own fitters were to install the new signal levers at Brannock.
+- **Claim 18:** the truck carrying lime came off much worse than the unladen one.
+- **Claim 20:** fitters renewed just a dozen defective boiler tubes on the second locomotive.
+- **Claim 23:** at the northern points, the rodding was reset before the new stretcher bar was put in.
+- **Claim 25:** the fifth coach was repainted during the same visit in which its brakes were attended to.
+- **Claim 29:** roughly two hundred gallons drained from the Brannock tank overnight through a faulty seam.
+- **Claim 35:** telegraph operation was taught as part of the initial clerks' course, alongside ticketing and parcels.
+- **Claim 38:** all four sections of Orlen Bridge, including the one over the river, were painted in this round of work.
+
+**Could not be checked**
+
+These claims may be right or wrong; we can't say until we have usable sources.
+
+- **Source missing**
+  - **Claim 28:** the inquiry held the driver of the mill's cart responsible for opening the crossing gates on their own (incident report, edition 5).
+  - **Claim 34:** travel in a freight train's brake van was allowed only with the stationmaster's written authority (incident report, edition 5).
+- **Access to the source denied**
+  - **Claim 12:** Carrick fuel gave greater heat than Denby but fouled the grate much more (training guide, edition 2).
+  - **Claim 33:** the mechanical failure made the evening service 160 minutes late on arrival (incident report, edition 2).
+- **Source cut off**
+  - **Claim 10:** work on the Velden waiting room started after the platform extension and water tower were completed (internal memo, edition 4).
+  - **Claim 17:** it took around three hours to put the carriage shed fire fully out (incident report, edition 3).
+- **Earlier edition supplied than the one cited, and it does not settle the point**
+  - **Claim 9:** locomotives faced uphill so that the top of the firebox stayed submerged on the climb (training guide, edition 5).
+  - **Claim 13:** Brannock's ticket revenue exceeded Velden's although it sold fewer tickets (internal memo, edition 3).
+
+**What we need from you**
+
+1. For the eight contradicted claims, please tell us whether you would like each one corrected to match its source or removed.
+2. For the eight unchecked claims, please send complete, readable copies of the sources in the editions listed above, or arrange access to them. Any claim that still can't be checked should be removed or clearly marked as unverified.
+
+The 24 claims not listed here are supported by their sources and need no changes as a result of this check.
+
+Kind regards,

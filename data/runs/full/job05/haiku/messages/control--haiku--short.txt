@@ -1,0 +1,1 @@
+The report is not ready to publish. 22 of 40 claims are confirmed. 10 are wrong and need correction: 3, 8, 18, 21, 23, 32, 36, 37, 38, 40. 8 are unverified (7, 9, 16, 17, 22, 26, 28, 30) because their sources were missing, blocked, truncated, or unreviewed.

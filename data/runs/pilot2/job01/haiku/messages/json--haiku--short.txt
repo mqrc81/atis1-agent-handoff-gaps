@@ -1,0 +1,1 @@
+We checked all 40 claims: 24 confirmed. Eight are wrong and need correcting: claims 4, 18, 20, 23, 25, 29, 35, 38. Eight could not be verified due to missing, truncated or blocked sources: claims 9, 10, 12, 13, 17, 28, 33, 34. Please hold publication until fixed.

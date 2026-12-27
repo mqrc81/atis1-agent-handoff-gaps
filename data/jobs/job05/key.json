@@ -1,0 +1,406 @@
+{
+ "job": "job05",
+ "subject": "the public library network of Port Elswyn",
+ "claims": [
+  {
+   "id": 1,
+   "claim": "At the Harbour Street branch, the mechanical chute handles returns at about double the rate achieved by clerks checking items in manually.",
+   "file": "01-training-guide.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Trainees should know that the sorting chute at Harbour Street Library processes returned books roughly twice as fast as hand check-in at the desk, so staff should direct patrons with large stacks to the chute."
+  },
+  {
+   "id": 2,
+   "claim": "Adults pay late fees after the start of April unless the return date fell in a week of emergency repair closure at their usual library.",
+   "file": "02-internal-memo.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "From 1 April, overdue fines will be charged on all adult loans, except where the item was due during a week when the borrower's home branch was closed for unplanned repairs."
+  },
+  {
+   "id": 3,
+   "claim": "Visitors are allowed upstairs at the Quayside library even when only one employee is working, provided that person stays downstairs.",
+   "file": "03-inspection-report.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The mezzanine reading area at Quayside may be occupied by the public only while a second staff member is present on the ground floor. With a single staff member on duty, the stair gate must remain locked."
+  },
+  {
+   "id": 4,
+   "claim": "A former member of the desk staff recalled that, during the cold months, the underground book storage at Cooper's Row stayed warmer than the space where magazines and newspapers were read.",
+   "file": "04-interview-notes.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "In winter the periodicals room at the Cooper's Row library was always colder than the basement stacks, even with both radiators on. I kept a cardigan for upstairs and never needed it below ground."
+  },
+  {
+   "id": 5,
+   "claim": "Of the nearly ninety travel holdings harmed by the leaking pipe at Saltmarsh Lane, roughly a quarter had to be permanently removed from the collection.",
+   "file": "05-incident-report.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Water from a split downpipe entered the Saltmarsh Lane branch overnight. Staff counted 87 damaged items the next morning, all from the two lowest shelves of the travel section; 23 were beyond repair and have been withdrawn."
+  },
+  {
+   "id": 6,
+   "claim": "Moving the old card records into the computer system occupied roughly a year and a half.",
+   "file": "06-minutes-of-a-meeting.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The Chief Librarian reported that transferring the card catalogue to the electronic system had taken from February 2018 to August 2019, and thanked the volunteers who checked entries at the Northgate branch."
+  },
+  {
+   "id": 7,
+   "claim": "In monthly attendance by young readers, the modest Fennel Road site outstrips the far bigger main library.",
+   "file": "07-training-guide.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "New staff are often surprised that the small Fennel Road branch records more children's visits each month than the much larger Central Library, largely because it sits beside two primary schools."
+  },
+  {
+   "id": 8,
+   "claim": "Unattended night operation of the drying unit is permitted even when its outflow goes into the tank rather than the floor gully.",
+   "file": "08-maintenance-log.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Archive room dehumidifier to be left running overnight only if the drain hose is connected to the floor gully. When it drains into the collection tank instead, switch off at closing."
+  },
+  {
+   "id": 9,
+   "claim": "Fixing the bookcases to the walls falls to the borough's works team rather than to the supplier.",
+   "file": "09-letter-from-a-supplier.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "We confirm that our fitters will deliver and assemble the new shelving units. Anchoring them to the walls, however, remains the responsibility of the Borough Works Department, as our quotation did not include it."
+  },
+  {
+   "id": 10,
+   "claim": "Moisture was already present in the northern wall by the time the roofers renewed the tiles.",
+   "file": "10-inspection-report.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Staining patterns and repair records show that the damp in the north wall appeared before the roof tiles were replaced. The tiling work therefore cannot have caused it, and the gutter should be examined."
+  },
+  {
+   "id": 11,
+   "claim": "The vendor will take back extra copies for about three months, but only if they have not been stamped or labelled by the library.",
+   "file": "11-letter-from-a-supplier.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Please note that we accept returns of surplus copies within ninety days, provided they carry no library stamps or labels. Once a volume has been processed for lending, we cannot take it back."
+  },
+  {
+   "id": 12,
+   "claim": "Students' backing for late Thursday hours hinged on the study room upstairs being available during the extension.",
+   "file": "12-survey-summary.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Most student respondents favoured extending Thursday opening until nine, but only if the upstairs study room stayed open too. Without access to that room, a majority said they would not attend."
+  },
+  {
+   "id": 13,
+   "claim": "Members put off ruling on the online movie subscription until spring, while agreeing money for atlases and large-print books.",
+   "file": "13-minutes-of-a-meeting.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The committee approved funds for large-print titles and replacement atlases. A decision on subscribing to the streaming film service was deferred to the spring meeting, pending figures on likely use."
+  },
+  {
+   "id": 14,
+   "claim": "The certified limit for the stack lift is a little under half a tonne, namely four hundred and fifty kilos.",
+   "file": "14-inspection-report.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The goods lift serving the closed stacks is certified for a maximum load of 450 kilograms. The existing notice inside the car gives a higher figure and must be replaced before further use."
+  },
+  {
+   "id": 15,
+   "claim": "Thirty-one people in all, most of them visitors, were cleared from the building after the kitchen smoke.",
+   "file": "15-incident-report.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The alarm sounded at 2.15 pm after a toaster in the staff kitchen began smoking. Twenty-seven members of the public and four staff left the building and assembled by the slipway."
+  },
+  {
+   "id": 16,
+   "claim": "When dating maritime losses, the port's official logs are a sounder authority than the local newspaper.",
+   "file": "16-training-guide.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "For dates of shipwrecks, trainees should rely on the harbourmaster's logbooks in preference to the Elswyn Gazette. The newspaper often printed rumours first and is noticeably less accurate than the logs."
+  },
+  {
+   "id": 17,
+   "claim": "By the chair's account, the volunteer supporters' group organises the annual summer sale, with the library merely providing space.",
+   "file": "17-interview-notes.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "\"The council likes to take credit for the summer book sale,\" she said, \"but it's the Friends who run it. We collect, price and staff the stalls. The library just lends us the forecourt.\""
+  },
+  {
+   "id": 18,
+   "claim": "Electrical renewal at the Fennel Road site is scheduled to be finished before work on the access ramp starts.",
+   "file": "18-minutes-of-a-meeting.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Members heard that at Fennel Road the new ramp would be built first, with rewiring to begin only once the ramp was complete, so that the building keeps one accessible entrance throughout."
+  },
+  {
+   "id": 19,
+   "claim": "Permission to copy historic pictures for publication now rests with the deputy head of the library, not the archivist.",
+   "file": "19-internal-memo.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "With immediate effect, requests to reproduce photographs from the local studies collection must be approved by the Deputy Librarian. The archivist will continue to retrieve and scan images but no longer grants permission."
+  },
+  {
+   "id": 20,
+   "claim": "The order of children's holiday reading kits grew by a third on the previous year, with two thirds of the new total destined for sites other than the main library.",
+   "file": "20-internal-memo.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "We have ordered 600 activity packs for this year's summer reading scheme, up from 450 last year. The central library will keep 200, and the remainder will be divided among the branches before the schools break up."
+  },
+  {
+   "id": 21,
+   "claim": "The former supervisor remembers the storm keeping the Quayside library closed for nearly three months.",
+   "file": "21-interview-notes.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "\"After the storm took the windows out,\" the former supervisor recalled, \"Quayside stayed shut for eleven weeks. We ran a lending table in the church hall until the glaziers had finished.\""
+  },
+  {
+   "id": 22,
+   "claim": "The pump had already stopped working when the boiler's temperature rose too high.",
+   "file": "22-inspection-report.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "Controller records indicate that the circulation pump failed first and the boiler overheated afterwards. The overheating was a consequence of lost flow, and the boiler itself shows no original defect."
+  },
+  {
+   "id": 23,
+   "claim": "The old front tyres on the book van lasted for about fifty-one thousand kilometres.",
+   "file": "23-maintenance-log.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Front tyres replaced on the mobile library van. The previous pair had covered 31,000 kilometres, mostly on the unsealed lanes above Carnwell. Spare checked and found serviceable."
+  },
+  {
+   "id": 24,
+   "claim": "Finding a new children's librarian took over a year.",
+   "file": "24-minutes-of-a-meeting.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The Chair noted with relief that the post of children's librarian had at last been filled. The search had lasted fourteen months and required the vacancy to be advertised three times."
+  },
+  {
+   "id": 25,
+   "claim": "Compiling the index to the parish registers occupied the volunteer for about half a decade.",
+   "file": "25-interview-notes.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "\"I began the parish register index the winter my grandson was born and finished it just before he started school, so five years, working Tuesday afternoons,\" the volunteer explained."
+  },
+  {
+   "id": 26,
+   "claim": "Mobile lending to rural households predated the opening of the town's main library.",
+   "file": "26-training-guide.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "Port Elswyn's travelling book cart was already calling at outlying farms before the Central Library opened its doors. The permanent building came later, funded partly by subscriptions gathered along the cart's route."
+  },
+  {
+   "id": 27,
+   "claim": "On the Northgate drop box, the hinge was renewed ahead of the repainting of its inside.",
+   "file": "27-maintenance-log.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Northgate outdoor return bin: rusted hinge replaced first, then the interior repainted once the new hinge was fitted. Lock cylinder left unchanged. Bin returned to service the following morning."
+  },
+  {
+   "id": 28,
+   "claim": "The annex's washrooms were excluded from the current round of works for cost reasons, though floors and lights went ahead.",
+   "file": "28-minutes-of-a-meeting.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "To keep within budget, members agreed to proceed with new flooring and lighting at the Carnwell Annex but to leave the toilet refurbishment out of this phase altogether."
+  },
+  {
+   "id": 29,
+   "claim": "Early recruits to the doorstep lending service spent about a month and a half shadowing a seasoned colleague.",
+   "file": "29-training-guide.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "When the home delivery scheme began, each new volunteer accompanied an experienced one for six weeks before making visits alone. This pairing period is still remembered as valuable by those who went through it."
+  },
+  {
+   "id": 30,
+   "claim": "The binder reckons stitched volumes survive about triple the borrowing that adhesive-bound ones do.",
+   "file": "30-letter-from-a-supplier.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "In our experience, sewn bindings withstand roughly three times as many loans as glued ones. We would therefore advise paying the higher price for sewn copies of your most popular children's books."
+  },
+  {
+   "id": 31,
+   "claim": "Airing the local history room through its windows is barred once relative humidity exceeds sixty percent.",
+   "file": "31-maintenance-log.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Windows in the local studies room may be opened for ventilation except when the hygrometer reads above 60 percent, in which case they stay shut and the portable unit is used instead."
+  },
+  {
+   "id": 32,
+   "claim": "It falls to the hired electrician to check the emergency lamps each month.",
+   "file": "32-inspection-report.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Monthly testing of the emergency lighting is the duty of the branch supervisor, not the contracted electrician, who attends only for the annual certification. No monthly entries were found since May."
+  },
+  {
+   "id": 33,
+   "claim": "Borrowing records could not be processed electronically for six and a half hours.",
+   "file": "33-incident-report.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The lending system went offline at 9.40 am across all branches and was restored at 4.10 pm the same day. Loans were recorded on paper slips and entered the following morning."
+  },
+  {
+   "id": 34,
+   "claim": "Borrowers were markedly more satisfied with assistance from personnel than with the selection of titles.",
+   "file": "34-survey-summary.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Respondents rated the helpfulness of staff considerably higher than the range of books on offer. Comments on the collection frequently mentioned long waits for new fiction and too few recent travel guides."
+  },
+  {
+   "id": 35,
+   "claim": "The contractor bills extra for post-event cleaning solely when more than sixty people came.",
+   "file": "35-contract-annex.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Additional cleaning after evening events shall be charged to the library only where attendance exceeds sixty persons. Events at or below that number are covered by the standard monthly fee."
+  },
+  {
+   "id": 36,
+   "claim": "Upkeep of the powered front doors is the job of the library's own staff.",
+   "file": "36-inspection-report.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The automatic entrance doors are maintained by the county property office under its own contract. Library staff should report faults to that office and must not arrange repairs themselves."
+  },
+  {
+   "id": 37,
+   "claim": "Northgate relocated its large-type collection downstairs chiefly because the upper floor had run short of shelving.",
+   "file": "37-training-guide.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Large-print books were moved to the ground floor at Northgate because many of their readers found the stairs difficult. The change was not about shelf space, as staff sometimes assume."
+  },
+  {
+   "id": 38,
+   "claim": "A fortnight's worth of count, fourteen dead bulbs, were swapped out overhead in the principal reading hall.",
+   "file": "38-maintenance-log.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Replaced fourteen failed lamps in the main reading room ceiling using the tower scaffold. Two fittings showed scorched connectors and have been isolated until the electrician can attend."
+  },
+  {
+   "id": 39,
+   "claim": "According to the courier, a fixed round two days a week works out cheaper annually than ad hoc pickups.",
+   "file": "39-letter-from-a-supplier.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Having reviewed your inter-branch parcels, we find that a twice-weekly scheduled run would cost you less over a year than booking individual collections as needed, even allowing for quiet months."
+  },
+  {
+   "id": 40,
+   "claim": "Senior borrowers supported automated checkout even if it meant the manned counter would be taken away.",
+   "file": "40-survey-summary.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Older respondents said they would accept self-issue machines so long as a staffed desk remained available during all opening hours. Where removal of the desk was proposed, most opposed the machines."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+Subject: Result of the source check on your report
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and it is not ready to publish yet. 24 claims are confirmed, 8 are wrong, and 8 could not be checked because we did not have a usable copy of the source. No changes have been made to the report so far.
+
+**Claims that need correcting**
+
+- **13 (overnight tanker runs):** A telephone request is not enough. The haulier need not deliver between 10 pm and 5 am unless the Waterworks Engineer declares a public health emergency in writing.
+- **15 (Harbour Terrace):** Residents were without piped water for nineteen days, not under a week.
+- **16 (pipe replacement):** The postponed main is Church Lane, not Mill Road. Mill Road and Tanyard are going ahead on schedule.
+- **21 (network losses):** Losses fell rather than rose, to 22 per cent from 31 per cent the year before.
+- **30 (depot reserves):** The depot held 1,150 litres, well short of the 4,000 litres the emergency plan requires, not comfortably above it.
+- **35 (visitor accommodation):** Holiday lets were left out of the survey because their occupants change weekly. The report says they were included.
+- **36 (Sallow Creek):** Pumping out the enclosure took nineteen days against the five planned, because seawater kept seeping in under the piling. The report says it took under a week, in line with the plan.
+- **37 (water hardness):** The comparison is reversed. Water in the eastern villages was about twice as hard as in the town.
+
+**Claims we could not check**
+
+These may be right or wrong; we can't say until we see the correct documents.
+
+| Claim | Subject | Source file | What we need |
+|---|---|---|---|
+| 2 | Order of works at Brackwater | 02-contract-annex | Edition 3; we have edition 2, which says the sequence was not yet settled |
+| 3 | Drought-time collection at Elsby | 03-interview-notes | Edition 4; the file is missing |
+| 10 | Reason for plastic pipe at Marram Flats | 10-letter-from-a-supplier | Edition 3; we have edition 2, which says the reason was not yet settled |
+| 22 | Greave's shift to night operation | 22-internal-memo | Edition 3; our file contains only an "access denied" page |
+| 23 | Roof repair outside the relining agreement | 23-contract-annex | Edition 5; our file contains only an "access denied" page |
+| 25 | Disconnection for arrears | 25-interview-notes | A complete copy of edition 4; ours is cut off |
+| 28 | Replacement of the wooden lid | 28-maintenance-log | A complete copy of edition 5; ours is cut off |
+| 29 | Extra time on the Quillan line | 29-contract-annex | Edition 2; the file is missing |
+
+**What we need from you**
+
+1. Please send us any of these eight documents you have, or tell us who holds them.
+2. If some can't be obtained, please let us know whether you agree to our leaving those claims out. We recommend not publishing them unchecked.
+
+The eight corrections don't depend on these documents, so they can be made now. We recommend holding publication until they are in and the eight open claims have been either checked or removed.
+
+Kind regards,
+The editorial team

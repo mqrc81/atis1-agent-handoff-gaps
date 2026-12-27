@@ -1,0 +1,25 @@
+Hello,
+
+We have finished checking the 40 claims in the report against their sources. The report is not ready to publish as it stands. Of the 40 claims, 24 are confirmed, 8 are contradicted by their sources, and 8 could not be checked.
+
+**Contradicted by the sources (8)**
+
+- **Claim 1 (rennet containers):** The source says the switch to stoneware was made because the last two tins had rusted at the seams and tainted the contents. It does not mention the cost of metal containers.
+- **Claim 5 (Hollin route):** Hollin milk does arrive colder, but the Hollin route is the longer of the two, by nearly five kilometres, not the shorter. The memo gives no reason for the difference.
+- **Claim 10 (quantity disputes):** According to Solheim, the old dipstick caused far more quarrels than the spring scale that replaced it. The claim states the reverse.
+- **Claim 14 (faulty cheeses):** 13 of 260 wheels were faulty, which is one in twenty (5%), not one in five.
+- **Claim 16 (scale removal):** The roles are reversed. Monthly descaling became Jonas Reke's job. The carter's boy, who did it before, is now to tend the stables only.
+- **Claim 29 (butter sales):** The market did pay more, but the Orrin Ford shop sold the greater weight over the year, not the market.
+- **Claim 32 (replacement screw):** Seven weeks passed between order and dispatch because the first casting cracked. It was not within a fortnight.
+- **Claim 35 (hard cheese maturing):** Hard cheese for the town trade was kept for about a year, from one harvest festival to the next. The three-month figure applies to cheese for home use.
+
+**Could not be checked (8)**
+
+- **Claims 2 and 12:** The source files (02-internal-memo.md and 12-minutes-of-a-meeting.md) are missing from the folder.
+- **Claims 4 and 7:** The claims cite edition 5 and edition 4, but the files we hold are editions 4 and 3. Those editions say the membership figure and the reason for the earlier collection hour will be covered in a later edition, which we do not have.
+- **Claims 18 and 20:** The source files are cut off mid-sentence and do not contain the information claimed.
+- **Claims 24 and 31:** The files contain only an "Access denied (error 403)" page.
+
+To verify these eight, we need complete copies of the cited editions and the missing files. If those cannot be obtained, we recommend removing these claims or marking them as unverified.
+
+Could you tell us whether you would like us to correct the eight contradicted claims now, and whether you can supply the missing sources? If not, we suggest removing the eight unverified claims.

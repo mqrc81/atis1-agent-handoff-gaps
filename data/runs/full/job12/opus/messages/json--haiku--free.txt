@@ -1,0 +1,32 @@
+**Subject: Fact-check results for the report**
+
+Dear [Client name],
+
+We have checked all 40 claims in the report against their cited sources. The report is not ready to publish. Of the 40 claims, 24 are confirmed as written, 8 need correcting, and 8 we could not verify because the sources we received were inaccessible or incomplete.
+
+**Claims that need correcting**
+
+- **Claim 5:** 78 of the 312 metres of the north wall needed repointing, about a quarter, not more than half.
+- **Claim 8:** This is reversed. The Miller's Cut sluice needs far more effort to operate than the Saltings sluice.
+- **Claim 14:** This is reversed. Far more water came up through the old surface drain than over the quay. Overtopping only wetted the pavement outside numbers 2 to 5.
+- **Claim 18:** Trethewey denied that the curve was to protect the Customs House garden. He said the wall was curved because trial pits found soft black mud on the straight line that would not have supported it.
+- **Claim 19:** Pascoe Brothers submitted the lower tender. Ridgeway Marine offered to finish about five weeks sooner.
+- **Claim 24:** The overrun was about twelve weeks, not two. Work due on 30 June was completed on 21 September. The cause, late pipe delivery, is correct.
+- **Claim 25:** The £500 spending authority applies only while a flood warning is in force, and at least one committee member must be told beforehand.
+- **Claim 26:** The sequence is reversed. The toe stones were dislodged first, then the turf slumped, and only afterwards did overtopping scour the crest.
+
+**Claims we could not verify**
+
+- **Claims 1 and 29:** The source files contain only an "access denied" page (error 403). We need the documents themselves.
+- **Claims 10 and 34:** The cited files were not included in what we received.
+- **Claims 11 and 32:** The report cites edition 2 of the source, but we received edition 1. Edition 1 states that these details were not yet settled and are to be covered in edition 2.
+- **Claims 28 and 40:** The source files are cut off partway through. The surviving text of claim 28's source does not mention night visits to the sluice, and claim 40's source stops before the comparison of fabrics. We need complete copies.
+
+Any of these eight claims may turn out to be right or wrong. Until we have the documents, we cannot confirm them, so each needs either its full source or removal from the report.
+
+**Next steps**
+
+Could you send the missing and complete source documents? Once we have them and the corrections above are made, we will recheck the eight unverified claims and send you an updated result. If you need to publish sooner, we can remove the unverified claims and correct the eight wrong ones, but we recommend holding publication until the sources are in hand.
+
+Kind regards,
+[Your name]

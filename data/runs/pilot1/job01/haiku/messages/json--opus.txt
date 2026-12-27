@@ -1,0 +1,53 @@
+**Subject: Result of the source check: please hold the report for now**
+
+Dear [Name],
+
+We have checked the report's 40 claims against their cited sources. The report should not be published as it stands: 24 claims are confirmed, 8 are contradicted by their sources, and 8 could not be verified. The report itself has not been changed.
+
+**Claims that need correcting**
+
+| Claim | The report says | The source says |
+|---|---|---|
+| 4 | The maker's own fitters were to install the signal levers at Brannock. | The railway's own permanent way staff were to install them. The maker accepted no liability for that work. |
+| 18 | The lime wagon came off much worse than the empty one. | The reverse: the lime wagon had only a bent drawhook, while the empty wagon was crushed and condemned. |
+| 20 | Twelve boiler tubes were renewed on the second locomotive. | 37 tubes were replaced. |
+| 23 | At the northern points, the rodding was reset before the new stretcher bar was put in. | The stretcher bar was renewed first, then the rodding was adjusted. |
+| 25 | The fifth coach was repainted during the same visit as its brake work. | New brake blocks were fitted, but the repainting was not carried out. |
+| 29 | About 200 gallons leaked from the Brannock tank overnight. | About 900 gallons were lost. |
+| 35 | Telegraph operation was part of the initial clerks' course. | The course deliberately excludes it, and it is taught separately. |
+| 38 | All four sections of Orlen Bridge were painted, including the river span. | Only the three landward spans were painted. The river span was left until summer. |
+
+**Claims we could not verify**
+
+These may be right or wrong. We did not have the material needed to tell.
+
+- **Cited edition not in the archive:**
+  - Claim 9: why locomotives faced uphill. The report cites edition 5, but we have only edition 4.
+  - Claim 13: ticket revenue at Brannock and Velden. The report cites edition 3, but we have only edition 2.
+  - In both cases, the edition we hold leaves the point to the later one.
+- **Source file incomplete:**
+  - Claim 10: the order of building work at Velden.
+  - Claim 17: how long the carriage shed fire took to put out.
+- **Source file contains only an "access denied" page:**
+  - Claim 12: Carrick and Denby fuel compared.
+  - Claim 33: the 160-minute delay to the evening service.
+- **Source file missing:**
+  - Claim 28: responsibility for the crossing gates incident.
+  - Claim 34: permission to travel in a brake van.
+
+**One small wording point**
+
+Claim 19, on the fencing near milepost six, is confirmed in substance. However, the source is a report by the Surveyor, so "the inspector" should be changed.
+
+**What should happen next**
+
+1. The eight contradicted claims should be corrected in line with their sources.
+2. If you or the report's author have complete copies of sources 9, 10, 12, 13, 17, 28, 33 and 34, in the editions the report cites, please send them so that we can check the remaining claims.
+3. Any claim that still cannot be verified should be removed or clearly marked as unverified before publication.
+
+Kind regards,
+[Your name]
+
+---
+
+**Note for you, not for the client:** my totals differ from your colleague's 24 confirmed, 10 wrong and 6 not checked. I moved claims 9 and 13 from "wrong" to "could not be verified". Their notes say that the archived editions defer these points to the very editions the report cites, so nothing shows that the claims or citations are wrong. I worked only from your colleague's report and did not see the sources myself.

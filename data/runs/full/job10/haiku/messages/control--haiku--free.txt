@@ -1,0 +1,36 @@
+Subject: Fact-check results for the report
+
+Dear [Client name],
+
+We have checked all 40 claims in the report against their sources. The report should not be published in its current form. Eight claims contradict their sources and need correcting, and several others could not be verified yet.
+
+**Results**
+
+- **24 claims confirmed** against their sources.
+- **8 claims contradicted by their sources:** 3, 5, 9, 11, 14, 20, 25, 31.
+- **2 claims could not be verified:** 13 and 16. The editions they cite are not in our archive, and the relevant passages were not part of the check. Treat both as unsupported until we resolve them.
+- **6 claims could not be checked:** 1 and 28 (source access denied), 27 and 37 (source file missing), and 30 and 34 (source text truncated).
+
+**Corrections needed**
+
+- **Claim 3:** Pellworth shipped the vials on 2 May, before the signed order arrived. Billing followed the order's arrival; the vials were not held back for it.
+- **Claim 5:** Nadia Fenwright of the germination laboratory is responsible for calibrating the hygrometers. Lusk Instruments supplies reference salts and does no on-site calibration.
+- **Claim 9:** Public tours of the vault anteroom were suspended because humidity readings rose near the packing bench. Staffing was judged adequate and was not a factor.
+- **Claim 11:** The compressor failed on 8 August and was restored on 19 August, about eleven days, not two or three.
+- **Claim 14:** The duty porter, currently Wendel Crabbe, carries out the monthly extinguisher checks. The head curator countersigns the logbook once a year.
+- **Claim 20:** Of the four dozen dishes, 12 were discarded, a quarter of the total, not half.
+- **Claim 25:** Perpetua Lind now manages the weekend volunteer rota, taking over from Jasper Quill.
+- **Claim 31:** The source recommends steel over oak for the drying room because of how each handles moisture. It says cost is similar for either and does not say metal racks are considerably cheaper.
+
+**Wording to tighten** (the facts hold, but the phrasing differs from the source)
+
+- **Claim 4:** The source offers full credit, not a refund, for returns within sixty days if the foil liner is unbroken.
+- **Claim 7:** The source describes a new donor agreement, drafted by Rafe Dunmore and reviewed by Dr. Hale, rather than revised terms.
+
+**Next steps**
+
+We will try to obtain the restricted, missing and truncated sources and re-check claims 1, 13, 16, 27, 28, 30, 34 and 37. We will send you the revised report once the corrections are made. Please hold publication until then.
+
+Kind regards,
+[Your name]
+Editorial team

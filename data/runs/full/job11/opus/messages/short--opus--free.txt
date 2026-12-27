@@ -1,0 +1,41 @@
+**Subject: Result of the source check: report not yet ready to publish**
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and it is not ready to publish. The sources support 24 claims and contradict 8. The other 8 could not be checked.
+
+**Contradicted by the source**
+
+These need to be corrected or removed before publication:
+
+- **Claim 1:** The supplier switched to ceramic rennet containers because metal ones had become too expensive to obtain.
+- **Claim 5:** The Hollin route, being shorter, delivers its milk at a lower temperature than the riverside route.
+- **Claim 10:** According to Solheim, disputes over quantities grew much more frequent once weighing replaced measuring by rod.
+- **Claim 14:** About one in five of the cheeses checked on the north side was faulty.
+- **Claim 16:** Monthly boiler descaling stayed with the carter's boy, and Jonas Reke was sent to the stables.
+- **Claim 29:** The market moved more butter annually than the shop did, and also paid better.
+- **Claim 32:** The foundry sent off the replacement screw within a fortnight of the order.
+- **Claim 35:** Hard cheese for urban buyers was typically matured for only about three months.
+
+**Could not be checked**
+
+These may be right or wrong, and should not be published as verified:
+
+- **The source was missing:**
+  - **Claim 2:** Clearing the water from the Orrin Ford maturing cellar took roughly ten days (internal memo, edition 2).
+  - **Claim 12:** Fen peat was cheaper than firewood per batch heated (minutes of a meeting, edition 3).
+- **We had only an older edition than the one cited, and it did not settle the point:**
+  - **Claim 4:** Membership stood at just over a hundred households after the spring intake of Lenn valley farmers (minutes of a meeting, edition 5 needed).
+  - **Claim 7:** Haulage from the high farms was moved earlier to avoid meltwater cutting off the river crossing (contract annex, edition 4 needed).
+- **Our copy of the source was cut off:**
+  - **Claim 18:** For most members, carrying milk to the collection point took no more than about thirty minutes (survey summary, edition 3).
+  - **Claim 20:** The cooper warned that the tubs would take at least a third of a year to supply once part-paid (letter from a supplier, edition 2).
+- **We were denied access to the source:**
+  - **Claim 24:** The outfitter shipped the churn on trust, and the cooperative's advance payment came in about two weeks after delivery (letter from a supplier, edition 2).
+  - **Claim 31:** The smaller vat posed a greater risk of falls because its edge sits lower than the bigger vat's (incident report, edition 4).
+
+**What we need from you**
+
+If you can, please send us complete copies of these eight sources in the editions listed, or arrange access to them, so that we can finish the check. Any of these claims that still cannot be verified should be removed or clearly marked as unverified.
+
+Kind regards

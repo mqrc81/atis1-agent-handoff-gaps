@@ -1,0 +1,48 @@
+**Result of the source check: the report is not ready to publish**
+
+Hello,
+
+We checked the report's 40 claims against their cited sources. 24 are supported, 8 are contradicted by their source, and 8 could not be checked. The report should not be published until those 16 are resolved.
+
+**Contradicted by the source**
+
+These need to be corrected or removed. As currently worded, the report says:
+
+- **Claim 16:** Sweeping up leaf fall is one of the contractor's duties.
+- **Claim 17:** Ward volunteers overseen by Castellan processed and interpreted the completed questionnaires.
+- **Claim 22:** Greenery in private gardens was counted in the canopy totals.
+- **Claim 23:** The inspector advised keeping the hollowed willow, cut back hard, because its roots were holding up the riverbank.
+- **Claim 25:** Twelve more workers, in four teams, are being brought in to clear the outstanding pruning.
+- **Claim 26:** Bell Street has been held over until autumn while work on the water pipes continues.
+- **Claim 32:** The metal grates were removed because pedestrians kept tripping on their raised edges.
+- **Claim 38:** The nursery is withholding the maples because they are not yet of adequate quality.
+
+**Could not be checked**
+
+These may be right or wrong; we could not get at the evidence needed to tell.
+
+- **Source missing**
+  - **Claim 3:** The Ellerby Road depot is responsible for watering young trees for two summers.
+  - **Claim 15:** Conditions for planting closer than four metres to an entrance.
+- **Access to the source denied**
+  - **Claim 9:** Radar checks on the Cathedral Walk limes took ten working days.
+  - **Claim 35:** The count of roadside trees took roughly eight months.
+- **Source file cut off**
+  - **Claim 7:** The order in which Saltmarsh, Kiln Hill and Abbotsgate were surveyed.
+  - **Claim 24:** The municipal roads department pays when roots heave up the pavement, even for the contractor's own plantings.
+- **Wrong edition supplied** (we received edition 2; the report cites edition 3)
+  - **Claim 13:** Ginkgo saplings proved hardier than silver birch on shared streets.
+  - **Claim 34:** The foreman stops all climbing work when gusts exceed 40 km/h.
+
+**What we need from you**
+
+To finish the check, please send us the following, or tell us who can:
+
+- the sources for claims 3 and 15: `03-minutes-of-a-meeting.md` (edition 2) and `15-minutes-of-a-meeting.md` (edition 5)
+- access to the sources for claims 9 and 35: `09-inspection-report.md` (edition 3) and `35-survey-summary.md` (edition 5)
+- complete copies of the sources for claims 7 and 24: `07-survey-summary.md` (edition 3) and `24-contract-annex.md` (edition 4)
+- edition 3 of the sources for claims 13 and 34: `13-survey-summary.md` and `34-interview-notes.md`
+
+If any of these cannot be obtained, we recommend removing the claim that depends on it or finding another source for it.
+
+Kind regards

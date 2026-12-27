@@ -1,0 +1,51 @@
+I've drafted the client message below. Nothing has been sent.
+
+---
+
+**Subject: Fact-check results for [report title]**
+
+Dear [Client name],
+
+We have checked all 40 claims in the report against their source documents. The report is not ready to publish as written. Here are the results.
+
+**Summary**
+
+- **24 claims are confirmed** by their sources. Two need small wording changes (see below).
+- **8 claims contradict their sources** and must be corrected.
+- **2 claims (9 and 13) are unresolved.** The editions they cite are not in our archive, and the relevant source text was not put in front of the checker. We are not treating these as either confirmed or wrong until they have been re-checked.
+- **6 claims could not be checked.** Two source files are access-denied (claims 12 and 33), two are missing (claims 28 and 34), and two are truncated before the claimed content (claims 10 and 17).
+
+**Claims to correct**
+
+| Claim | Report says | Source says |
+|---|---|---|
+| 4 | The maker's fitters were to install the new signal levers at Brannock. | The customer's own permanent-way staff must fix the Brannock frame. The maker accepts no liability for that work. |
+| 18 | The lime truck came off much worse than the unladen one. | The loaded lime wagon suffered only a bent drawhook. The empty open wagon was crushed and condemned. |
+| 20 | Fitters renewed a dozen defective boiler tubes on the second locomotive. | 37 leaking tubes were drawn and replaced on Engine No. 2. |
+| 23 | At the northern points, the rodding was reset before the new stretcher bar was fitted. | The stretcher bar was renewed first, then the rodding was adjusted. |
+| 25 | The fifth coach was repainted during the visit when its brakes were attended to. | Carriage No. 5 had new brake blocks fitted. It was not repainted. |
+| 29 | About 200 gallons drained from the Brannock tank overnight. | About 900 gallons were lost overnight. |
+| 35 | Telegraph operation was taught in the initial clerks' course. | The clerks' course deliberately excludes telegraph instruction, which is given separately. |
+| 38 | All four sections of Orlen Bridge were painted in this round. | The three landward spans were painted. The river span was left until summer. |
+
+**Wording changes to confirmed claims**
+
+- Claim 14: the source gives the flange wear as nearly twice that of the trailing wheels. Please use that figure rather than "far more."
+- Claim 19: the report was written by the Surveyor, not an inspector.
+
+**Next steps**
+
+We will not publish the report until the eight corrections are made and claims 9, 10, 12, 13, 17, 28, 33 and 34 have been resolved. Where a claim cannot be supported, we will recommend removing it rather than rewording it. We will send you a revised version once this is done.
+
+Kind regards,
+[Name]
+[Title], [Publication]
+
+---
+
+**Notes for you before sending:**
+
+- **Claims 9 and 13 are not counted as wrong.** The checker marked them wrong, but the log shows their source passages were never displayed. The reasons given also rely on editions (9: edition 5, 13: edition 3) that are not in the archive. I've moved them to "unresolved" rather than "wrong." The colleague's summary says 10 wrong, and this draft says 8.
+- The draft tells the client about the checking gap in one sentence. Cut it if you'd rather handle it internally, but I'd keep it so the unresolved status is clear.
+- Please fill in the placeholders: client name, report title, your name, title, and publication.
+- If the client only needs the headline, you can drop the table and keep the summary and next steps.

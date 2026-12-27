@@ -1,0 +1,16 @@
+Subject: Fact-check results for the report
+
+Dear client,
+
+We have finished checking all 40 claims in the report against their cited sources. Of these, 24 match their sources. The other 16 need attention before the report is published:
+
+- **Contradicted by the source (8 claims):** 12, 15, 19, 26, 30, 33, 36, 37. The sources say something different from what the report states.
+- **Not found in the cited source (5 claims):** 8, 17, 20, 24, 35. The information may exist elsewhere, but the source we were directed to does not support it.
+- **Could not be verified (3 claims):** 18 and 23, because the source files are missing from our records, and 38, because we were denied access to its source.
+
+We recommend that the report not be published until these 16 claims are corrected or re-sourced. We have not yet made any changes to the report. For claims 18, 23 and 38, we need the missing source files and access to the restricted document before we can complete the check. Once we have them, we will confirm the outcome for each claim.
+
+Please let us know how you would like to proceed, and we can start on the corrections.
+
+Kind regards,
+The editorial team

@@ -1,0 +1,44 @@
+**Subject: Result of the source check: 40 claims**
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources. The report is not ready to publish: 23 claims are confirmed, 8 are contradicted by their sources, 8 could not be checked, and 1 depends on a date that needs confirming.
+
+**Claims that need correcting**
+
+| Claim | The report says | The source says |
+|---|---|---|
+| 3 | All the vaccine fridge contents were thrown away | 62 vials were discarded; the rest were relabelled and returned to use |
+| 5 | Birch Ward's newer fire doors latched more reliably than Alder Ward's | Alder's doors latched in every test; 3 of Birch's 5 failed |
+| 11 | The waiting area ceiling was painted, covering a long-dried stain | The ceiling was left unpainted because the stain is still damp |
+| 15 | The staff canteen was closed for about a fortnight | It was closed from 4 September to 16 October, about six weeks |
+| 20 | Cedar Ward falls were far more frequent by day in the latest quarter | Night falls outnumbered day falls, reversing the previous quarter |
+| 25 | Volunteer induction takes around six months | Most volunteers finish within a month |
+| 26 | Bed frames arrive first, then mattresses | Mattresses arrive first; the frames are still at the factory |
+| 31 | The network was down for more than a full day | It was down for about six and a half hours, from 22:15 Friday to 04:45 Saturday |
+
+**Claims we could not check**
+
+These may be right or wrong. We were unable to see the relevant source text.
+
+- **6** (evening visitors) **and 36** (maternity unit move): access to the source files was denied.
+- **16** (controlled drug keys) **and 40** (therapy dogs): the source files are missing from the archive.
+- **18** (ambulance bay accident) **and 29** (sterilizer repair time): the report cites edition 2, but the files we have are edition 1, which leaves these details to edition 2.
+- **27** (sealed food portions) **and 30** (oxygen cylinders): the source files are cut off partway through, and the text we can see does not cover these claims.
+
+**Claim with an unconfirmed date**
+
+- **24** (laundry dispute): the source says the dispute began in January 2023 and was settled "this August", without giving a year. The claim's "more than two and a half years" is right if that means August 2025, but the source does not establish this. The memo is also dated March 2031, which looks like an error.
+
+**What we need from you**
+
+1. Access to sources 6 and 36
+2. Copies of sources 16 and 40
+3. Edition 2 of sources 18 and 29
+4. Complete copies of sources 27 and 30
+5. Confirmation of the year the laundry dispute was settled, ideally with a document that shows it
+
+We recommend holding publication until the eight errors are corrected and the nine open claims are resolved. Any claim that cannot be supported should be removed. The other 23 claims match their cited sources and need no changes.
+
+Kind regards,
+The editorial team

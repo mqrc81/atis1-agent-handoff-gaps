@@ -1,0 +1,28 @@
+Dear [Client name],
+
+We have finished checking the 40 claims in the report against their cited sources. Of the 40, 24 are confirmed, 8 are wrong, and 8 could not be checked. Please do not publish the report until the eight incorrect claims are corrected and the eight unchecked claims are verified.
+
+**Confirmed (24):** Claims 1, 2, 3, 5, 6, 7, 8, 11, 14, 15, 16, 19, 21, 22, 24, 26, 27, 30, 31, 32, 36, 37, 39 and 40 match their sources. Claim 19 needs one wording change: it says an inspector made the finding, but the source is a surveyor's report.
+
+**Wrong (8):** These claims contradict their sources.
+
+- **Claim 4:** The railway's own permanent way staff fix the Brannock cabin frame, not the maker's fitters. The maker accepts no liability for that work.
+- **Claim 18:** The loaded lime wagon suffered only a bent drawhook. The empty open wagon was crushed and condemned. The claim reverses this.
+- **Claim 20:** 37 leaking tubes were replaced on Engine No. 2, not a dozen.
+- **Claim 23:** At the northern points, the stretcher bar was renewed first and the rodding adjusted afterwards. The claim reverses this order.
+- **Claim 25:** Carriage No. 5 was not repainted during the brake work.
+- **Claim 29:** About 900 gallons drained from the Brannock tank overnight, not about 200.
+- **Claim 35:** Telegraph instruction is deliberately excluded from the booking clerks' course. The claim says it is included.
+- **Claim 38:** The three landward spans of Orlen Bridge were painted. The river span was left until summer.
+
+**Not checked (8):**
+
+- **Claims 9 and 13:** Each cites an edition we do not have. For claim 9 we have edition 4, not edition 5, and the firebox claim does not appear in the available text. For claim 13 we have edition 2, not edition 3, and it contains no Brannock or Velden ticket figures.
+- **Claims 10 and 17:** The source files are cut off mid-sentence. The text for claim 10 does not mention the waiting room, and the text for claim 17 ends before the fire-duration detail.
+- **Claims 12 and 33:** The sources returned "access denied" (error 403).
+- **Claims 28 and 34:** The cited files are not in the sources folder.
+
+To finish these, we need the complete editions for claims 9 and 13, full copies of the files for claims 10 and 17, access to the sources for claims 12 and 33, and the files for claims 28 and 34. Once we have them, we will check these eight claims and send you an updated result. We can also propose corrected wording for the eight wrong claims if you would like.
+
+Kind regards,
+[Your name]

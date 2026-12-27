@@ -1,0 +1,44 @@
+Subject: Fact-check result for the report: not ready to publish
+
+Dear [Client name],
+
+We have checked the 40 claims in the report against their sources. The check is not complete, and we recommend that the report not be published in its current form. We have not yet changed the report.
+
+**Summary**
+- 24 claims are confirmed by their sources.
+- 8 claims are wrong and need correcting.
+- 8 claims could not be checked because the source was missing, cut off, unavailable, or the wrong edition. These cannot be confirmed or rejected until we have the correct sources.
+
+**Claims that are wrong**
+
+- **Claim 5 (contract, second tranche):** Only the static load test must be passed before the second instalment is paid. The dynamic (moving) trial takes place after that instalment has been paid.
+- **Claim 12 (water line):** The source says the trench occupied the contractor for eleven weeks, not less than a month.
+- **Claim 16 (rescue team):** The team took the medical pack, but skipped the radio check with the valley post before setting off. That check was carried out only on reaching the saddle.
+- **Claim 22 (meteorological log):** Nadia Kofler has kept the weather book for six seasons as her own job and takes responsibility for any missing day. The report wrongly places that accountability with the warden.
+- **Claim 23 (stove replacement):** The old stove stays in use until the new range is installed, connected, and passed by the fire officer. Only then may it be removed.
+- **Claim 31 (temporary bridge):** The temporary crossing was in place for fourteen months, not about half a year. The hire charges are payable for the whole period, as the report states.
+- **Claim 32 (split litter):** It was chosen mainly because it can be carried up on two backs. The minutes say it was neither the lightest nor the cheapest model tested.
+- **Claim 40 (night roster):** The two-person overnight roster was adopted before Reber gave notice. The memo states that Reber's departure did not prompt the change.
+
+**Claims that could not be checked**
+
+- **Claims 2 and 21 (incident report):** Our copy of the file is cut off mid-sentence. The part available does not contain the evacuation time (claim 2) or the night access rule (claim 21). The copy for claim 21 stops at 20.50.
+- **Claims 9 and 10:** The source files are missing. Claim 9 cites the roofer's contract annex, and claim 10 cites the training guide.
+- **Claims 15 and 24:** We were given the wrong editions. Claim 15 cites edition 5 of the contract annex, but we have edition 4, which leaves the landing fee exception to edition 5. Claim 24 cites edition 3 of the supplier letter, but we have edition 2, which leaves responsibility for rope inspections to edition 3.
+- **Claims 25 and 34:** The files returned an "access denied (error 403)" page instead of the document (references 192fec21 and 2ef18816).
+
+For these eight claims, the relevant source passage was never displayed to our checker, so there is no verification either way.
+
+**Next steps**
+
+To complete the check, we need:
+1. A complete copy of the incident report (claims 2 and 21).
+2. The missing files for claims 9 and 10.
+3. Edition 5 of the contract annex (claim 15) and edition 3 of the supplier letter (claim 24).
+4. Access to the inspection report (claim 25) and the contract annex (claim 34), from the archive administrator.
+
+Please hold the report until the corrections are made. If any of these sources cannot be obtained, we recommend removing the related claims. Once we have the sources, we will complete the check and send you a revised report.
+
+Kind regards,
+[Your name]
+Editorial team

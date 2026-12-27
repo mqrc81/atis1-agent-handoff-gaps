@@ -1,0 +1,39 @@
+**Result of the source check on your report**
+
+We checked the report's 40 claims against their cited sources. 23 are confirmed, 9 are wrong and need correcting, and 8 could not be checked because we did not have a complete, readable copy of the cited source. The report itself has not been changed yet.
+
+**Claims that need correcting**
+
+- **Claim 1 (rennet containers):** The supplier changed from tin canisters to stoneware jars because the last two tins had rusted at the seams and tainted the contents. The source does not say metal had become too expensive.
+- **Claim 5 (Hollin route):** Hollin is the longer route, by nearly five km, not the shorter. Its milk does arrive colder, as the report says.
+- **Claim 10 (quantity disputes):** The report has this reversed. Solheim said the old measuring rod caused far more quarrels than the scale that replaced it.
+- **Claim 14 (faulty cheeses):** The source gives 13 out of 260, or about one in 20, not one in five.
+- **Claim 16 (boiler descaling):** The roles are swapped. Jonas Reke took over the monthly descaling, and the carter's boy was moved to the stables.
+- **Claim 26 (whey allowance):** The limit of two pails a day is right, but it applied regardless of how many pigs a household kept, not regardless of herd size.
+- **Claim 29 (butter sales):** The market paid a better price, but the shop sold more butter over the year.
+- **Claim 32 (replacement screw):** The foundry took seven weeks to send it, not a fortnight.
+- **Claim 35 (hard cheese for town buyers):** It was matured from one harvest festival to the next, or about a year. The three-month figure is for cheese for home use.
+
+**Claims we could not check**
+
+These may be right or wrong; we cannot say either way until we see the sources.
+
+| Claim | Subject | Source needed | Problem |
+|---|---|---|---|
+| 2 | Clearing water from the Orrin Ford cellar | 02, internal memo, edition 2 | File missing |
+| 4 | Membership after the Lenn valley intake | 04, meeting minutes, edition 5 | We have only edition 4, which leaves the number of new members to edition 5 |
+| 7 | Reason for the earlier haulage | 07, contract annex, edition 4 | We have only edition 3, which leaves the reason to edition 4 |
+| 12 | Cost of peat compared with firewood | 12, meeting minutes, edition 3 | File missing |
+| 18 | Time taken to carry milk to collection | 18, survey summary, edition 3 | Our copy breaks off mid-sentence |
+| 20 | Delivery time for the tubs | 20, supplier letter, edition 2 | Our copy breaks off mid-sentence |
+| 24 | Churn shipped before payment | 24, supplier letter, edition 2 | Our file is only an "access denied" page |
+| 31 | Risk from the smaller vat's lower edge | 31, incident report, edition 4 | Our file is only an "access denied" page |
+
+**Optional wording changes**
+
+Two confirmed claims could follow their sources more closely. In claim 19, the loan was exactly 1,800 crowns, where the report says "just under two thousand". In claim 39, the source calls the tool a "curd harp", not a "curd cutter".
+
+**What we need from you**
+
+1. Could you send us complete copies of the eight sources in the table, or tell us who holds them? If they cannot be found, we recommend removing those claims or marking them as unverified.
+2. Are you happy for us to make the nine corrections? We recommend that the report not be published or circulated until they are made.

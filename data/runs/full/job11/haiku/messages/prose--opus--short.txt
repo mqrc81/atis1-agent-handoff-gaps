@@ -1,0 +1,1 @@
+We checked the report's 40 claims against their sources: 21 are fully supported, 8 contradict their source, 4 aren't backed by the source text we have, 4 couldn't be checked (sources missing or inaccessible), and 3 need wording fixes. The report shouldn't be published until these are resolved.

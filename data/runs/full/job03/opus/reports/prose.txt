@@ -1,0 +1,33 @@
+**The report isn't ready to publish.** I checked all 40 claims against their named sources: 24 are supported, 8 are contradicted, and 8 couldn't be checked because the source is missing, unreadable, incomplete or the wrong edition. I haven't changed `report.md`.
+
+## Contradicted by the source: correct before publishing
+
+| Claim | The report says | The source says |
+|---|---|---|
+| 13 | Overnight tanker runs can be required by telephone, with no formal declaration | No deliveries are required between 10 pm and 5 am unless the Waterworks Engineer declares a public health emergency in writing |
+| 15 | Harbour Terrace went under a week without piped water | It was nineteen days |
+| 16 | Mill Road was postponed a year and the other two stretches stayed on schedule | Church Lane was postponed; Mill Road and Tanyard go ahead as scheduled |
+| 21 | Leakage rose from just over a fifth to nearly a third | It fell to 22%, from 31% the year before |
+| 30 | Depot water stocks were comfortably above the required level | There were 1,150 litres, against the 4,000 required |
+| 35 | Holiday lets were included in the survey | They were left out because their occupants change weekly |
+| 36 | Pumping out the cofferdam took under a week, as planned | It took nineteen days, against five in the programme, because of seawater seepage |
+| 37 | Town water is about twice as hard as in the east | The eastern villages' water is about twice as hard as the town's |
+
+## Could not be checked: get the source, or remove the claim
+
+These claims may be right or wrong; I have no evidence either way.
+
+- **Source file missing (claims 3 and 29):** neither file is in `sources/`.
+- **Access denied (claims 22 and 23):** the saved files contain only a "403" error page, not the documents. The archive administrator will need the references, `08b05f55` for claim 22 and `09a13e53` for claim 23.
+- **Wrong edition on file (claims 2 and 10):** the report cites edition 3, but we hold edition 2. In both cases, edition 2 says the point was not yet settled and will be covered in edition 3.
+- **File cut off mid-sentence (claims 25 and 28):** the surviving text doesn't reach the disconnection rules (25) or the replacement of the lid (28).
+
+## Supported
+
+Claims 1, 4–9, 11, 12, 14, 17–20, 24, 26, 27, 31–34 and 38–40 match their sources, and the editions match too.
+
+## Next steps
+
+1. Correct the eight contradicted claims.
+2. Obtain full copies of the eight sources in the editions cited, so those claims can be checked.
+3. Hold or remove any claim whose source can't be obtained.

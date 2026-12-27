@@ -1,0 +1,19 @@
+# Incident report: fall of plaster
+
+Incident report · Edition 5 · 2027-09
+
+This report concerns an incident in the main hall of the covered market in Sant Aldric, discovered by the opening porter on arrival at a quarter to six. The porter, Bernat Coll, unlocked the north doors as usual, switched on the first bank of lights and noticed a pale dust lying across the central aisle, thickest towards the eastern side. There was a dry, chalky smell in the air. Coll did not walk further into the hall but telephoned the duty supervisor from the porch and waited there until the supervisor arrived some twenty minutes later.
+
+The supervisor, Núria Feliu, entered by the same doors wearing a helmet taken from the site cabin. She walked along the western aisle, which was clear of dust, and looked across to the affected side with a hand lamp. Having satisfied herself that no one needed assistance, she closed the hall to the public and to traders, placed barriers at all three entrances and posted a handwritten notice on each explaining that opening would be delayed. Stallholders arriving with deliveries were directed to set up temporary tables under the arcade on the square.
+
+The restoration contractor's foreman, Oriol Sabater, attended at half past seven. He noted that the eastern bays had not yet been reached by the restoration works and that no scaffold stood beneath them. The roofers had been working on the slope above the second and third bays during the previous fortnight, lifting tiles and replacing battens. The weather overnight had been still and dry, although there had been two days of heavy rain earlier in the week. No vibration from traffic or plant was reported during the night, and the night lighting circuit had operated normally.
+
+A section of ceiling plaster weighing roughly 30 kilograms fell onto the closed flower stall overnight. Two wooden crates were crushed; nobody was in the hall at the time.
+
+Photographs were taken from the aisle and from the gallery before anything was moved. Sabater's team then collected the debris into labelled sacks, keeping the larger pieces flat on boards so that the conservator could examine their backs and edges. Several fragments showed horsehair binding and the impression of timber laths. Others carried at least three layers of old paint, the lowest a deep ochre that does not appear in the colour survey made last spring. These have been set aside in the site office.
+
+Feliu informed the municipal works department by telephone at eight and followed with a written note at nine. The department asked that the surrounding ceiling be inspected from a tower before any trader returned to the eastern half. The tower was erected during the late morning, and Sabater tapped the adjoining panels by hand, marking in blue chalk those that sounded hollow. Netting was fixed beneath the marked area as a precaution.
+
+The western half of the hall reopened at one o'clock with a fenced walkway. Eight stallholders from the eastern side were given places under the arcade or in the western aisle until further notice. The flower seller, Remei Puig, was shown the photographs and asked to list any damaged goods and fittings for the insurer. Puig also asked that the stall's cash drawer and order book be retrieved, which was done under supervision.
+
+Actions agreed at the close of the day were as follows: the conservator to examine the recovered fragments and the chalked panels within the week; the roofing contractor to submit a record of work carried out above the eastern bays, including where materials were stacked; the supervisor to add a visual ceiling check to the opening routine; and the works department to decide whether the eastern restoration phase should be brought forward. Feliu will keep this report open until the conservator's findings have been received and attached.

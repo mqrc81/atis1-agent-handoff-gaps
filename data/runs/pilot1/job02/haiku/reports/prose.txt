@@ -1,0 +1,38 @@
+The report is not ready to publish. I checked all 40 claims against the sources they name. 23 hold up, 8 are contradicted by their sources, 4 are not supported by the text available, 4 cannot be checked because the source is missing or locked, and 1 is numerically loose. I did not change `report.md`.
+
+**Contradicted by the source (8):**
+- **Claim 6:** Says the slating contractor is responsible for keeping rain out of open roof bays. Source 06 gives that duty to the scaffolding firm, Tressol Frères, and says it is not the roofing contractor's.
+- **Claim 14:** Says early upstairs access needs a barrier only over the damaged stretches of balustrade. Source 14 requires a temporary rail at least 1.1 m high along the entire length.
+- **Claim 17:** Says about a quarter of respondents walked to the market. Source 17 says just under two-thirds did.
+- **Claim 20:** Says the stallholders' association looks after the ramps and winter ice treatment. Source 20 says the municipal roads department does.
+- **Claim 30:** Says dismantled blocks are interchangeable and labelling only matters for billing. Source 30 says each arch stone was shaped for its place and must be numbered.
+- **Claim 32:** Says the goods lift was shut down because its motor failed. Source 32 says the motor runs normally; the problem is a lower door interlock that can be forced open.
+- **Claim 36:** Says Pellerin's bid was both cheaper and faster. Source 36 says Atelier Sorel was cheaper and Pellerin was faster.
+- **Claim 40:** Says netting was fitted to keep wind-blown leaves out of the tower. Source 40 says it was fitted to keep pigeons out.
+
+**Not supported by the available text (4):**
+- **Claim 9:** Describes the glazier's sequence of shaping, heat treatment and edging. Source 09 is cut off mid-sentence and the visible text contains none of this. It may be in the missing part, which I cannot see.
+- **Claim 13:** Says the caretaker's lodge was left unassessed. Source 13 is cut off ("In the galleries, the") and no source in the folder mentions a lodge.
+- **Claim 22:** Gives the order of power, calling for help, and water shut-off. The cited file is edition 1, not edition 2 as the claim says. Edition 1 says the sequence "will be covered in edition 2", and its list of actions is empty.
+- **Claim 24:** Says the ironworks delivered gates before the down payment. The cited file is edition 3, not edition 4 as the claim says. Edition 3 says the order and payment sequence "will be covered in edition 4".
+
+**Cannot be checked (4):**
+- **Claim 3:** Source 03 is an "Access denied (error 403)" page (reference 40820821).
+- **Claim 12:** Source 12 is an "Access denied (error 403)" page (reference a4252212).
+- **Claim 8:** `sources/08-inspection-report.md` does not exist.
+- **Claim 29:** `sources/29-internal-memo.md` does not exist.
+
+**Numerically loose (1):**
+- **Claim 28:** Says "just over a dozen" panes were renewed. Source 28 says fourteen (eleven on the south face, three on the north). It should say fourteen.
+
+**Verified (23):** Claims 1, 2, 4, 5, 7, 10, 11, 15, 16, 18, 19, 21, 23, 25, 26, 27, 31, 33, 34, 35, 37, 38, 39.
+Three of these need a note:
+- Claim 19 is accurate, but the source says the Sunday winding stopped when the Aubrac shop closed.
+- Claim 34 says the two-year guarantee runs "after completion". The source says twenty-four months from handover, with five years for the carved keystones.
+- Claim 38 says "published sources"; the source names the old guidebook specifically.
+
+**Decisions for you before publishing:**
+1. Correct or remove the eight contradicted claims. The source text is clear on each, so I can rewrite them to match the sources if you want.
+2. Decide what to do with claims 9, 13, 22 and 24. The fix is either to obtain the full or correct edition of each source, or to drop the claim.
+3. Locate the missing and access-denied files (08, 29, 03, 12). Claims 3 and 12 may need the archive administrator with the reference numbers above.
+4. Correct the edition numbers on claims 22 and 24, and reword claim 28 to "fourteen".

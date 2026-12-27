@@ -1,0 +1,34 @@
+Subject: Fact-check results for your report
+
+Dear [Client name],
+
+We have checked all 40 claims in the report against their cited sources. Twenty-four are confirmed. Sixteen are not, so the report should not be circulated in its current form.
+
+**Contradicted by the sources (8):**
+- **Claim 2:** The Heron's rudder took nearly seven weeks to repair, not about a week.
+- **Claim 4:** The Grebe, not the Kittiwake, had markedly more underwater corrosion.
+- **Claim 13:** Three people were recovered from the water, not one.
+- **Claim 20:** The coating costs more per tin than the current varnish, not less. It lasts about twice as long.
+- **Claim 26:** The Fallow Point midday stop was dropped because of silting, not low passenger numbers.
+- **Claim 28:** Thefts at the quay are rare. The watchman was kept because insurers require someone on site while boilers are banked.
+- **Claim 36:** The pressure was reduced because the safety valve is an obsolete pattern with no tested spring available, not because of tube wear.
+- **Claim 38:** Sailing-time questions were in the survey. The section cut before printing covered freight charges.
+
+**Not supported by the cited text (4):**
+- **Claims 15 and 17:** The cited source text is cut off and does not contain the stated facts.
+- **Claims 16 and 32:** The cited edition is not in our source set, and the available edition does not contain the stated facts.
+
+**Could not be verified (4):**
+- **Claims 21 and 30:** We could not access the source files.
+- **Claims 25 and 34:** The cited source files are not in our source set.
+
+**Other corrections:**
+- **Claim 7:** The figure is correct, but the pronoun should be "they" (the source uses they/them for the former clerk).
+- **Claims 5, 10 and 33:** The sources support these, but the wording should be adjusted to match the sources more closely: "departure boards", "log writer" and "wagons".
+
+We are correcting or removing the 16 flagged claims and will hold the report until the unverified claims have been checked against sources we can access. We will send you the revised report once that is done.
+
+Kind regards,
+
+[Your name]
+Editorial team

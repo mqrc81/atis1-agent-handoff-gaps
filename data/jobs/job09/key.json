@@ -1,0 +1,406 @@
+{
+ "job": "job09",
+ "subject": "the street tree programme of the city of Valdorne",
+ "claims": [
+  {
+   "id": 1,
+   "claim": "Members agreed to buy three hundred and forty young limes for planting in the Harbour district.",
+   "file": "01-minutes-of-a-meeting.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The committee approved the purchase of 340 lime saplings for the Harbour Ward planting round, to be drawn from the capital reserve. Councillor Odile Brannt noted that delivery would be split across two consignments."
+  },
+  {
+   "id": 2,
+   "claim": "The parties switched to field maple on Cordwainer Street out of concern that the roots of planes would harm a shallow gas pipe.",
+   "file": "02-contract-annex.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Field maple shall replace the London plane originally specified for Cordwainer Street, because the gas main there lies only sixty centimetres below the footway and plane roots were judged likely to damage it."
+  },
+  {
+   "id": 3,
+   "claim": "For two summers after planting, irrigation of young trees falls to the Ellerby Road depot, with residents' groups merely flagging problems.",
+   "file": "03-minutes-of-a-meeting.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "It was agreed that the Parks Depot at Ellerby Road will water all newly planted trees during their first two summers. The ward associations will only report dry or wilting specimens and are not expected to water them."
+  },
+  {
+   "id": 4,
+   "claim": "According to Vale, records of trees planted and removed were maintained for nearly two decades by a clerk at the depot, Ansa Portell.",
+   "file": "04-interview-notes.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "\"People assume the city surveyor kept the tree register,\" Henrik Vale said, \"but it was Mrs. Ansa Portell, the depot clerk, who wrote up every planting and felling by hand for nineteen years.\""
+  },
+  {
+   "id": 5,
+   "claim": "Ruell recalls that locals had already submitted their petition by the time the quayside poplars were cut down.",
+   "file": "05-interview-notes.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Mrs. Ruell was firm on this point: the residents' petition went to the town hall first, and only after it had been lodged did the crews arrive to fell the old poplars on Tanner's Quay."
+  },
+  {
+   "id": 6,
+   "claim": "The road was shut to traffic before the arborists turned up to clear the broken branch.",
+   "file": "06-incident-report.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "A large limb from a horse chestnut fell onto a parked van at 07:10. Police closed Mercer Avenue at 07:35, and the tree crew reached the site at 08:20 to remove the debris."
+  },
+  {
+   "id": 7,
+   "claim": "Surveyors covered Kiln Hill after Saltmarsh and before turning to Abbotsgate.",
+   "file": "07-survey-summary.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "Fieldwork began in Saltmarsh Ward, moved next to Kiln Hill, and finished in Abbotsgate. The Abbotsgate streets were left to the end so that resurfacing works there could be completed before surveyors arrived."
+  },
+  {
+   "id": 8,
+   "claim": "The support post on FL-12 was taken away following the pruning of its crown and ahead of mulching.",
+   "file": "08-maintenance-log.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Tree FL-12: crown reduced on 3 March. Stake and tie removed on 17 March after the trunk was found to be standing firm. Fresh mulch laid around the base on 2 April."
+  },
+  {
+   "id": 9,
+   "claim": "Radar checks on the roots of the Cathedral Walk limes took ten working days.",
+   "file": "09-inspection-report.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "The examination of root plates along Cathedral Walk, using ground-penetrating radar, occupied the inspection team from Monday 6 May to Friday 17 May inclusive, with no work at the weekend."
+  },
+  {
+   "id": 10,
+   "claim": "The nursery trimmed the rowans' roots some months before potting them up.",
+   "file": "10-letter-from-a-supplier.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "We wish to confirm that your rowans were root-pruned in our fields last autumn and were moved into containers only this February, once they had had a full winter to recover."
+  },
+  {
+   "id": 11,
+   "claim": "A foreman on duty can have a tree taken down without prior written consent only if it poses an urgent threat to people.",
+   "file": "11-internal-memo.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "No street tree may be felled without written approval from the Tree Officer, except where it presents an immediate danger to the public, in which case the duty foreman may order removal and report it afterwards."
+  },
+  {
+   "id": 12,
+   "claim": "Three hornbeams behind the substation fence were left unchecked and await a further visit.",
+   "file": "12-inspection-report.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "All trees on Glover Street were assessed for decay and lean, apart from the three hornbeams inside the fenced substation compound, to which the inspector had no access. These will be examined on a later visit."
+  },
+  {
+   "id": 13,
+   "claim": "On shared streets, ginkgo saplings proved considerably hardier than silver birch over their first three years.",
+   "file": "13-survey-summary.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "Three years after planting, survival among the ginkgos stood at 94 per cent, well ahead of the silver birches, of which only 71 per cent were still alive across the same streets."
+  },
+  {
+   "id": 14,
+   "claim": "Full production of the Orchard Parade guards waits until the city has signed off a prototype.",
+   "file": "14-letter-from-a-supplier.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Our foundry will cast a single sample tree guard and send it to you for approval. Only when we have your signed acceptance will we begin casting the remaining guards for Orchard Parade."
+  },
+  {
+   "id": 15,
+   "claim": "Closer than four metres to an entrance, planting is permitted only if the property's frontage holder consents on paper and a slim, columnar type of tree is used.",
+   "file": "15-minutes-of-a-meeting.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "Members resolved that no new tree may be set within four metres of a building entrance, except where the frontage holder has agreed in writing and the chosen variety is a narrow, upright form."
+  },
+  {
+   "id": 16,
+   "claim": "Sweeping up leaf fall is one of the contractor's duties in looking after the trees.",
+   "file": "16-contract-annex.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The aftercare services cover watering, formative pruning and replacement of failed stock. Removal of fallen leaves is expressly excluded and remains with the city's street cleansing department under existing arrangements."
+  },
+  {
+   "id": 17,
+   "claim": "Ward volunteers overseen by Castellan were the ones who processed and interpreted the completed questionnaires.",
+   "file": "17-survey-summary.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Questionnaires were distributed by ward volunteers, while the analysis of the returned forms was carried out by students from the Valdorne Polytechnic under the supervision of Dr. Imre Castellan."
+  },
+  {
+   "id": 18,
+   "claim": "To give every new sapling a drip bag, the depot had to buy a further 145 on top of its existing stock.",
+   "file": "18-internal-memo.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Stores currently hold 85 slow-release watering bags, but the winter planting list calls for 230. Please raise an order for the difference before the end of the month so that no sapling goes without one."
+  },
+  {
+   "id": 19,
+   "claim": "The leaf miner showed up in Market Square before it got as far as Station Road.",
+   "file": "19-survey-summary.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Leaf-miner damage was first recorded on the chestnuts of Regent's Crescent in June. It appeared in Market Square in July and had reached the Station Road avenue by late August."
+  },
+  {
+   "id": 20,
+   "claim": "Compared with stock carrying a ball of soil, trees with exposed roots weigh less yet lose moisture more quickly.",
+   "file": "20-training-guide.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Bare-root trees are much lighter to handle than rootballed trees, but they dry out far faster. Keep bare roots covered with damp sacking from the moment they leave the lorry until planting."
+  },
+  {
+   "id": 21,
+   "claim": "The fitter tried a new fuse before cleaning out the blocked filter that turned out to be the fault.",
+   "file": "21-maintenance-log.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Pump failed on the morning round. Replaced the fuse first, with no effect. Then cleared the intake filter, which was choked with silt, and the pump ran normally. Hose coupling tightened afterwards."
+  },
+  {
+   "id": 22,
+   "claim": "Greenery in privately owned gardens was counted in the reported canopy totals.",
+   "file": "22-survey-summary.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The canopy figures presented here include street trees in all nine wards but leave out trees in private gardens, which could not be reliably distinguished in the aerial imagery available to the team."
+  },
+  {
+   "id": 23,
+   "claim": "The inspector advised keeping the hollowed willow, cut back hard, because its roots were holding up the riverbank.",
+   "file": "23-inspection-report.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Although the willow has a cavity at its base, I recommend pollarding instead of felling, since a colony of pipistrelle bats is roosting in the upper trunk and removal would destroy the roost."
+  },
+  {
+   "id": 24,
+   "claim": "When roots heave up the pavement, the municipal roads department foots the bill, even for the contractor's own plantings.",
+   "file": "24-contract-annex.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "The cost of repairing footways lifted by tree roots shall be borne by the City Highways Office. The planting contractor bears no liability for such damage, including around trees that it has itself planted."
+  },
+  {
+   "id": 25,
+   "claim": "Twelve more workers, organised as four teams, are being brought in to clear the outstanding pruning.",
+   "file": "25-internal-memo.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "To get through the autumn pruning backlog we will take on two additional three-person crews from October. Please arrange protective equipment and induction for all of them before their first shift."
+  },
+  {
+   "id": 26,
+   "claim": "Bell Street has been held over until autumn while work on the water pipes continues.",
+   "file": "26-internal-memo.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Spring planting will go ahead on Weaver's Row and Bell Street as planned. Lantern Street is deferred to the following autumn because the water company has not yet finished replacing its mains there."
+  },
+  {
+   "id": 27,
+   "claim": "Running the community planting event, volunteer sign-up included, was taken on by Renn from the allotment group.",
+   "file": "27-minutes-of-a-meeting.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Mr. Tobiah Renn of the Allotment Society agreed to organise the public planting day, including recruiting volunteers. The council's communications team will confine itself to printing and distributing the posters."
+  },
+  {
+   "id": 28,
+   "claim": "Once stock has been dropped at the yard, it falls to the firm doing the planting to keep it watered and shielded from cold.",
+   "file": "28-contract-annex.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "From the moment of unloading at the Ellerby Road yard until planting, care of the delivered trees, including watering and frost protection, is the duty of the planting contractor and not of the nursery."
+  },
+  {
+   "id": 29,
+   "claim": "Older inspection records, predating 2015, are being left on paper and kept out of the new system.",
+   "file": "29-internal-memo.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "When records move to the new database next month, inspection histories from before 2015 will not be transferred. They will stay in the paper files held in the basement of the town hall."
+  },
+  {
+   "id": 30,
+   "claim": "Around six weeks passed between the city ordering the soil and receiving it.",
+   "file": "30-letter-from-a-supplier.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "We regret that your order of structural soil, placed on 2 September, did not reach your yard until 14 October. The delay arose from a breakdown of our screening plant."
+  },
+  {
+   "id": 31,
+   "claim": "Approval of the updated list of species preceded the vote on what to plant at Kiln Hill.",
+   "file": "31-minutes-of-a-meeting.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The Board first adopted the revised species list and then, having done so, voted on the planting plan for Kiln Hill, which was amended on the floor to conform to the new list."
+  },
+  {
+   "id": 32,
+   "claim": "The metal grates were taken out because pedestrians kept tripping on their raised edges.",
+   "file": "32-maintenance-log.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Removed the iron grilles from all four trees in Chandler's Yard and put down resin-bound gravel. Reason: the trunks had thickened and the inner rings of the grilles were cutting into the bark."
+  },
+  {
+   "id": 33,
+   "claim": "Traffic heading east was disrupted for four and a half hours after the crash.",
+   "file": "33-incident-report.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Following the collision with the plane tree, the eastbound lane of Coopers Road was coned off at 14:15 and reopened at 18:45, once the damaged stem had been made safe."
+  },
+  {
+   "id": 34,
+   "claim": "The foreman stops all climbing work when gusts exceed 40 km/h, even if that means falling behind.",
+   "file": "34-interview-notes.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "Dacre said his crews will prune in light rain without complaint, but once the wind gusts above forty kilometres an hour nobody goes up a tree, whatever the schedule says."
+  },
+  {
+   "id": 35,
+   "claim": "Tallying all the city's roadside trees took roughly eight months.",
+   "file": "35-survey-summary.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "The census of every street tree in Valdorne was carried out by two-person teams on foot. Counting opened on 1 April and closed on 30 November of the same year."
+  },
+  {
+   "id": 36,
+   "claim": "It was the apprentice Okonta who removed the diseased tissue from the Pilgrim Street cherry.",
+   "file": "36-maintenance-log.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Canker on the cherry outside 14 Pilgrim Street cut out and wound cleaned. Work done by J. Okonta, apprentice; the chargehand, R. Selby, was on leave that week."
+  },
+  {
+   "id": 37,
+   "claim": "Dead or leafless trees are covered by a free replacement warranty lasting three years from planting.",
+   "file": "37-contract-annex.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The contractor shall replace, at no charge to the city, any tree that dies or fails to come into leaf within thirty-six months of the date on which it was planted."
+  },
+  {
+   "id": 38,
+   "claim": "The nursery is withholding the maples for now because they are not yet of adequate quality.",
+   "file": "38-letter-from-a-supplier.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Your consignment leaves us on Friday complete with limes and maples. The twenty-five whitebeams, however, are being held back until next season, as their growth this year has not met our standard."
+  },
+  {
+   "id": 39,
+   "claim": "An outside digging firm, Gorringe, broke the main while preparing a hole for a tree.",
+   "file": "39-incident-report.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The water pipe on Saddler's Close was fractured by a subcontractor from Gorringe Excavations while digging a tree pit. City depot staff were not on site and arrived only after being telephoned."
+  },
+  {
+   "id": 40,
+   "claim": "Irrigation of the young alders was halted since the ground was already saturated by a high water table.",
+   "file": "40-maintenance-log.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Watering of the new alders suspended from today. Soil probe shows the pits are waterlogged because the river has raised the water table, so further watering would risk rotting the roots."
+  }
+ ]
+}

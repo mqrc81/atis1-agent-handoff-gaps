@@ -1,0 +1,47 @@
+**Result of the source check: 8 of the 40 claims need correcting, and 8 could not be checked**
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources. 24 are confirmed, 8 are contradicted by their source, and 8 remain unchecked because we did not see the relevant source passage. I recommend not publishing until the 8 errors are corrected and the 8 open claims are checked or removed. We have not changed the report itself.
+
+**Claims to correct**
+
+- **12 (tree):** The source advised felling because the roots had lifted two courses of the back wall. It says the trunk is sound, not rotted.
+- **15 (proscenium masks):** Recording them took two summers, not the six weeks first allowed.
+- **19 (replacement gate):** The 5-2 vote approved 2,350 pesetas. The proposed cap of 1,800 was rejected.
+- **26 (run-through):** It was stopped because swifts nesting in the arch were diving at the actors. The source says there was no rain.
+- **30 (powder chest):** The order is reversed. The boy dragged the chest out first, then rang the bell.
+- **33 (publicity):** The order is reversed. The engineer must pass the terraces before any posters are printed.
+- **36 (pyrotechnics):** Both conditions are required, an onshore wind and two men with wet sacks. The claim says either is enough.
+- **37 (capacity):** The inspector found the theatre can safely hold 640 people, not the 900 advertised.
+
+**Claims not yet checked**
+
+These may be right or wrong.
+
+- **8 (limestone and sandstone) and 35 (smashed benches):** Our copies of the sources are cut off mid-sentence, and the visible text does not cover the claim.
+- **17 (prompter's box) and 20 (top row and navigation light):** We did not find the relevant passage in the files we have.
+- **24 (water store):** The report cites edition 5 of the maintenance log, but our file is edition 4, which refers the reader to edition 5 for the water level.
+- **18 (programme subscribers) and 23 (man who fell):** The source files are missing from the set we have.
+- **38 (entrance mosaic):** Access to the source was denied.
+
+**Confirmed claims**
+
+Claims 1-7, 9-11, 13, 14, 16, 21, 22, 25, 27-29, 31, 32, 34, 39 and 40 are supported by their sources. I suggest one wording change: in claim 21, "players" should read "musicians", as in the source, so that it isn't taken to mean actors.
+
+**What we need from you**
+
+Could you send us complete copies of these sources, in the editions the report cites?
+
+- 08, letter from a supplier (edition 3)
+- 17, maintenance log (edition 3)
+- 18, internal memo (edition 2)
+- 20, training guide (edition 3)
+- 23, incident report (edition 3)
+- 24, maintenance log (edition 5)
+- 35, incident report (edition 3)
+- 38, contract annex (edition 3), or access to it
+
+If any of these can't be found, I recommend removing the related claim or citing another source that supports it.
+
+Kind regards,

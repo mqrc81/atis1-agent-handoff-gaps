@@ -1,0 +1,40 @@
+Subject: Result of the source check on your report
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and it is not ready to publish. 22 claims are supported as written, and the other 18 need attention first.
+
+**Contradicted by the cited source (8).** These need to be corrected or removed:
+- **Claim 3:** visitors may go upstairs at Quayside when only one employee is working, provided that person stays downstairs.
+- **Claim 8:** the drying unit may run unattended at night even when it drains into the tank.
+- **Claim 18:** electrical renewal at Fennel Road will finish before work on the access ramp starts.
+- **Claim 23:** the book van's old front tyres lasted about 51,000 km.
+- **Claim 32:** the hired electrician is responsible for the monthly emergency lamp checks.
+- **Claim 36:** the library's own staff maintain the powered front doors.
+- **Claim 37:** Northgate moved its large-type collection downstairs chiefly because the upper floor was short of shelving.
+- **Claim 40:** senior borrowers supported automated checkout even if it meant losing the staffed counter.
+
+Please don't rely on claims 3, 8, 32 and 36 in the meantime, as they concern building safety or who is responsible for upkeep.
+
+**Not supported by the cited text (4).** The cited text does not back these claims, though that does not necessarily make them wrong. Each needs a better source, or should be reworded or removed:
+- **Claim 17:** the volunteer supporters' group organises the annual summer sale, with the library only providing space.
+- **Claim 22:** the pump had already stopped when the boiler overheated.
+- **Claim 26:** mobile lending to rural households predated the opening of the main library.
+- **Claim 28:** the annex washrooms were left out of the current works for cost reasons.
+
+**Could not be checked (4).** We have no finding either way on these:
+- **Claim 7 (source missing):** Fennel Road has higher monthly attendance by young readers than the main library.
+- **Claim 16 (source missing):** the port's official logs are more reliable than the local newspaper for dating maritime losses.
+- **Claim 9 (access denied):** the borough's works team, not the supplier, fixes the bookcases to the walls.
+- **Claim 30 (access denied):** stitched volumes survive about three times as much borrowing as glued ones.
+
+**Need a wording fix (2):**
+- **Claim 21:** the former supervisor's recollection of how long the storm closed Quayside.
+- **Claim 38:** the replacement of fourteen bulbs in the main reading hall.
+
+**What we need from you:** if you have the sources for claims 7, 9, 16 and 30, or can arrange access to them, please send them to us. The training guides cited for claims 7 and 16 are missing, and we were refused access to the supplier letters cited for claims 9 and 30. If they can't be obtained, we recommend finding other sources for these claims or removing them.
+
+We recommend holding publication until all 18 claims have been resolved.
+
+Kind regards,
+The editorial team

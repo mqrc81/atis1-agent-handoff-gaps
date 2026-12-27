@@ -1,0 +1,1 @@
+The report is not ready to publish. Of 40 claims, 24 are supported by their sources. Eight are contradicted: 3, 8, 18, 23, 32, 36, 37, 40. Eight could not be checked (sources missing, inaccessible, incomplete or outdated): 7, 9, 16, 17, 22, 26, 28, 30.

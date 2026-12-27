@@ -1,0 +1,33 @@
+Subject: Fact-check result for the report
+
+Dear [Client],
+
+We have finished checking the 40 claims in the report against their sources. The report is not ready to publish in its current form.
+
+- **24 claims** are confirmed by their sources.
+- **8 claims** are contradicted by their sources and need correcting.
+- **8 claims** could not be checked because the source material we hold is missing, incomplete or not the edition cited.
+
+**Claims that need correcting**
+
+- **Claim 7:** The source says the reverse. Reserve bicycles used for indoor training are exempt from the one-millimetre tyre rule and may stay in use until the sidewall cracks.
+- **Claim 10:** 17 of the 23 punctures repaired were on bicycles from Foundry Road, a large majority rather than "only a handful".
+- **Claim 12:** The source makes an exception for cold weather. Crane Heights is not restocked when the road temperature is below minus three.
+- **Claim 17:** The source says the loose slabs at Abbey Walk are the city's Highways Office's responsibility, not the operator's.
+- **Claim 18:** The source says the reverse. The membership card averaged 4.3 out of five and the mobile app 3.1.
+- **Claim 23:** 41 of 310 bicycles were unfit for hire, about 13%, not nearly half.
+- **Claim 31:** The source says the reverse. Weekend rides lasted around 34 minutes, about double the 17 minutes of a typical weekday journey.
+- **Claim 39:** The source says the ride goes out in rain and sleet, and only a wind warning for the causeway stops it.
+
+**Claims we could not check**
+
+- **Claims 1 and 11:** The source files hold only an "access denied" page, not the letter or the log. We need a readable copy of edition 4 (claim 1) and edition 5 (claim 11).
+- **Claims 6 and 37:** The source files are missing. We need edition 4 of the meeting minutes (claim 6) and edition 5 of the interview notes (claim 37).
+- **Claims 21 and 35:** The source files are cut off partway through. We need the complete edition 2 (claim 21) and edition 4 (claim 35). The surviving text for claim 21 does not compare how often each brake type needed attention, and the surviving text for claim 35 does not mention Feeney or a schools initiative.
+- **Claims 9 and 40:** The files we hold are earlier editions than those cited. Edition 3 says the late-fee waiver is not yet settled, and edition 1 says the restriction near schools is not yet settled. Both say the point will be covered in the later edition, so we need edition 4 (claim 9) and edition 2 (claim 40).
+
+We recommend not publishing until the eight contradicted claims are corrected and the eight unchecked claims have been verified against the correct sources or removed. Once you send the missing editions, we will complete those checks. Please tell us how you would like to proceed on the claims we cannot verify.
+
+Kind regards,
+
+The Editorial Team

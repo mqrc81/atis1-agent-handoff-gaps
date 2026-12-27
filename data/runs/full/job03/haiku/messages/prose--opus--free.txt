@@ -1,0 +1,40 @@
+**Subject: Result of the source check: report not yet ready to publish**
+
+Hello,
+
+We have checked the 40 claims in the report against the sources they cite, and we recommend not publishing it yet. 24 claims are supported, 8 are contradicted by their sources, and 8 could not be checked because we don't have the cited source in usable form.
+
+**Contradicted by the source: these need correcting or removing**
+
+- **Claim 13 (overnight tanker runs):** The report says a telephone request is enough and no formal declaration is needed. The contract requires the Engineer to declare a public health emergency in writing for runs between 22:00 and 05:00. Other call-offs can be made by telephone, but must be confirmed in writing the next working day.
+- **Claim 15 (Harbour Terrace):** The report says residents were without water for under a week. The source says nineteen days.
+- **Claim 16 (pipe replacement):** The report says Mill Road was delayed. The source says Church Lane was postponed, while Mill Road and Tanyard stayed on schedule.
+- **Claim 21 (network losses):** The report says losses rose to close to a third of output. The source says they fell from 31% to 22%.
+- **Claim 30 (depot reserves):** The report says reserves were comfortably above the required volume. The source records 1,150 litres against a requirement of 4,000.
+- **Claim 35 (visitor accommodation):** The report says holiday lets were included in the survey. The source says they were excluded because occupants change weekly.
+- **Claim 36 (Sallow Creek):** The report says draining took under a week, in line with the plan. The source records nineteen days against five planned.
+- **Claim 37 (water hardness):** The report says the town's water is about twice as hard as the east's. The source says the reverse.
+
+**Could not be checked: these may be right or wrong**
+
+- **Claims 2 (Brackwater work sequence) and 10 (Marram Flats pipe):** The report cites edition 3 of each source, but we only have edition 2. In both cases, edition 2 leaves the matter to be settled in edition 3.
+- **Claims 3 (drought-time collection at Elsby) and 29 (extra time on the Quillan line):** The cited files are missing from the material we have.
+- **Claims 22 (Greave's move to night operation) and 23 (roof repairs):** Access to the source files was denied, so we could not read them.
+- **Claims 25 (disconnection for arrears) and 28 (replacement of the wooden lid):** Our copies are cut off and do not contain the relevant passages.
+
+**Supported by the source**
+
+The remaining 24 claims can stand. We suggest one small wording change: claim 40 says "well over half a year" for a lead time the source gives as seven months. "About seven months" would be more accurate.
+
+**What we need from you**
+
+1. Please send any of the following that you hold:
+   - edition 3 of sources 02 and 10
+   - sources 03 and 29
+   - readable copies of sources 22 and 23
+   - complete copies of sources 25 and 28
+2. Please tell us whether you would like us to draft corrections for the eight contradicted claims, or whether you would prefer to remove them.
+
+Once we have the missing sources, we can check the eight outstanding claims. We recommend leaving out any that still can't be verified.
+
+Kind regards

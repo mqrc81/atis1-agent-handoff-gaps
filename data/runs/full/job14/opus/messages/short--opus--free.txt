@@ -1,0 +1,41 @@
+**Subject: Result of the source check: report not ready to publish**
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and it is not ready to publish yet. The sources support 24 claims and contradict 8. We could not check the other 8.
+
+**Contradicted by the source**
+
+These need to be corrected or removed before publication:
+
+- **Claim 7:** Spare bikes used for indoor lessons must have their tyres changed as soon as tread falls below one millimetre.
+- **Claim 10:** Only a handful of the night's flat tyres were on bikes retrieved from Foundry Road.
+- **Claim 12:** Evening top-ups of the Crane Heights racks go ahead however cold the road surface is.
+- **Claim 17:** The company running the bikes was responsible for fixing the uneven ground at Abbey Walk.
+- **Claim 18:** Users rated the phone app more highly than the card for releasing a bike.
+- **Claim 23:** Nearly half of the sampled bikes were too defective to be rented out.
+- **Claim 31:** Weekday trips tended to last longer than weekend ones.
+- **Claim 39:** Sund said the weekly group outing was called off whenever it rained.
+
+**Could not be checked**
+
+These may be right or wrong. They should not be published as verified until we have seen the sources.
+
+- **Source missing**
+  - **Claim 6:** Obstruction by freight vehicles led members to relocate the Corn Exchange docking point (meeting minutes, edition 4).
+  - **Claim 37:** Oduya recalled that the scheme's drivers dug out the racks (interview notes, edition 5).
+- **Access to the source denied**
+  - **Claim 1:** The supplier's wheel reconstruction job took almost four working weeks, nearly double its estimate (supplier letter, edition 4).
+  - **Claim 11:** The sixth berth was closed because a deformed casing made its pin snag people's clothing (maintenance log, edition 5).
+- **Our copy of the source is cut off**
+  - **Claim 21:** Rim-braked bikes needed attention far more often than those with roller brakes (maintenance log, edition 2).
+  - **Claim 35:** Feeney, rather than the member who suggested it, was assigned to lead the initiative aimed at pupils (meeting minutes, edition 4).
+- **We had only an earlier edition than the one cited, and it does not settle the point**
+  - **Claim 9:** Charges for a faulty dock are forgiven only if the user reports it by phone within a quarter of an hour (incident report, edition 4).
+  - **Claim 40:** Food and drink promotions were barred from docking sites close to schools (contract annex, edition 2).
+
+**What we need from you**
+
+If you have any of these eight sources, please send us complete copies in the editions listed, or arrange access to them. If a source cannot be obtained, we recommend removing the claim or finding another source for it.
+
+Kind regards,

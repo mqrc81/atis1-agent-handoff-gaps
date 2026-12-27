@@ -1,0 +1,41 @@
+**Subject: Result of the source check: report not ready to publish**
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and it is not ready to publish. The sources support 24 claims and contradict 8. The other 8 could not be checked, so we don't yet know whether they are right or wrong.
+
+**Contradicted by the source**
+
+These need to be corrected or removed before publication:
+
+- **Claim 3:** Visitors may go upstairs at Quayside when only one employee is working, provided that person stays downstairs.
+- **Claim 8:** The drying unit may run unattended at night even when it drains into the tank rather than the floor gully.
+- **Claim 18:** Electrical renewal at Fennel Road is due to finish before work on the access ramp starts.
+- **Claim 23:** The book van's old front tyres lasted about 51,000 kilometres.
+- **Claim 32:** The hired electrician is responsible for the monthly check of the emergency lamps.
+- **Claim 36:** The library's own staff maintain the powered front doors.
+- **Claim 37:** Northgate moved its large-type collection downstairs mainly because the upper floor was short of shelving.
+- **Claim 40:** Senior borrowers supported automated checkout even if it meant losing the staffed counter.
+
+Please take particular care with claims 3, 8 and 32, as they concern safety and staffing and readers could act on them.
+
+**Could not be checked**
+
+| Claim | What it says | Problem | What we need |
+|---|---|---|---|
+| 7 | Fennel Road has higher monthly attendance by young readers than the main library | Source missing | Training guide, edition 5 (source 07) |
+| 16 | The port's logs are more reliable than the local newspaper for dating maritime losses | Source missing | Training guide, edition 4 (source 16) |
+| 9 | The borough's works team, not the supplier, fixes the bookcases to the walls | Access denied | Access to the supplier letter, edition 4 (source 09) |
+| 30 | Stitched volumes survive about three times the borrowing of glued ones | Access denied | Access to the supplier letter, edition 3 (source 30) |
+| 22 | The pump had already stopped when the boiler overheated | Source cut off | Complete inspection report, edition 3 (source 22) |
+| 26 | Mobile lending to rural households began before the main library opened | Source cut off | Complete training guide, edition 3 (source 26) |
+| 17 | The volunteer supporters' group runs the summer sale and the library only provides space | Only an earlier edition supplied, which does not settle the point | Interview notes, edition 3 (source 17) |
+| 28 | The annex's washrooms were left out of the current works because of cost | Only an earlier edition supplied, which does not settle the point | Meeting minutes, edition 5 (source 28) |
+
+**Next steps**
+
+Could you send us the documents and access listed above, or tell us who holds them? We can then check the remaining eight claims. If a source can't be obtained, we recommend removing the claim that relies on it or finding another source for it.
+
+The other 24 claims need no changes as a result of this check.
+
+Kind regards

@@ -1,0 +1,38 @@
+**Subject: Check of report.md against sources/: not ready to publish**
+
+Of the 40 claims in report.md, 24 match their cited source, 8 are contradicted by it, 3 cite text the source does not contain, and 5 could not be checked. The report should not be published until the contradicted and unsupported claims are fixed or removed.
+
+**Contradicted by the source (8)**
+
+| Claim | Report says | Source says |
+|---|---|---|
+| 12 | Opening was delayed because underground lighting would not be ready. | Opening moved from Easter to late May because the county would not finish widening the access lane until May. Lighting is not mentioned. |
+| 15 | Drain spending is about £8,000 over budget. | Drainage is £18,600 over its allocation. |
+| 23 | The outside electrical firm does the regular checks on the emergency power unit. | That firm maintains only the underground circuits. Monthly generator testing is the site engineer's job. |
+| 28 | The bottom tunnel circuit was closed so visitors would not need refunds. | The loop was closed because the fallen slab came from a local joint with no connection to the rest of the roof. Refunds are not the stated reason. |
+| 31 | The inspector opposed mesh because the stone was too weak. | The inspector opposed mesh to protect the quarrymen's chalk tallies, and said the rock is sound enough to take it. |
+| 32 | One leader may take up to 20 underground in quiet periods alone. | The limit is 15 per guide. Up to 20 is allowed only with a second trained person at the rear carrying a radio. |
+| 34 | Planning approval took about six months. | The application was made in January 2023 and granted in July 2025, about two and a half years. |
+| 38 | The 1894 dead go unnamed because historians cannot be sure who they were. | The practice was adopted at the request of descendants, "not because the records are uncertain". |
+
+**Not in the cited source (3)**
+
+- **25:** The Oakshaw letter says nothing about wood species, resistance to damp, or chemicals and runoff.
+- **26:** The Hollin letter says the helmet quantity "had not been settled" and "will be covered in edition 3". It gives no gross, half-dozen or one-in-five figures. The file cited is edition 2, not edition 3.
+- **39:** The Varnholm letter says the installer "had not been settled" and "will be covered in edition 3". It does not say the museum mounts the boards. The file cited is edition 2, not edition 3.
+
+**Could not be checked (5)**
+
+- **1 and 5:** The source files are "Access denied (error 403)" pages, so the claims cannot be confirmed.
+- **19 and 27:** These files are not in sources/.
+- **20:** The source is cut off mid-sentence ("...and explain"). The welcome, hard-hat and counting-token details are not in the text available.
+
+**Supported, but the wording needs fixing (3)**
+
+- **16:** The source says "in a good week", not "a typical busy-period day". The number of wagons matches.
+- **29:** The source says the wall is "leaning", not "bulging". It also says the land is leased from Gorse Farm; the report's phrasing is garbled.
+- **40:** The source says "wind speed" at the "gatehouse mast", not "gusts" at the "entrance mast". The 40 mph limit and the party size are correct.
+
+The other 21 claims match their sources. Claim 17 generalises "most residents of Upper Karsholt" to "villagers", which is a minor point.
+
+I did not edit report.md. The full claim-by-claim table, with evidence for each verdict, is in `/private/tmp/job/verification-results.md`.

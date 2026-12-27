@@ -1,0 +1,1 @@
+The check is complete: the report is not ready to publish. Of 40 claims, 24 are confirmed, 8 are incorrect, and 8 cannot be verified because source files are missing, inaccessible, truncated, or the wrong edition. Corrections are needed; the unverified claims need their sources supplied or removed.

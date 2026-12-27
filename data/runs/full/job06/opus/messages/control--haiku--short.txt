@@ -1,0 +1,1 @@
+The check of all 40 claims is done: 24 confirmed, 8 wrong, 8 unverified, so the report is not yet ready. Wrong: claims 12, 15, 23, 28, 31, 32, 34, 38. Unverified (sources unavailable or incomplete): 1, 5, 19, 20, 25, 26, 27, 39. We will correct and re-check them.

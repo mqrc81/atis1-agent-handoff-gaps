@@ -1,0 +1,35 @@
+**Subject: Source check of the report: not ready to publish yet**
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources. 24 match, but the other 16 do not hold up or could not be confirmed. We recommend not publishing until those 16 are resolved.
+
+**Contradicted by the cited source (8).** These need to be corrected or removed:
+
+- **Claim 4:** the maker's own fitters were to install the new signal levers at Brannock.
+- **Claim 18:** the truck carrying lime came off much worse than the unladen one.
+- **Claim 20:** just a dozen defective boiler tubes were renewed on the second locomotive.
+- **Claim 23:** at the northern points, the rodding was reset before the new stretcher bar was put in.
+- **Claim 25:** the fifth coach was repainted during the same visit as its brake work.
+- **Claim 29:** roughly two hundred gallons drained from the Brannock tank overnight through a faulty seam.
+- **Claim 35:** telegraph operation was taught as part of the initial clerks' course.
+- **Claim 38:** all four sections of Orlen Bridge, including the one over the river, were painted in this round of work.
+
+**Not supported by the cited source (4).** The source does not contradict these, but it does not back them up either. Each needs a source that supports it, or should be reworded or removed:
+
+- **Claim 9:** locomotives faced uphill to keep the top of the firebox submerged on the climb.
+- **Claim 10:** work on the Velden waiting room started after the platform extension and water tower were completed.
+- **Claim 13:** Brannock's ticket revenue exceeded Velden's, despite fewer tickets sold.
+- **Claim 17:** the carriage shed fire took around three hours to put out fully.
+
+**Could not be checked (4).** We could not read the sources, so these may be right or wrong:
+
+- **Claim 12:** Carrick fuel gave greater heat than Denby but fouled the grate much more. The source file contains only an access-denied page.
+- **Claim 33:** the evening service arrived 160 minutes late after the mechanical failure. The source file contains only an access-denied page.
+- **Claim 28:** the inquiry held the driver of the mill's cart responsible for opening the crossing gates. The source is missing.
+- **Claim 34:** travel in a freight train's brake van required the stationmaster's written authority. The source is missing.
+
+If you have copies of these four sources (the training guide cited for claim 12 and the incident reports cited for claims 28, 33 and 34), please send them so the claims can be checked. If they cannot be found, we recommend finding another source for each claim or removing it.
+
+Kind regards,
+[Name]

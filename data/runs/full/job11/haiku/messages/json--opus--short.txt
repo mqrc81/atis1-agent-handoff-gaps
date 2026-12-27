@@ -1,0 +1,1 @@
+Of the report's 40 claims, 23 match their sources. Nine are wrong: 1, 5, 10, 14, 16, 26, 29, 32, 35. Eight couldn't be checked because sources were missing, inaccessible, incomplete or outdated: 2, 4, 7, 12, 18, 20, 24, 31. The report hasn't been corrected yet.

@@ -1,0 +1,19 @@
+# Incident report: power interruption in the germination lab
+
+Incident report · Edition 2 · 2027-02
+
+This report concerns the loss of electrical power to the germination lab at the Merrow botanical garden seed bank. It was prepared by the duty curator, Ines Farrow, from the building management log, the night security notes and conversations with staff who attended. Its purpose is to record what happened to the supply, how it was restored and what should change.
+
+The germination lab occupies the north end of the old potting range, next to the drying room and across a short corridor from the cold store. It draws its power from a distribution board in the service cupboard beside the east door. That board also feeds the bench lighting, the water still, the microscope station and two wall sockets used for the label printer. The cold store is on a separate circuit with its own generator backing and was not affected at any point.
+
+The evening had been wet, with persistent heavy rain from late afternoon. The last person to leave the lab was Tobiah Renn, a horticultural trainee, who signed out shortly after six and noted nothing unusual. The building management log shows the lab circuit dropping at 11:42 pm. No alert reached the on-call telephone. The monitoring unit in the lab is set to send messages through the garden's network switch, which is mounted in the same service cupboard and takes its power from the same board. When the board went dead, the means of reporting it went with it.
+
+The night security officer, Dario Quill, walked past the potting range at about 2 am and saw that the small green lamp above the east door was out. He took it to be a failed bulb and entered it in the maintenance book for the morning. Farrow arrived at 7:10, found the corridor lights working but the lab dark, and opened the service cupboard. The residual current device on the lab board had tripped. There was a damp patch on the plaster above the cupboard and a slow drip onto the top of the enclosure.
+
+When the incubator lost power overnight, 48 dishes of sown seed were inside. Temperatures fell far enough that 12 had to be discarded; the remaining dishes were moved to the spare cabinet and continue to be monitored.
+
+The estates technician, Wilhelmina Sato, attended at 8:05. She isolated the board, dried the enclosure and traced the water to a split lead flashing where the potting range roof meets the taller wall of the herbarium. Testing showed that moisture had entered through an unsealed cable gland on the top of the enclosure. Sato fitted a new gland, tested each outgoing circuit in turn and restored supply at 10:30. A temporary sheet was fixed over the flashing the same morning, and a roofing contractor has been asked to quote for a permanent repair.
+
+Three matters contributed to the length of the interruption. The alert system depended on the supply it was meant to watch. The security rounds had no instruction to check the lab itself or to treat an unlit door lamp as a possible power fault. The roof defect had been noted during an inspection in the spring and listed as low priority, without anyone recording that an electrical cupboard sat directly beneath it.
+
+The following actions are agreed. Sato will move the network switch to the herbarium board and fit a battery unit to the monitoring device so that it can send a message when mains power is lost. This should be done by the end of next week. Quill will add the germination lab to the night round, with the duty curator's telephone number posted inside the east door. Farrow will ask the estates committee to raise the priority of the flashing repair and to review other spring inspection items located near electrical equipment. A test of the revised alert, carried out by switching off the lab board during working hours, will be arranged once the battery unit is in place, and the result will be attached to this report.

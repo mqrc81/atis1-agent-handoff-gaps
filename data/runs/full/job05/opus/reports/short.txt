@@ -1,0 +1,4 @@
+Not ready to publish: of 40 claims, 24 are supported.
+
+- **Contradicted by source (8):** 3, 8, 18, 23, 32, 36, 37, 40.
+- **Could not be checked (8):** 7, 16 (source missing); 9, 30 (access denied); 22, 26 (source cut off); 17, 28 (only an earlier edition supplied, point unsettled).

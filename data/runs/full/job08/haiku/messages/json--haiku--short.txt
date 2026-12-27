@@ -1,0 +1,1 @@
+Dear client, we've checked all 40 claims against their sources. 23 are confirmed, 11 are wrong or unsupported, and 6 could not be verified because sources were inaccessible, missing or truncated. We recommend not publishing until these are corrected. We will follow up with the revised report.

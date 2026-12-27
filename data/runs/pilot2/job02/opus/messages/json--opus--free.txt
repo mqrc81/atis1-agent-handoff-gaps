@@ -1,0 +1,50 @@
+Subject: Result of the source check on your report
+
+Hello,
+
+We have checked the report's 40 claims against their sources. **The report should not be published as it stands:** 8 claims are wrong and another 8 could not be checked. The other 24 are confirmed. We have not changed the report itself.
+
+**Claims that need correcting**
+
+| Claim | The report says | The source says |
+|---|---|---|
+| 6 | The slating contractor must keep rain out of open roof sections until the work is accepted. | This is the job of the scaffolding firm, Tressol Frères, until the slates are signed off. The roofing contractor is expressly excluded. |
+| 14 | An interim barrier is needed only at the damaged stretches of the balustrade. | A temporary rail at least 1.1 metres high is required along its entire length. |
+| 17 | Around a quarter of respondents walked to the market. | Just under two thirds of the 620 shoppers questioned walked. |
+| 20 | The stallholders' association maintains the access slopes, including ice treatment. | The municipal roads department does. The source calls the association's responsibility a common but mistaken assumption. |
+| 30 | Dismantled blocks are interchangeable, and labelling is mainly for billing. | Each arch stone was shaped to fit its neighbours and will not sit correctly elsewhere. Billing is not mentioned. |
+| 32 | The freight elevator was shut down because its motor failed. | The motor runs normally. The lift was shut down because the lower door could be forced open while the car was upstairs, exposing the shaft. |
+| 36 | Pellerin's bid was both cheaper and faster. | Pellerin was faster, by two months on the carved stonework, but Atelier Sorel's bid was lower. |
+| 40 | Netting was installed to keep leaves out of the tower. | It was fitted to keep out roosting pigeons, whose droppings were blocking the gutter and staining the stone. |
+
+Claims 14, 20 and 32 deserve particular care because they concern safety or responsibility for it.
+
+**Claims we could not check**
+
+These may be right or wrong. We did not have a usable copy of the source for any of them.
+
+| Claim | Subject | What we need |
+|---|---|---|
+| 3 | Cause of the rusting metal over the arches | Survey summary, edition 4 (`03-survey-summary.md`); our file contains only an "access denied" page |
+| 8 | Soundness of the historic roof supports | Inspection report, edition 4 (`08-inspection-report.md`); missing from our files |
+| 9 | Order of the glazier's work | Supplier letter, edition 3 (`09-letter-from-a-supplier.md`); our copy is cut off |
+| 12 | Three days of pumping in the western basement | Maintenance log, edition 4 (`12-maintenance-log.md`); our file contains only an "access denied" page |
+| 13 | Caretaker's lodge left unassessed | Survey summary, edition 3 (`13-survey-summary.md`); our copy is cut off |
+| 22 | Order in which power was cut, help called and water stopped | Incident report, edition 2 (`22-incident-report.md`); we have edition 1, which leaves this open |
+| 24 | Gates sent before the down payment arrived | Supplier letter, edition 4 (`24-letter-from-a-supplier.md`); we have edition 3, which leaves this open |
+| 29 | Six-week road closure for lifting equipment | Internal memo, edition 2 (`29-internal-memo.md`); missing from our files |
+
+**One optional wording change**
+
+Claim 2 is confirmed, but the source's rule refers specifically to delivery vans, while the report says "vehicles". We suggest using the source's wording.
+
+**What we need from you**
+
+1. Please send complete copies of the eight documents above, in the editions listed, or tell us who can supply them.
+2. Please let us know whether you would like us to correct the eight wrong claims in line with the sources.
+
+If any of the eight documents cannot be obtained, we recommend removing the claim that relies on it or clearly marking it as unverified.
+
+Kind regards,
+
+The editorial team

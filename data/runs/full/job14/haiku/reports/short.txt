@@ -1,0 +1,1 @@
+Of 40 claims in report.md, 24 are supported. 8 are contradicted by their source (7, 10, 12, 17, 18, 23, 31, 39). 4 are not supported (9, 21, 35, 40). 4 cannot be checked: sources 01 and 11 are access-denied, and 06 and 37 are missing. report.md is unchanged; details are in verification-notes.md.

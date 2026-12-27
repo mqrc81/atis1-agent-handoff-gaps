@@ -1,0 +1,46 @@
+Subject: Result of the source check on your report
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and it is not ready to publish yet. The sources support 24 claims and contradict 8. We could not check the other 8.
+
+**Contradicted by the source: these need correcting before publication**
+
+- **Claim 12:** removal of the tree was advised because its trunk had rotted and it threatened to fall onto the stage.
+- **Claim 15:** documenting the proscenium masks was finished within the six weeks originally set aside.
+- **Claim 19:** members voted five to two to cap spending on the replacement gate at 1,800 pesetas.
+- **Claim 26:** the run-through was broken off because a sudden shower made the stage unsafe.
+- **Claim 30:** the youngster sounded the alarm before going back to carry out the chest of powder.
+- **Claim 33:** publicity is to be printed first, with the engineer's approval of the seating sought afterwards.
+- **Claim 36:** pyrotechnics are allowed inside whenever there is either an onshore breeze or attendants standing by.
+- **Claim 37:** inspectors confirmed that the theatre could safely seat the nine hundred spectators publicised the previous season.
+
+Please take particular care with claims 36 and 37, as both concern public safety.
+
+**Could not be checked: these may be right or wrong**
+
+*Source missing*
+- **Claim 18:** subscribers' names were cut from this season's programme to save space, while the adverts stayed (internal memo, edition 2).
+- **Claim 23:** medical help was not called for the man who fell because he declined it (incident report, edition 3).
+
+*Access to the source denied*
+- **Claim 20:** stewards keep the topmost row empty so that spectators do not obscure a navigation light used by fishermen (training guide, edition 3).
+- **Claim 38:** the agreed restoration excludes the entrance mosaic, which awaits its own tender (contract annex, edition 3).
+
+*Our copy of the source was cut off*
+- **Claim 8:** the quarry advised that limestone is dearer than sandstone but harder-wearing and safer underfoot (supplier's letter, edition 3).
+- **Claim 35:** seven seats' worth of benches were smashed when the mast came down, and a couple more were only superficially marked (incident report, edition 3).
+
+*We had an earlier edition than the one cited, and it lacks the information*
+- **Claim 17:** painters spared the prompter's box to preserve handwritten notes inside it (maintenance log, edition 3).
+- **Claim 24:** by early August the theatre's water store had fallen to less than a quarter of its early-summer level (maintenance log, edition 5).
+
+**What needs to happen next**
+
+1. The eight contradicted claims need to be corrected to match their sources, or removed.
+2. We need complete copies of the eight outstanding sources, in the editions cited above. If you hold any of them, or can arrange access, please send them to us so we can check those claims.
+3. If a source cannot be obtained, we recommend leaving that claim out of the published report.
+
+The 24 supported claims need no changes as a result of this check.
+
+Kind regards,

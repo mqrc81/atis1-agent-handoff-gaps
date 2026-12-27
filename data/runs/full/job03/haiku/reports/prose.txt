@@ -1,0 +1,36 @@
+I can't send messages from here, so below is a ready-to-forward summary. The full per-claim notes are in `/private/tmp/job/claim-check.md`. I did not edit `report.md`.
+
+**Subject: Check of report.md against sources/ — report should not be published as it stands**
+
+I checked all 40 claims in report.md against the files they cite. The report should not be published yet. Of the 40 claims, 24 match their sources, 10 are contradicted by them, and 6 cannot be checked because the source is missing, blocked or cut off.
+
+**Contradicted by the source (10)**
+
+- **Claim 2 (Brackwater sequence):** The cited file is edition 2, not edition 3. It says the sequence of works "had not been settled" and defers it to edition 3, which is not in the archive. The UV and chlorine-store order is not in the source.
+- **Claim 10 (Marram Flats pipe):** Same problem. The cited file is edition 2 and defers the pipe-material decision to edition 3. Marram Flats and the plastic substitution do not appear.
+- **Claim 13 (tanker runs):** The contract allows telephone call-offs, but they must be confirmed in writing the next working day. Overnight runs (22:00–05:00) need a written declaration of a public health emergency from the Engineer. The claim says the opposite.
+- **Claim 15 (Harbour Terrace):** The source says nineteen days without water, not under one week.
+- **Claim 16 (Mill Road):** The source postpones Church Lane. Mill Road and Tanyard go ahead on schedule.
+- **Claim 21 (leakage):** Leakage fell from 31% to 22%. The claim says it rose to nearly a third.
+- **Claim 30 (depot reserves):** The source records 1,150 litres against 4,000 required, which is well short. The claim says reserves were comfortably above the plan.
+- **Claim 35 (holiday lets):** The source says holiday lets were excluded because occupants change weekly. The claim says they were included.
+- **Claim 36 (Sallow Creek):** The source records nineteen days against five planned, with seawater seepage. The claim says under a week and in line with the plan.
+- **Claim 37 (hardness):** The source says the east is about twice as hard as Port Averil. The claim reverses this.
+
+**Cannot be checked (6)**
+
+- **Claim 3:** cites sources/03-interview-notes.md, which does not exist.
+- **Claim 29:** cites sources/29-contract-annex.md, which does not exist.
+- **Claims 22 and 23:** the source files are HTTP 403 "Access denied" pages, with references 08b05f55 and 09a13e53. The content is unavailable.
+- **Claim 25 (Haske):** the source is cut off mid-sentence and contains no arrears text.
+- **Claim 28 (Tolland lid):** the source is cut off mid-sentence and contains no lid text.
+
+**Matches with minor wording points (24 pass in total)**
+
+Claims 9, 24, 26 and 38 are close paraphrases that I accepted. Claim 40 says "well over half a year" for a seven-month lead time, which slightly overstates it. The other passing claims match the source directly.
+
+**Needed before publication**
+
+1. Correct or remove the 10 contradicted claims.
+2. Obtain sources 03, 22, 23 and 29, and complete copies of 25 and 28, or drop those claims.
+3. Fix the edition citations on claims 2, 3, 10 and 29.

@@ -1,0 +1,1 @@
+Check complete: 24 of 40 claims are supported. Eight are contradicted by their sources (4, 18, 20, 23, 25, 29, 35, 38). Eight could not be verified (9, 10, 12, 13, 17, 28, 33, 34) due to missing, inaccessible, or incomplete sources. The report is not ready to publish.

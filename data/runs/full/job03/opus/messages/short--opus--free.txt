@@ -1,0 +1,43 @@
+**Subject: Result of the source check: report not yet ready to publish**
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and it is not ready to publish. The sources support 24 claims and contradict 8. We could not check the other 8.
+
+**Contradicted by the source**
+
+These need to be corrected or removed before publication:
+
+- **Claim 13:** the carrier can be required to make overnight tanker runs on a telephone request from the engineer, with no formal declaration.
+- **Claim 15:** Harbour Terrace residents had nothing from their taps for just under a week during the severe freeze.
+- **Claim 16:** money constraints delayed the Mill Road pipe replacement by twelve months, while the other two stretches stayed on schedule.
+- **Claim 21:** network losses rose to nearly a third of output, from just over a fifth a year earlier.
+- **Claim 30:** depot reserves were comfortably above the volume the contingency plan requires.
+- **Claim 35:** short-stay visitor accommodation was included in the survey.
+- **Claim 36:** draining the temporary enclosure at Sallow Creek took under a week, as planned, despite some saltwater leaking in.
+- **Claim 37:** mineral hardness in the town supply was about double that in the east of the island.
+
+**Could not be checked**
+
+These claims may be correct, but we can't confirm them yet:
+
+- **Source missing**
+  - **Claim 3:** drought-time collection rules at Elsby (interview notes)
+  - **Claim 29:** the extra time granted to the builder on the Quillan line (contract annex)
+- **Access denied**
+  - **Claim 22:** the reason for Greave's move to night operation (internal memo)
+  - **Claim 23:** roof repairs falling outside the relining agreement (contract annex)
+- **Source cut off**
+  - **Claim 25:** disconnection for six months' arrears, and the medical exception (interview notes)
+  - **Claim 28:** the reason the wooden lid was replaced with steel (maintenance log)
+- **Cited edition not in the archive** (the report cites edition 3, but the archive holds only edition 2)
+  - **Claim 2:** the order of works at Brackwater (contract annex)
+  - **Claim 10:** the reason for using plastic pipe across Marram Flats (supplier letter)
+
+**What we need from you**
+
+Please send us any of these eight documents you hold, complete and in the cited edition, or arrange access to the two that are restricted. Any claim that still can't be checked should be removed or clearly marked as unverified.
+
+We recommend holding publication until the eight contradicted claims are fixed and the eight unchecked ones are resolved.
+
+Kind regards,

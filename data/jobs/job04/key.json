@@ -1,0 +1,406 @@
+{
+ "job": "job04",
+ "subject": "the volunteer fire service of the Brannoch district",
+ "claims": [
+  {
+   "id": 1,
+   "claim": "Crews are permitted to put a cylinder back on the engine unrecharged provided its pressure is 270 bar or higher and neither smoke nor dirty water has reached it.",
+   "file": "01-inspection-report.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "A partly used air cylinder may be returned to the appliance without refilling only if its gauge shows at least 270 bar and it has not been exposed to smoke or contaminated water."
+  },
+  {
+   "id": 2,
+   "claim": "Despite having the longer journey, the Thornmoor firefighters were on scene some six minutes before their Ellerby colleagues.",
+   "file": "02-incident-report.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The Thornmoor crew, although based farther from Coldharbour Farm, reached the burning barn six minutes ahead of the Ellerby crew, whose shorter route was blocked by a herd of cattle."
+  },
+  {
+   "id": 3,
+   "claim": "Volunteers were far likelier to be able to turn out during working hours than after dark, with over three quarters free in the daytime against fewer than a third at night.",
+   "file": "03-survey-summary.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Across the district, only 31 per cent of volunteers reported being available for weekday daytime calls, compared with 78 per cent for night calls, a gap widest at the Harrow Fell station."
+  },
+  {
+   "id": 4,
+   "claim": "Water was not directed at the blazing hay store until the livestock had been evacuated and, following that, the power supply cut.",
+   "file": "04-incident-report.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "At Ludden Cross the crew first led the cattle out of the adjoining byre, then isolated the electricity at the meter board, and only after that began putting water on the burning hay barn."
+  },
+  {
+   "id": 5,
+   "claim": "One in four of the hydrants checked could not supply enough water to be of use.",
+   "file": "05-survey-summary.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Of the 144 hydrants tested in the district during the survey, 36 failed to deliver usable flow, most of them on the older mains serving the hamlets above Sallow Bridge."
+  },
+  {
+   "id": 6,
+   "claim": "Ellerby's roof was the last of the three to be renewed, after work at Harrow Fell and then Thornmoor had been completed.",
+   "file": "06-survey-summary.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Roof works were carried out at Harrow Fell first, followed by Thornmoor; the Ellerby station, despite having the oldest roof, was not re-slated until both of the others were finished."
+  },
+  {
+   "id": 7,
+   "claim": "Drawing water from the pond with the small pump is allowed solely if a float is attached to the intake filter.",
+   "file": "07-inspection-report.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "The light portable pump may be used to draft from the mill pond only when the strainer is fitted with its float, since without it the intake settles into silt and chokes."
+  },
+  {
+   "id": 8,
+   "claim": "The vehicle was away for refurbishment for roughly ten weeks.",
+   "file": "08-contract-annex.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The contractor received the water tender on 3 March and returned it to Thornmoor station on 12 May, the tank relining and pump overhaul having occupied the whole of that period."
+  },
+  {
+   "id": 9,
+   "claim": "Poor radio reception for pagers in the low ground, home or workplace to several firefighters, led to the decision not to remove the siren.",
+   "file": "09-survey-summary.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The committee resolved to keep the Sallow Bridge siren because the survey found that pagers lose signal in the valley bottom, where nine of the station's volunteers live or work."
+  },
+  {
+   "id": 10,
+   "claim": "Delivery of the replacement jackets took about three months from the time of ordering.",
+   "file": "10-internal-memo.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The new tunics, ordered in the first week of February, did not reach the stations until late October, leaving several recruits to train in borrowed kit throughout the summer."
+  },
+  {
+   "id": 11,
+   "claim": "The arm signal to the pump operator is given only after the hose has been laid out and the firefighter at the nozzle has braced.",
+   "file": "11-training-guide.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Before calling for water, the branch holder must first flake out the hose behind them, then take a braced stance, and finally signal the pump operator with a raised arm."
+  },
+  {
+   "id": 12,
+   "claim": "The search for injured people in darkness is deferred to the spring, while the rest of the district drill proceeds.",
+   "file": "12-internal-memo.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "This year's district exercise will go ahead at Cray Wood, but the night-time casualty search has been put off until spring because too few trained stretcher bearers can attend."
+  },
+  {
+   "id": 13,
+   "claim": "Someone may leave the base of a ladder unattended only if the top is securely tied off and the commanding officer agrees.",
+   "file": "13-training-guide.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "A ladder must be footed by a second firefighter at all times, except where its head has been lashed to a sound fixing and the officer in charge has approved working without one."
+  },
+  {
+   "id": 14,
+   "claim": "Spraying thatch from overhead is discouraged since the soaked straw grows heavy enough to bring down the roof timbers.",
+   "file": "14-training-guide.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Crews should not direct a jet down onto burning thatch from above, because the straw sheds water like a roof while the force of the stream scatters embers to neighbouring buildings."
+  },
+  {
+   "id": 15,
+   "claim": "Logging who has gone in with air sets falls to the highest-ranking crew member without one, leaving the driver to run the pump.",
+   "file": "15-training-guide.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "The entry control board is kept by the most senior firefighter not wearing breathing apparatus, not by the driver, who must remain free to attend to the pump."
+  },
+  {
+   "id": 16,
+   "claim": "The first consignment covers three fifths of the forty hoses requested.",
+   "file": "16-letter-from-a-supplier.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "We are pleased to confirm that twenty-four lengths of 45 mm delivery hose will leave our works this week; the remaining sixteen of your order of forty will follow next month."
+  },
+  {
+   "id": 17,
+   "claim": "Councillors heard about the proposed amalgamation ahead of the firefighters at Cray Wood, with the public informed last.",
+   "file": "17-internal-memo.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The district officer met the Cray Wood volunteers before the parish council was told of the merger proposal, and the public notice was posted only after both meetings had taken place."
+  },
+  {
+   "id": 18,
+   "claim": "The use of call signs is mainly meant to stop confusion among several firefighters with an identical family name.",
+   "file": "18-training-guide.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "Members are to use call signs rather than names over the radio, chiefly because three serving volunteers in the district share the surname Pettifer and messages have previously reached the wrong one."
+  },
+  {
+   "id": 19,
+   "claim": "Practice evenings were shifted to Tuesdays after new working hours at the creamery kept many of the crew busy on Fridays.",
+   "file": "19-interview-notes.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "We moved drill night from Friday to Tuesday because the creamery changed its shifts, and half my crew were suddenly on the late run every Friday. The pub had nothing to do with it."
+  },
+  {
+   "id": 20,
+   "claim": "The worn casing has to arrive first, and manufacture of the new impeller waits for the deposit to clear.",
+   "file": "20-letter-from-a-supplier.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Please note that we will not machine the replacement impeller until your payment of the deposit has cleared, and the old pump casing must reach us before either can proceed."
+  },
+  {
+   "id": 21,
+   "claim": "Servicing was completed except for the front brakes, which await a part.",
+   "file": "21-maintenance-log.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Oil and filters changed, front brake pads replaced. Rear locker shutter still sticking; repair deferred until the new runner arrives. Vehicle returned to service with the locker tied shut."
+  },
+  {
+   "id": 22,
+   "claim": "Skell Moor was the one area whose lanes went untested, as high water cut off the way in.",
+   "file": "22-survey-summary.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "All farm tracks in the district were driven with the water tender except those on Skell Moor, which were omitted because flooding had closed the only approach for the survey period."
+  },
+  {
+   "id": 23,
+   "claim": "Paperwork on air sets was reviewed first, the vehicle hall was visited next, and the alarm was sounded last.",
+   "file": "23-inspection-report.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The inspector examined the breathing apparatus records before touring the appliance bay, and left the test of the station alarm to the very end so as not to interrupt the other checks."
+  },
+  {
+   "id": 24,
+   "claim": "From July onward, gloves will cost fifteen per cent more than before.",
+   "file": "24-letter-from-a-supplier.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Owing to the rising cost of leather, the price of our structural firefighting gloves will rise from 40 to 46 crowns a pair for all orders received after the end of June."
+  },
+  {
+   "id": 25,
+   "claim": "A newcomer who signs up in spring can expect to remain probationary for about a year and a half.",
+   "file": "25-training-guide.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Every recruit serves a probation running from enrolment to the second annual muster after it, which for those joining at the spring intake amounts to roughly eighteen months of supervised duty."
+  },
+  {
+   "id": 26,
+   "claim": "The new product is cheaper by the drum and also stretches three times further than the present one.",
+   "file": "26-letter-from-a-supplier.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Our newer concentrate costs more per drum than the one you currently buy, but because it is mixed at one per cent instead of three, each drum makes three times as much solution."
+  },
+  {
+   "id": 27,
+   "claim": "Watertightness is to be proven ahead of burying the reservoir, with paving of the approach coming last.",
+   "file": "27-contract-annex.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "The contractor shall complete the leak test of the underground tank before any backfilling begins, and the access road shall be surfaced only once the ground over the tank has settled."
+  },
+  {
+   "id": 28,
+   "claim": "The machine was withdrawn because testing found the air it delivered to be too damp.",
+   "file": "28-maintenance-log.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "Compressor taken out of use after the quarterly air sample showed excess moisture. Motor and belts are sound. Cylinders to be filled at Ellerby until the drying filter is replaced."
+  },
+  {
+   "id": 29,
+   "claim": "The anniversary publication deliberately omitted the blaze at the sawmill out of consideration for the neighbouring owners.",
+   "file": "29-interview-notes.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "When we wrote the jubilee booklet we left out the 1987 sawmill fire on purpose. The family that lost the mill still lived next door, and it felt unkind to print it."
+  },
+  {
+   "id": 30,
+   "claim": "Garth End was chosen for the drill tower since a buried drain channel beneath the main station yard made the ground too weak to support its footings.",
+   "file": "30-contract-annex.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The parties agreed to site the training tower at Garth End instead of beside the district station, because the station ground lies over an old culvert that could not bear the weight of the foundations."
+  },
+  {
+   "id": 31,
+   "claim": "Lifting the hood of a blazing vehicle is permitted only with water available in the hose and a colleague poised to use it.",
+   "file": "31-training-guide.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The bonnet of a burning car is not to be opened unless a charged hose line is already in place and a second firefighter is standing ready to apply water through the gap."
+  },
+  {
+   "id": 32,
+   "claim": "Of the eighteen devices returned, all but two were judged worth fixing.",
+   "file": "32-letter-from-a-supplier.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "We have examined the eighteen pagers you sent us. Eleven can be repaired at modest cost, five are beyond economic repair, and two showed no fault at all on our bench."
+  },
+  {
+   "id": 33,
+   "claim": "Hand tools for smothering flames outperformed backpack water units on the east side, largely because the latter emptied quickly.",
+   "file": "33-incident-report.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Beaters proved far more effective than the knapsack sprayers on the eastern flank, where the sprayers ran dry within minutes and refilling meant a walk of nearly half a mile."
+  },
+  {
+   "id": 34,
+   "claim": "Sallow Bridge crews are currently summoned more often by the care home's detectors in error than by real fires anywhere on their patch.",
+   "file": "34-internal-memo.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "False alarms from automatic detectors at the care home now outnumber genuine fire calls across the whole Sallow Bridge station area, which was not the case a year ago."
+  },
+  {
+   "id": 35,
+   "claim": "Until a qualified technician signs off the second saw, its use is confined to practice and it stays off the engine.",
+   "file": "35-maintenance-log.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "Chain brake on saw number two adjusted. It may be used for training cuts only until a certified fitter has checked it; it is not to go on the appliance before then."
+  },
+  {
+   "id": 36,
+   "claim": "The joint signing of the stock list came before the keys changed hands, and members were told of the new commander afterwards.",
+   "file": "36-internal-memo.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Officer Brindle handed over the station keys only after the equipment inventory had been signed by both parties; the change of command was then announced at the following drill night."
+  },
+  {
+   "id": 37,
+   "claim": "The coachbuilder needed more than three working weeks to reconstruct the appliance's stowage compartments, well over triple the original estimate, owing to hidden rust.",
+   "file": "37-letter-from-a-supplier.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "We regret that rebuilding the equipment lockers on your tender occupied our workshop for seventeen working days, rather than the five we had quoted, as corrosion was found behind the rear panels."
+  },
+  {
+   "id": 38,
+   "claim": "Firefighters kit up faster at Thornmoor than at Ellerby, thanks to its larger and better arranged room.",
+   "file": "38-inspection-report.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The changing area at Ellerby, though smaller than that at Thornmoor, allows crews to dress more quickly because each locker faces the appliance and nobody has to cross another's path."
+  },
+  {
+   "id": 39,
+   "claim": "A donated high-reach vehicle was turned down since it was too tall to pass beneath the bridge.",
+   "file": "39-minutes-of-a-meeting.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "The committee declined the offer of a second-hand aerial platform, not on grounds of cost, as it was free, but because it would not fit under the arch of Sallow Bridge."
+  },
+  {
+   "id": 40,
+   "claim": "After clearing the entrance, the crew discovered the engine would not start and had to wait for a neighbour's tractor.",
+   "file": "40-interview-notes.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "In the big snow we dug out the station doors first, then found the tender's battery was flat, and only got it started once Aldous brought his tractor round from the top farm."
+  }
+ ]
+}

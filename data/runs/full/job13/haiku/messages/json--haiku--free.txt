@@ -1,0 +1,43 @@
+Subject: Fact-check results for the report
+
+Hello [client name],
+
+We have finished checking all 40 claims in the report against their cited sources. The report is not ready to publish in its current form.
+
+**Summary**
+- 24 claims confirmed
+- 13 claims wrong
+- 3 claims could not be checked
+- 1 confirmed claim (3) needs its wording changed
+
+**Wrong claims, and what the sources say**
+- **8:** The cited file is a quarry letter about stair steps. It does not say limestone is harder-wearing or safer than sandstone.
+- **12:** The source recommends felling because the roots have lifted two courses of the back wall. It says the trunk is sound, not rotted.
+- **15:** Recording the proscenium masks took two summers, far beyond the six weeks first allowed.
+- **17:** The cited file does not mention painters sparing the prompter's box. It records a new leg for the prompter's stool.
+- **19:** The committee approved 2,350 pesetas for the gate by five votes to two and rejected the proposed 1,800 cap.
+- **20:** The cited file does not mention a navigation light, fishermen, or leaving the top row unoccupied.
+- **24:** The cited file is Edition 4, not Edition 5. It defers the cistern level to Edition 5 and gives no early-August figure or fall to a quarter.
+- **26:** Rehearsal was halted because swifts nesting in the arch were diving at the actors. There was no rain.
+- **30:** The order is reversed. The boy first dragged the powder chest outside, then rang the bell.
+- **33:** The order is reversed. The engineer must pass the terraces before any posters are printed.
+- **35:** The cited file is cut off and does not mention benches smashed or a mast coming down. It describes a torn screen, a dented prompter's hood and salt-crusted boards.
+- **36:** Pyrotechnics require both an onshore wind and two attendants with wet sacks. Either condition alone is not enough.
+- **37:** The inspector found the theatre may safely hold 640 spectators, not the 900 advertised last season.
+
+**Claims not checked**
+- **18 and 23:** The cited files are not in our source folder.
+- **38:** Access to the cited file was refused (error 403).
+
+**Wording change needed**
+- **3:** The source says nine consecutive June evenings after two abandoned attempts. "Just over a week" should be replaced with wording such as "nine consecutive evenings."
+
+**Next steps**
+1. Correct or remove the 13 wrong claims. For claims 8, 17, 20, 24 and 35, the cited files do not support the statements, so either a supporting source must be cited or the claims removed.
+2. Obtain the missing or restricted sources for claims 18, 23 and 38 and check them.
+3. Re-check every changed claim before the report is published.
+
+Please let us know if you would like us to proceed with these corrections.
+
+Kind regards,
+[Editorial team]

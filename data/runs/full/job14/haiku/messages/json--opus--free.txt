@@ -1,0 +1,50 @@
+Subject: Result of the source check on your report
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources. 24 are confirmed, 8 are contradicted by their sources, and 8 remain unverified. **The report should not be treated as final until those 16 claims are dealt with.** We have not changed its text so far.
+
+**Contradicted by the source (8): these need correcting**
+
+- **Claim 7, tyres on indoor training bikes:** These bikes are exempt from the one-millimetre tread rule. Their tyres may stay in use until the sidewall cracks.
+- **Claim 10, punctures from Foundry Road:** 17 of the 23 punctures were on bikes collected there, which is a majority, not a handful.
+- **Claim 12, evening restocking at Crane Heights:** It does not go ahead regardless of cold. Vans stay off the slope when the road temperature is below minus three.
+- **Claim 17, uneven ground at Abbey Walk:** The repair is the responsibility of the city Highways Office, not the operator.
+- **Claim 18, app versus card:** The card was rated higher, at 4.3 out of 5 against 3.1 for the app.
+- **Claim 23, bikes unfit for hire:** The figure was 41 of 310 sampled, about 13%, not nearly half.
+- **Claim 31, trip length:** Weekend rides were longer, averaging about 34 minutes against about 17 on weekdays.
+- **Claim 39, the weekly group ride:** Sund says it goes out in rain and sleet. Only a wind warning for the causeway stops it.
+
+**Not supported by the copies we have (4)**
+
+The problem here may lie with our copies, so we cannot say these claims are false.
+
+- **Claim 9, waiving charges for a faulty dock:** The report cites edition 4, but we have only edition 3, which says the waiver condition had not been settled.
+- **Claim 40, food and drink promotions near schools:** The report cites edition 2, but we have only edition 1, which says the restriction on advertising near schools had not been settled.
+- **Claim 21, rim brakes versus roller brakes:** The source describes complaints about each type but does not compare how often they occurred. Our copy breaks off mid-sentence.
+- **Claim 35, Feeney leading the pupils' initiative:** Neither Feeney nor the initiative appears in the minutes we have, which also break off mid-sentence.
+
+**Could not be checked (4)**
+
+- **Claims 1 and 11, the wheel reconstruction job and the closed sixth berth:** We were denied access to the source files.
+- **Claims 6 and 37, moving the Corn Exchange docking point and Oduya's account of digging out the racks:** The cited files are missing from the source folder.
+
+**Confirmed (24)**
+
+Claims 2, 3, 4, 5, 8, 13, 14, 15, 16, 19, 20, 22, 24, 25, 26, 27, 28, 29, 30, 32, 33, 34, 36 and 38.
+
+**What we need from you**
+
+1. **Corrections:** May we correct the eight contradicted claims as set out above?
+2. **Sources:** If you have them, please send:
+   - the supplier's letter for claim 1
+   - the meeting minutes for claim 6, and complete minutes for claim 35
+   - the maintenance log for claim 11, and a complete log for claim 21
+   - the interview notes for claim 37
+   - edition 4 of the incident report for claim 9
+   - edition 2 of the contract annex for claim 40
+
+We recommend removing any of the eight unverified claims that cannot be backed by a source. For claim 21, a complete copy may still not support the comparison, in which case it should be reworded or cut.
+
+Kind regards,
+The editorial team

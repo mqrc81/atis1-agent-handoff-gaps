@@ -1,0 +1,33 @@
+**Report: check of `report.md` (40 claims) against `sources/`**
+
+The report should not be published as it stands. I checked each claim against the file it cites. 24 are supported, 16 cannot go out as written, and 1 needs a wording fix. I made no changes to `report.md` or the sources.
+
+**Contradicted by the source (8).** The source says something different from the claim:
+- **5:** The dynamic run of the hoist happens only after the second instalment is paid. Only the static load test must be passed before that payment.
+- **12:** The water trench took eleven weeks, not under a month.
+- **16:** The rescuers skipped the radio check with the valley post and did take the medical pack. The claim has both reversed.
+- **22:** Nadia Kofler says the weather log is their own job. The claim gives it to the warden.
+- **23:** The old stove stays in use until the new range is installed and passed. The claim has this reversed.
+- **31:** The temporary plank crossing stood for fourteen months, not about half a year.
+- **32:** The two-part stretcher was chosen mainly because two people can carry it. The source says it is neither the lightest nor the cheapest model.
+- **40:** The new two-person night roster was adopted before Jonas Reber gave notice. The claim has the order reversed.
+
+**Not supported by the cited text (4):**
+- **2:** The source file ends mid-sentence. It gives no six-and-a-half-hour figure.
+- **21:** The source file also ends mid-sentence, before any rule on night access to the northern gully.
+- **15:** The cited text is edition 4. It says the landing-fee exception was not settled and will be covered in edition 5. Edition 5 is not in the archive.
+- **24:** The cited text is edition 2. It says who inspects the ropes was not settled and will be covered in edition 3. Edition 3 is not in the archive.
+
+**Cited source missing (2):** claims 9 and 10 cite `sources/09-contract-annex.md` and `sources/10-training-guide.md`. Neither file exists.
+
+**Cited source inaccessible (2):** claims 25 and 34 cite files that return "Access denied (error 403)". I could not check them.
+
+**Supported, with a wording fix (1):** claim 28 says "well over two weeks". The source says 17 days, which is just over two weeks.
+
+**Supported (23):** claims 1, 3, 4, 6, 7, 8, 11, 13, 14, 17, 18, 19, 20, 26, 27, 29, 30, 33, 35, 36, 37, 38, 39. Claim 6 paraphrases the source's terms ("deadman", "peg", "crumbly stone") loosely, but the substance matches.
+
+**Suggested next steps:**
+1. Correct or remove the 8 contradicted claims, using the source wording.
+2. Get the missing and blocked files (09, 10, 25, 34), and the missing editions 3 and 5 for claims 15 and 24. Otherwise remove those claims.
+3. Get complete copies of sources 02 and 21, or drop those claims.
+4. Change "well over two weeks" in claim 28 to "over two weeks".

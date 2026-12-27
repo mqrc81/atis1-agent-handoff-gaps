@@ -1,0 +1,40 @@
+Subject: Result of the source check on your report
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and **I recommend that you do not publish it as it stands**. The sources support 24 claims, one of which needs a small wording fix. The other 16 need attention before publication.
+
+**Contradicted by the source (8): correct or remove**
+- **Claim 2:** the Heron's steering blade was rebuilt within about a week.
+- **Claim 4:** underwater rusting was considerably worse on the Kittiwake than on the Grebe.
+- **Claim 13:** one person, with a fractured wrist, was pulled from the lake after the fog collision.
+- **Claim 20:** the merchant argued that its coating is cheaper per tin than the current varnish and lasts longer.
+- **Claim 26:** the Fallow Point midday stop was withdrawn because too few people used it.
+- **Claim 28:** the watchman's job was kept because of thefts at the quay.
+- **Claim 36:** the permitted pressure was lowered because the boiler tubes had worn dangerously thin.
+- **Claim 38:** questions about sailing times were cut from the survey before it went to press.
+
+**Not supported by the source (4): find another source, reword or remove**
+- **Claim 15:** the pier at Orrin was already standing when the landowner's lease was executed.
+- **Claim 16:** the committee consented to the searchlight only after the order had been placed.
+- **Claim 17:** the boiler firm sent the new tubes well before the ferry company's money arrived.
+- **Claim 32:** wet weather meant the Bittern returned to work with its smokestack unpainted.
+
+**Could not be checked (4): these may be right or wrong**
+
+We were denied access to the sources for two claims:
+- **Claim 21:** old and new tickets were honoured side by side for about four months (internal memo, edition 4).
+- **Claim 30:** the company's loader, not the driver, was to blame for the unwedged wagon wheels (incident report, edition 2).
+
+The source files were missing for two more:
+- **Claim 25:** securing the two side braces is compulsory only when the crane is raising more than a ton (inspection report, edition 5).
+- **Claim 34:** water was getting in through the hull joint before the vessel ran aground (inspection report, edition 3).
+
+**Wording fix (1)**
+- **Claim 7:** the figure of a little over sixty passholders is supported, but the former clerk should be referred to as "they", not "her". The phrase should read "in their final winter".
+
+The results I have give the outcome for each claim, but not what the contradicting sources say instead. The correct wording for those eight claims will need to come from the sources themselves.
+
+**What we need from you:** if you can, please arrange access to the sources for claims 21 and 30 and send us the files for claims 25 and 34, so that those claims can be checked. If that isn't possible, I recommend leaving those four claims out.
+
+Kind regards

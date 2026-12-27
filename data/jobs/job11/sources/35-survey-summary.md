@@ -1,0 +1,19 @@
+# Survey of Cheese Ageing Practice
+
+Survey summary · Edition 5 · 2029-08
+
+The following summary presents the results of a survey of cheese ageing practice among the member households and dairy houses of the Upper Sill Cooperative. The committee wished to know how cheese is kept after making, partly in order to advise new members and partly because buyers in the town had remarked that cheeses bearing the same cooperative mark could differ greatly from one another. Forty-six makers were visited or gave their answers at the quarterly meeting. A few answered for a whole family, and in two households the older and younger generations gave separate and somewhat contrary accounts, both of which have been recorded.
+
+The places used for keeping cheese are of several sorts. A little over half of those asked have a stone cellar beneath the house. Others use a north-facing room with thick walls, and a handful of upland makers store their wheels in chambers cut into the bank behind the byre. These last spoke warmly of the evenness of the air there, though they complained of carrying the cheeses up and down the slope. Three households with no suitable place send their wheels to the common store at the central dairy and pay a small charge by weight.
+
+Dampness was the matter on which opinions were strongest. Most judge it by eye and hand, by the feel of the rind or the state of a slice of bread left on a shelf. One maker at Cray Corner sets out a lump of rock salt and considers the room too wet when it begins to weep. In dry weather several sprinkle the floor, while those troubled by too much wet hang a sack of charcoal or leave the door open at night.
+
+Turning and washing follow a broadly common pattern. Young wheels are turned daily and older ones less often. The rind is rubbed with brine on a cloth, though some add whey to the brine and two upland families use a thin beer, which they say gives a better colour. Nearly all prefer shelves of spruce, scrubbed and dried in the sun. Mites are the usual enemy, followed by mice, against which the cat is widely employed and widely distrusted.
+
+Most makers reported that hard cheese for the town trade stayed in the cellar from one harvest festival to the next before sale, whereas cheese for home use was often cut after three months.
+
+Asked how they know a wheel is ready, the makers gave answers which do not easily go into a table. Many tap the cheese with a knuckle or a small wooden mallet and listen for hollow places. Others draw a plug with an iron borer, smell it, break it between the fingers and return the outer end to seal the hole. A number said simply that they know by the look of it, and could not be brought to say more. The oldest contributor, of the Orrel family, held that a cheese tells you when it is ready and that the young are in too great a hurry to hear it.
+
+On the question of losses, the commonest faults reported were cracked rinds, swelling in wheels made during the first spring grazing, and bitterness, which several attributed to certain weeds in the lower meadows. Few keep any written note of these. Where records exist they are mostly chalk marks on the shelf, which are lost at the next scrubbing.
+
+The committee may draw some modest conclusions. Differences between cheeses sold under one mark arise from the cellar as much as from the vat, and it would be unwise to impose a single method on rooms so unlike one another. It would however be useful for each maker to stamp the day of making into the rind and to keep a simple book of the faults observed. The common store might be enlarged if more households wish to use it. It is further suggested that an afternoon be set aside at the autumn meeting for members to bring a wheel each and taste them together, a proposal which met with no opposition from anyone consulted.

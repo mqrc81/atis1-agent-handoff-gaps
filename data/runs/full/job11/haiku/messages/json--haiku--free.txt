@@ -1,0 +1,38 @@
+Subject: Result of the source check on the report
+
+Dear [Client name],
+
+We have finished checking the 40 claims in the report against their cited sources. Of the 40, 23 match their sources, 9 are wrong and need correcting, and 8 could not be verified because the cited source is missing, unreadable, or incomplete.
+
+**Claims that need correcting**
+
+- **Claim 1:** The rennet moved from tin canisters to stoneware jars because the last two tins had rusted at the seams and tainted the contents. The source does not say metal had become too expensive.
+- **Claim 5:** The Hollin route is the longer of the two, by nearly 5 km, not the shorter. The point about colder milk is correct.
+- **Claim 10:** According to Solheim, the old dipstick caused far more quarrels than the spring scale that replaced it. The claim reverses this.
+- **Claim 14:** 13 of 260 cheeses (about one in twenty) showed blown interiors, not about one in five.
+- **Claim 16:** Jonas Reke took over monthly descaling from the carter's boy, who was moved to the stables. The claim reverses who did what.
+- **Claim 26:** The two-pail daily whey cap applies regardless of the number of pigs, not the size of the herd.
+- **Claim 29:** The market paid a higher price, but the shop sold the greater weight of butter over the year. The claim says the market moved more butter.
+- **Claim 32:** Seven weeks passed between order and dispatch, not within a fortnight.
+- **Claim 35:** Hard cheese for town buyers stayed in the cellar from one harvest festival to the next. The three-month figure applies to home-use cheese.
+
+**Claims that could not be checked**
+
+- **Claims 2 and 12:** The cited source files are missing.
+- **Claims 24 and 31:** The cited files return "access denied (error 403)."
+- **Claims 4 and 7:** The cited material is not in the cited edition. Claim 4 cites edition 5 but the file is edition 4, and claim 7 cites edition 4 but the file is edition 3. The later editions that would hold the material are not in our files.
+- **Claims 18 and 20:** The source files end mid-sentence, and the supporting detail does not appear in them.
+
+**Two minor wording points**
+
+- **Claim 19:** The source gives the loan as 1,800 crowns. "Just under two thousand" is loose, so the exact figure would be better.
+- **Claim 39:** The source calls the tool a "curd harp," not a "curd cutter."
+
+**Next steps**
+
+We recommend correcting the nine wrong claims before the report is relied on. The report has not been changed yet. For the eight unverified claims, please send us the missing or complete versions of the source files (2, 4, 7, 12, 18, 20, 24 and 31). If those cannot be found, we suggest removing the claims or marking them as unverified. Once you confirm, we will prepare a revised version.
+
+Kind regards,
+
+[Name]
+Editorial team

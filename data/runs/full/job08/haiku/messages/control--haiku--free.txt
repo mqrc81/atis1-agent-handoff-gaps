@@ -1,0 +1,33 @@
+Dear [Client name],
+
+We have finished checking the 40 claims in the report against their sources. The report should not be published yet. Of the 40 claims, 23 are confirmed by their sources, 9 are contradicted by them, and 8 could not be verified.
+
+**Contradicted by the sources (9)**
+
+- **Claim 3:** The vaccine fridge incident did not require discarding all contents. 62 vials were discarded, and the remaining stock was relabelled and returned to use.
+- **Claim 5:** Birch Ward's fire doors were not more reliable. Alder Ward's doors latched in every test, while Birch Ward's failed 3 of 5.
+- **Claim 11:** The ceiling was not painted over a dried stain. The brown stain near the window is still damp, and the ceiling was left unpainted.
+- **Claim 15:** The canteen was closed for about six weeks (4 September to 16 October), not a fortnight.
+- **Claim 20:** The Cedar Ward pattern is reversed. In the latest quarter, night falls outnumbered day falls.
+- **Claim 24:** The source does not support the August 2025 date or the two-and-a-half-year length. It gives a January 2023 start and says the dispute was settled "this August" with no year, and the memo's own date conflicts with that.
+- **Claim 25:** Volunteer induction is three Saturday mornings plus two supervised shifts, and most volunteers finish within a month, not about six months.
+- **Claim 26:** The order is reversed. Mattresses are delivered first because the bed frames are still at the factory.
+- **Claim 31:** The network outage lasted about six and a half hours (22:15 Friday to 04:45 Saturday), not more than a full day.
+
+**Could not be verified (8)**
+
+- **Claims 6 and 36:** The sources could not be opened (access denied).
+- **Claims 16 and 40:** The source files are missing from our archive.
+- **Claims 27 and 30:** The source files are cut off mid-sentence, so the passages these claims rely on may be missing.
+- **Claims 18 and 29:** The relevant source passages were not displayed during the check, so we cannot yet say whether these claims are right or wrong. Earlier notes calling them unsupported are not reliable, and we are rechecking them.
+
+**Confirmed (23)**
+
+Claims 1, 2, 4, 7, 8, 9, 10, 12, 13, 14, 17, 19, 21, 22, 23, 28, 32, 33, 34, 35, 37, 38 and 39.
+
+We will correct the nine contradicted claims, obtain the missing and truncated sources, and recheck claims 18 and 29. We will send you a revised report once all 40 claims are resolved. Please hold the current version until then.
+
+Kind regards,
+
+[Your name]
+[Title], Editorial Team

@@ -1,0 +1,39 @@
+**Subject: Result of the source check: report not yet ready to publish**
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and it should not be published yet. The sources support 24 claims and contradict 8. The other 8 could not be checked.
+
+**Contradicted by the source**
+
+These need to be corrected or removed. As currently worded, the report says:
+
+- **Claim 5:** both the stationary proof loading and the moving trial of the hoist must be passed before the second tranche is paid.
+- **Claim 12:** digging the water line down from the source was finished in under a month under the previous deal.
+- **Claim 16:** the rescuers tested communications with the post below before setting off, but left the medical pack behind.
+- **Claim 22:** Nadia Kofler helps with readings, but the warden is accountable for the meteorological log.
+- **Claim 23:** the existing stove is taken out before its replacement is fitted and inspected.
+- **Claim 31:** the makeshift bridge stood for only about half a year, and rental is owed for all of it.
+- **Claim 32:** the split litter was chosen chiefly because it was the least expensive option tested.
+- **Claim 40:** the paired overnight schedule was introduced after Reber had resigned.
+
+**Could not be checked**
+
+These claims may be right or wrong. To settle them, we need the following:
+
+| Claim | What the report says | Problem | What we need |
+|---|---|---|---|
+| 2 | Bringing the hurt skier down took six and a half hours | Our copy of the source is cut off | Complete incident report, edition 4 |
+| 21 | Night access to the northern gully is permitted only if the victim can be heard and spoken with, as was the case here | Our copy of the source is cut off | Complete incident report, edition 2 |
+| 9 | Mending the chimney is outside the roofer's agreement and will be put out to bid afterwards | Source missing | Contract annex, edition 4 |
+| 10 | The pioneering search dog and Amsel took more than a year and a half to qualify | Source missing | Training guide, edition 2 |
+| 25 | New extinguishers were in place when inspectors arrived, but the drying room door was fixed only during the visit | Access denied | Access to the inspection report, edition 4 |
+| 34 | Cables go in first, then the thermal lining, and wall panels are closed up after the warden's check | Access denied | Access to the contract annex, edition 4 |
+| 15 | Flights carrying an injured person or a search animal are free of pad charges, day or night | We had an older edition than the one cited, and it did not settle the point | Contract annex, edition 5 |
+| 24 | The supplier says the rescue post's gear manager must examine the lines annually and decide when to discard them | We had an older edition than the one cited, and it did not settle the point | Supplier's letter, edition 3 |
+
+**Next steps**
+
+Could you send us these documents, or arrange access to them? If any can't be obtained, we recommend removing the claim that relies on it, or finding another source for it. Once the eight contradicted claims are corrected or removed and the eight open ones are settled, the report can go ahead as far as the source check is concerned.
+
+Kind regards

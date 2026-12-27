@@ -1,0 +1,15 @@
+Subject: Fact-check results for the report
+
+Dear client,
+
+We have checked all 40 claims in the report against their cited sources. The report is not ready to publish. Of the 40 claims, 22 are supported by their sources. The rest are as follows:
+
+- **Wording fixes needed (2):** Claims 21 and 38. The sources support the substance, but the wording needs correcting.
+- **Contradicted by their sources (8):** Claims 3, 8, 18, 23, 32, 36, 37 and 40. These must be corrected or removed.
+- **Not supported by the cited text (4):** Claims 17, 22, 26 and 28. The cited sources do not back these statements as written.
+- **Could not be verified (4):** Claims 7 and 16, where the cited source was not found, and claims 9 and 30, where access to the source was denied.
+
+Before publication, the eight contradicted claims and four unsupported claims need correcting or removing, and the two wording fixes need making. The four unverifiable claims need checking once we can access their sources. We can make these changes and send you a revised report if you would like.
+
+Kind regards,
+The editorial team

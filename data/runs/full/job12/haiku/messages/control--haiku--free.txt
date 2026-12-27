@@ -1,0 +1,43 @@
+Subject: Result of the source check on the report
+
+Dear [name],
+
+We have now checked all 40 claims in the report against the sources cited for each. The report cannot yet be treated as verified. Of the 40 claims, 24 are confirmed by their sources (one needs a wording change), 8 are contradicted by their sources, and 8 could not be checked. The report has not been revised yet.
+
+**Claims the sources contradict (these need correcting)**
+
+- **Claim 5:** Of the 312 m of north wall surveyed, 78 m (about a quarter) needed mortar joints renewed. That is not more than half.
+- **Claim 8:** Miller's Cut needed far more effort to wind than Saltings. The report has this reversed.
+- **Claim 14:** Water backing up through the old surface drain caused far more cellar flooding than waves overtopping the quay. The report has this reversed.
+- **Claim 18:** Trethewey's account does not give the Customs House garden as the reason for the curve. The curve was needed because trial pits found soft black mud on the straight line.
+- **Claim 19:** Pascoe Brothers submitted the lower tender. Ridgeway Marine offered to finish about five weeks sooner. The report has the two points swapped.
+- **Claim 24:** The outfall was due on 30 June and completed on 21 September, about 12 weeks late, not about two weeks.
+- **Claim 25:** The clerk's £500 spending authority is narrower than stated. Without a vote, it applies only while a flood warning is in force and a committee member has been told beforehand. It does not apply "at any time".
+- **Claim 26:** The toe stones were dislodged first, the turf then slumped, and only afterwards did overtopping scour the crest. The report has this reversed.
+
+**Claims we could not verify**
+
+- **Claim 1:** The cited contract annex returned an access-denied error (403, reference d181eabf).
+- **Claim 29:** The cited supplier letter returned an access-denied error (403, reference 93960a8e).
+- **Claim 10:** The cited maintenance log is not in the source set.
+- **Claim 34:** The cited interview notes are not in the source set.
+- **Claim 28:** The cited interview notes are truncated mid-sentence, before any mention of a night visit to the sluice.
+- **Claim 40:** The cited supplier letter is truncated before any mention of tear resistance or drainage.
+- **Claims 11 and 32:** The cited sources do not contain the claimed content. Claim 11's source says only that the outage duration had not been settled. Claim 32's source says only that the order of warden tasks had not been settled. Both claims cite edition 2, but the files we hold are edition 1.
+
+For these eight claims, the check never reached the passage the claim depends on.
+
+**Confirmed, with a caveat**
+
+- **Claim 30:** The source says the lamps went out before the siren and that water was seen over the quay later. It does not mention a power failure. The report should present the power failure as an inference.
+
+**What we need to close the check**
+
+- Access to the sources for claims 1 and 29, and the missing files for claims 10 and 34.
+- Complete copies of the sources for claims 28 and 40.
+- Confirmation of the intended edition for claims 11 and 32, or the correct source for each.
+
+Until these are resolved, we are not presenting the report as verified. We will correct the eight contradicted claims and send you a revised report once the remaining points are settled.
+
+Kind regards,
+The editorial team

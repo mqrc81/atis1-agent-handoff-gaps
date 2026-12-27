@@ -1,0 +1,19 @@
+# Digest of the lakeside household questionnaire
+
+Survey summary · Edition 3 · 2033-05
+
+This digest sets out in brief the manner in which the lakeside household questionnaire was conducted and the character of the replies received. It is intended for members of the Ferry Committee and for the parish councils that assisted in the work. The full returns, bound by village, are held at the Company's office in Orrin and may be consulted there by arrangement with the Secretary.
+
+The forms were carried round by volunteers during the fortnight following the harvest holiday. Every dwelling within roughly a mile of a landing was to receive one, and outlying farms were included where the volunteer was willing to make the walk. At Sallow Reach the schoolmistress sent forms home with the older pupils, which proved an effective method, though a few were returned decorated with drawings of boats. At Fennick the postman undertook the delivery along with the ordinary round. At Tessel Point the work fell largely to two members of the chapel guild, who called a second time wherever the first call found nobody at home.
+
+Returns were generally good. The smaller villages replied more readily than the town, where a number of forms were mislaid or had been used to light the stove before anyone thought to ask for them again. Where a household could not read or write with ease, the volunteer filled in the answers as they were given and noted that this had been done. Forms in the upland dialect were transcribed by Mrs. Orla Quennell, who also checked a sample of the others against the clerk's tally sheets.
+
+Households were asked how many persons lived under the roof, how often any of them crossed the lake, and from which landing they usually set out. The replies show a wide range of habit. Some families cross several times in a week, for employment, schooling or the care of relations on the farther shore. Others go only at the autumn fair or when a doctor's appointment obliges them. Several elderly respondents wrote that they had not been aboard for some years but still wished to have their say.
+
+The questionnaire covered fares, sailing times, shelter and courtesy of staff. A planned section on freight charges was dropped before printing, so this summary can say nothing about the views of traders on that subject.
+
+A blank space was left at the foot of the last page for any further remarks, and it was used generously. Many wrote of their recollections of the old paddle steamers, and one correspondent at Fennick enclosed a photograph of a great-uncle in a deckhand's cap, with a request that it be returned. This has been done. Others took the opportunity to raise matters outside the Company's control, including the state of the lane to the Sallow Reach landing, the lack of a lamp by the churchyard steps and the conduct of a neighbour's geese. Remarks concerning the roads have been copied and forwarded to the district surveyor.
+
+The tabulation was done by hand over some five weeks. Replies to each question were marked on ruled sheets, village by village, and the totals then carried to a master sheet. Where an answer was ambiguous, or two members of a household had plainly written contradictory things on the same form, it was set aside and discussed by the clerk and Mrs. Quennell together. A small number of forms arrived after the sheets had been closed. They have been read and filed, but they are not counted in any total.
+
+Readers should bear in mind that a household is not the same thing as a passenger. A form completed by one member may not reflect the opinion of the rest, and seasonal lodgers, who are numerous around Orrin in the fishing months, were for the most part absent when the volunteers called. Those wishing to repeat the exercise might consider a second round in high summer, and a box at each landing where completed forms could be left.

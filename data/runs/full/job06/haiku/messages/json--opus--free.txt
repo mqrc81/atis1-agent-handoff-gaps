@@ -1,0 +1,50 @@
+Subject: Result of the source check on your report
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources. The report shouldn't go out as it stands: 9 claims need correcting or a new source, and 7 could not be checked. The other 24 are supported, a few with wording points. We have not changed the report itself.
+
+**Contradicted by the source, or giving a reason the source doesn't support (8)**
+
+- **Claim 12, deferred opening:** The source gives the reason as the county not finishing the access-lane widening until May. It does not mention underground lighting.
+- **Claim 15, drainage overspend:** The source gives £18,600, not nearly £8,000.
+- **Claim 23, emergency generator:** Monthly testing is the site engineer's duty. The electrical contractor maintains only the underground circuits.
+- **Claim 28, closure after the slab fall:** Only the lower loop was closed, as claimed. However, the source's reason is that the joint had no connection to the roof elsewhere, and it does not mention refunds.
+- **Claim 31, netting the wall:** The inspector opposed it to protect the chalk tallies. The source says the rock is "sound enough to take it", the opposite of the claim.
+- **Claim 32, group size underground:** The limit is 15 per guide. It rises to 20 only with a second trained person at the rear carrying a radio, and there is no quiet-period exception. As this is a safety rule, please correct it first.
+- **Claim 34, development consent:** It took about two and a half years (January 2023 to July 2025), not roughly six months.
+- **Claim 38, the dead of 1894:** They are not named because their descendants asked for that. The source expressly says it is not because the records are uncertain.
+
+**Not found in the cited source (1)**
+
+- **Claim 25, alternative wood:** The cited letter does not mention wood species, damp, chemicals or runoff. The claim needs another source or should come out.
+
+**Could not be checked (7)**
+
+These are neither confirmed nor disproved.
+
+- **Claims 1 (damp in the Fennick passage) and 5 (volunteers' splitting training):** We were denied access to the sources.
+- **Claims 19 (the 1911 banner) and 27 (where visitors slipped):** The source files are missing from the material we have.
+- **Claim 20 (order of the guides' welcome steps):** Our copy of the source breaks off before the relevant part.
+- **Claims 26 (hard hat numbers) and 39 (who mounts the display boards):** The report cites edition 3 of each letter, but we have only edition 2, which says each matter had not been settled.
+
+**Supported, but worth a look (5)**
+
+- **Claim 13:** The source supports amber lighting to discourage algae and moss. Our check notes do not cover the statement that paler lamps made the problem worse in testing, so treat that part as unconfirmed.
+- **Claim 16:** The source says about forty wagons a day "in a good week", not on a typical busy-period day.
+- **Claim 17:** The source refers specifically to Upper Karsholt residents, not "villagers" generally.
+- **Claim 29:** The Trust is responsible for the repair, but the source calls the wall "leaning", not "bulging". The land should be described as leased from Gorse Farm.
+- **Claim 40:** The source refers to wind speed at the gatehouse mast, not "gusts" at the "entrance mast". It also caps groups at 12, which would be more precise than "small groups".
+
+The remaining 19 supported claims need no changes on the basis of this check.
+
+**What we need from you**
+
+1. Access to the sources for claims 1 and 5.
+2. The missing files for claims 19 and 27, and a complete copy of the source for claim 20.
+3. Edition 3 of the supplier letters for claims 26 and 39.
+4. The correct source for claim 25, if you have one.
+
+If any of these can't be found, we recommend removing the claims that depend on them or marking them as unverified.
+
+Kind regards

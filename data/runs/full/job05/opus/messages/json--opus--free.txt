@@ -1,0 +1,46 @@
+Subject: Result of the source check on your report
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and it is not ready to publish yet. 24 claims are confirmed, 8 contradict their sources and need correcting, and 8 could not be checked because the source files we have are missing or unusable. We have not changed the report so far.
+
+**Claims that need correcting**
+
+The first two misstate safety or operating restrictions, so they matter most.
+
+- **Claim 3, upstairs access at Quayside:** The report says visitors may go upstairs when only one employee is working. The source allows this only while a second staff member is on the ground floor. With one person on duty, the stair gate must stay locked.
+- **Claim 8, drying unit at night:** The report says it may run unattended overnight even when it drains into the tank. The source allows this only when it drains to the floor gully. If it drains into the tank, it must be switched off at closing.
+- **Claim 18, Fennel Road works:** The report has the order reversed. The ramp is built first, and rewiring starts only once it is complete.
+- **Claim 23, book van tyres:** The old front tyres lasted 31,000 kilometres, not about 51,000.
+- **Claim 32, emergency lamps:** Monthly testing is the branch supervisor's duty, not the electrician's. The electrician attends only for the annual certification.
+- **Claim 36, automatic front doors:** The county property office maintains them under its own contract, not library staff. Staff should report faults and must not arrange repairs themselves.
+- **Claim 37, large-type books at Northgate:** They were moved because many of their readers found the stairs difficult. The source says shelf space was not the reason.
+- **Claim 40, older borrowers and self-checkout:** The report says they supported it even if the staffed counter went. In fact, they would accept the machines only if a staffed desk stayed available during all opening hours. Most opposed the machines where removing the desk was proposed.
+
+**Claims we could not check**
+
+These may be right or wrong; we cannot tell from the files we have.
+
+| Claim | Subject | What we need |
+|---|---|---|
+| 7 | Young readers' attendance at Fennel Road compared with the main library | The training guide cited (file 07), which is missing |
+| 16 | Port logs compared with the local newspaper for dating maritime losses | The training guide cited (file 16), which is missing |
+| 9 | Who fixes the bookcases to the walls | The supplier's letter; our file is only an "access denied" page |
+| 30 | Durability of stitched and glued bindings | The binder's letter; our file is only an "access denied" page |
+| 22 | Whether the pump failed before the boiler overheated | The complete inspection report; our copy is cut off |
+| 26 | Whether mobile lending predated the main library | The complete training guide; our copy is cut off |
+| 17 | Who organises the summer sale | Edition 3 of the interview notes; we have edition 2, which leaves this open |
+| 28 | Washrooms left out of the annex works | Edition 5 of the minutes; we have edition 4, which leaves this open |
+
+**Confirmed claims with suggested wording changes**
+
+- **Claim 21:** The Quayside storm closure lasted eleven weeks. We suggest saying so instead of "nearly three months".
+- **Claim 35:** The source on extra cleaning charges refers specifically to evening events, so the report should too.
+- **Claim 38:** The fourteen replaced bulbs are confirmed, but "a fortnight's worth of count" is confusing and should go, as the source gives no time period.
+
+**What we need from you**
+
+1. Can you send us any of the eight sources in the table? We would then check those claims. We recommend removing any that cannot be checked before publication.
+2. Are you happy for us to correct the eight wrong claims and make the three wording changes as described above?
+
+Kind regards,

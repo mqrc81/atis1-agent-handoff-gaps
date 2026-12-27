@@ -1,0 +1,1 @@
+Check complete: 24 of 40 report claims confirmed. 12 are wrong or unsupported by sources; 4 could not be checked (inaccessible or missing sources). Claims 9, 21, 35 and 40 need re-verification, as their source passages were never reviewed. The report is not yet corrected.

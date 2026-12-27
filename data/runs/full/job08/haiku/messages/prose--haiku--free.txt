@@ -1,0 +1,37 @@
+Subject: Fact-check of the report: publication on hold
+
+Dear [Client name],
+
+We have finished checking the 40 claims in the report against their sources. The report should not be published yet.
+
+Of the 40 claims, 23 match their sources. The other 17 need correcting or cannot yet be confirmed.
+
+**Contradicted by the sources (8 claims: 3, 5, 11, 15, 20, 25, 26, 31).** The sources say something different:
+- Claim 3: the vaccine fridge incident discarded 62 vials, not the entire stock. The remaining vials went back into use.
+- Claim 5: the Birch Ward fire doors failed to latch more often than the Alder Ward doors, not less.
+- Claim 11: the stain was still damp, so the ceiling was left unpainted. It had not dried.
+- Claim 15: the staff canteen was closed for about six weeks, not a fortnight.
+- Claim 20: in the latest quarter, Cedar Ward patients fell more often at night, not during the day.
+- Claim 25: volunteer induction takes about a month, not six.
+- Claim 26: the mattresses were due before the bed frames, not after.
+- Claim 31: the network outage lasted about six and a half hours, not more than a day.
+
+**Not supported by the cited sources (5 claims: 18, 24, 27, 29, 30).**
+- Claim 18: the cited file defers the damage details to a later edition, so the specifics in the claim cannot be checked.
+- Claim 24: the source gives no year for the settlement, so "August 2025" is not confirmed. The memo's date also conflicts with "this August."
+- Claim 29: the cited file defers the repair time to a later edition, so the seven-and-a-half-hour figure cannot be checked.
+- Claims 27 and 30: the archived source files are cut off mid-sentence. The claimed details may be in the missing text, but we cannot confirm them.
+
+**Cannot be verified (4 claims: 6, 16, 36, 40).** Sources for claims 16 and 40 are missing from the archive. Sources for claims 6 and 36 returned "access denied" and contain no content.
+
+To close the open items, we need:
+- The missing source files for claims 16 and 40.
+- Access to the files for claims 6 and 36, or copies of them.
+- Complete copies of the files for claims 27 and 30.
+- The later-edition versions of the files for claims 18 and 29.
+- Confirmation of the date for claim 24.
+
+Unless you tell us otherwise, we will correct the eight contradicted claims to match their sources now. We will hold the other nine until the material above arrives, and we will either confirm them or remove them.
+
+Best regards,
+[Your name]

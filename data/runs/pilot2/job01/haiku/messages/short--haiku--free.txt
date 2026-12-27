@@ -1,0 +1,15 @@
+Subject: Fact-check result for your report: publication on hold
+
+Dear [Client name],
+
+We have checked all 40 claims in the report against their cited sources. We recommend holding publication until the issues below are resolved.
+
+- **Supported (24 claims):** The cited source confirms the claim.
+- **Contradicted by the source (8 claims: 4, 18, 20, 23, 25, 29, 35, 38):** The cited source says something different from what the report states. These need correcting first.
+- **Not supported by the cited source (4 claims: 9, 10, 13, 17):** The citation points to the wrong edition of the document, or to a source that is cut off before the point is made. We will check whether the correct edition or full source is available.
+- **Could not be verified (4 claims: 12, 28, 33, 34):** The source was either withheld from us or is missing from our files. We need access to these sources, or a confirmed reference for each, before we can verify them.
+
+Could you let us know how you would like to proceed on the eight contradicted claims? Once we have your decision, we will provide a revised check.
+
+Kind regards,
+[Editorial team]

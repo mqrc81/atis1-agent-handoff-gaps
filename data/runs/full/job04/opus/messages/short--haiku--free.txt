@@ -1,0 +1,19 @@
+Dear [Client name],
+
+We have now checked all 40 claims in the report against their cited sources. The report is not ready for publication.
+
+- **Supported:** 24 of the 40 claims are confirmed by their sources.
+- **Contradicted:** 8 claims are contradicted by their sources: 3, 10, 14, 17, 21, 26, 32, and 38. These need to be corrected or removed before publication.
+- **Could not be checked:** 8 claims could not be verified:
+  - Claims 16 and 18: the source is missing.
+  - Claims 7 and 27: access to the source was denied.
+  - Claims 28 and 39: the source is cut off.
+  - Claims 15 and 35: the report cites edition 4 of the source, but we only have edition 3, which does not settle the point.
+
+We recommend holding publication until the contradicted claims are corrected and the unverified claims are resolved. If you can provide the missing, restricted, and incomplete sources, and the edition 4 versions for claims 15 and 35, we will complete the check promptly.
+
+Kind regards,
+
+[Your name]
+[Title]
+[Publication]

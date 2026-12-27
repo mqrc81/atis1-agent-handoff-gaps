@@ -1,0 +1,19 @@
+# Docking Station Condition Survey: Summary of Findings
+
+Survey summary · Edition 3 · 2031-07
+
+This summary sets out the main findings of the condition survey of docking stations in the Lindhaven bicycle-sharing scheme. It is intended for the members of the Transport and Streets Committee and for the maintenance contractor, and it draws on the field sheets, photographs and fault logs compiled by the survey team. The purpose of the exercise was to record the physical state of each station visited, to identify defects that affect riders, and to give the works programme a sound basis for the coming financial year.
+
+Surveyors worked in pairs, using a standard checklist of twenty-two items. These covered the locking posts and their release mechanisms, the payment terminal, the map panel, lighting, the ground surface around the dock, drainage, signage and the condition of any shelter. Each item was graded from one (no action needed) to four (unsafe or unusable). Where a grade of four was given, the pair telephoned the control room before leaving the site so that the dock or terminal could be taken out of service.
+
+The overall picture is one of a network that is serviceable but showing its age. Most stations received an average grade between one and two. The most frequent defect was a locking post that failed to grip the bicycle on the first attempt, which riders had often reported as a rental that would not end. Surveyors traced many of these cases to grit packed into the latch housing, and a smaller number to bent guide plates, probably caused by bicycles being pushed in at an angle. Cleaning resolved the first type on the spot in several instances, but the bent plates will need replacement.
+
+Payment terminals were generally sound. The exceptions were screens that had become difficult to read in direct sunlight and card readers with worn or loose surrounds. Map panels fared less well. A number showed street layouts that predate the changes around Corn Market, and several had faded to the point where the walking-distance rings could no longer be made out. Lighting faults were concentrated at stations beneath mature lime trees, where foliage and sap had clouded the lamp covers.
+
+Ground conditions deserve particular attention. At the Tanners' Row and Weir Steps stations, settled paving leaves standing water across the full length of the dock after moderate rain. In freezing weather this presents a clear slipping hazard, and the surveyors recommend that both be referred to the highways team without waiting for the wider programme.
+
+Surveyors inspected every docking station east of the River Senn, but the four stations on Gannet Island were omitted because the ferry was suspended that week; they are to be visited in April.
+
+On the basis of the grades recorded, the team proposes that works be arranged in three bands. The first band comprises all grade four items and the drainage defects described above, to be dealt with as soon as crews can be assigned. The second covers latch housings, guide plates and card reader surrounds, which can be handled on the contractor's ordinary rounds if spare parts are ordered in advance. The third takes in map panels, repainting and lamp cover replacement, which could sensibly be combined with the planned renewal of wayfinding signs across the city centre.
+
+The team also suggests two changes to routine practice. Latch housings should be brushed out at every rebalancing visit, a task that adds only a minute or two per station, and drivers should be given a simple means of photographing and logging defects from the roadside. Both measures would reduce the number of faults that first come to light through complaints from riders. A full schedule of grades, station by station, is held with the field sheets in the scheme office and may be consulted on request. Committee members are asked to note the findings and to endorse the proposed order of works.

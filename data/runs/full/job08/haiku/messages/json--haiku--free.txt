@@ -1,0 +1,36 @@
+Hello,
+
+We have finished checking the 40 claims in the report against their sources. The report should not be published in its current form.
+
+- **Confirmed:** 23 claims
+- **Contradicted or not supported by the sources:** 11 claims
+- **Could not be checked:** 6 claims
+
+**Claims contradicted by their sources**
+
+- **Claim 3:** The entire vaccine stock was not discarded. Source 03 records 62 vials discarded, and the remaining stock was relabelled and returned to use.
+- **Claim 5:** The sources do not show Birch Ward's fire doors to be more reliable. Alder Ward's doors latched in every test, while Birch Ward's failed 3 of 5 tests despite being newer.
+- **Claim 11:** The ceiling was left unpainted because the brown stain is still damp. The stain has not dried.
+- **Claim 15:** The canteen was closed for about six weeks, from 4 September to 16 October, not a fortnight.
+- **Claim 20:** The trend is reversed. In the latest quarter, Cedar Ward night falls outnumbered day falls, the opposite of the previous quarter.
+- **Claim 25:** Induction consists of three Saturday mornings plus two supervised shifts, and most volunteers finish within a month, not in about six months.
+- **Claim 26:** The order is reversed. Mattresses are being delivered first because the bed frames are still at the factory.
+- **Claim 31:** The network outage lasted about six and a half hours, from 22:15 on Friday to 04:45 on Saturday, not more than a full day.
+
+**Claims the cited sources do not support**
+
+- **Claim 18:** The three-car reversing accident does not appear in the source. The citation gives edition 2, but the file is edition 1, which defers the vehicle count to edition 2.
+- **Claim 24:** The source dates the start of the dispute to January 2023 and says it was settled "this August" without a year. The August 2025 date does not appear. The memo is also dated March 2031, which conflicts with "this August," so the date needs to be checked against the original.
+- **Claim 29:** The seven-and-a-half-hour repair time does not appear. As with claim 18, the citation gives edition 2, but the file is edition 1, which says the repair time will be covered in edition 2.
+
+**Claims we could not check**
+
+- **Claims 6 and 36:** The sources returned "access denied" (error 403; references ab7cef9f and e55c0d16), so we have no content to compare against.
+- **Claims 16 and 40:** The cited files are not in the source archive.
+- **Claims 27 and 30:** The source files are truncated mid-sentence. The visible text does not contain the details claimed (sealed portions and allergic patients in claim 27; fifteen extra cylinders and free removal of empties in claim 30), but the missing text may.
+
+**Recommended next steps**
+
+Please hold publication until the 11 claims above are corrected or removed. The 6 unverified claims need either full access to the sources or removal from the report. Once the sources are sorted, we will send the revised text and the full verification notes.
+
+The editorial team

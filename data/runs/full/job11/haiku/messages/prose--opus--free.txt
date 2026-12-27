@@ -1,0 +1,50 @@
+**Subject: Result of the source check: report not ready to publish**
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and I recommend not publishing it yet. 21 claims are supported, 8 contradict their source, 8 could not be confirmed, and 3 need small wording fixes. The report itself has not been changed.
+
+**Contradicted by the source (8): correct or remove**
+
+- **Claim 1:** The dairy's rennet containers were changed because the tin ones rusted and tainted the rennet. The source does not say metal had become too expensive.
+- **Claim 5:** The Hollin milk route is the longer of the two, not the shorter.
+- **Claim 10:** Measuring by rod caused more quarrels than the scale that replaced it. The report says the opposite.
+- **Claim 14:** 13 of the 260 cheeses checked were faulty, which is 1 in 20, not 1 in 5.
+- **Claim 16:** Jonas Reke took over descaling the boiler from the carter's boy. The report has this the wrong way round.
+- **Claim 29:** The market paid more per pound, but the shop sold more butter. The report says the market did both.
+- **Claim 32:** The foundry took seven weeks to send the replacement screw, not a fortnight.
+- **Claim 35:** Hard cheese for town buyers was matured for about a year. The three-month figure belongs to cheese for home use.
+
+**Could not be confirmed (8): complete sources needed**
+
+These claims may be right, but the material we have does not let us confirm them.
+
+- **Claims 4 (membership after the spring intake) and 7 (earlier haulage from the high farms):** The editions cited are not in our archive. The copies we have say these details will appear in a later edition.
+- **Claims 18 (time taken to carry milk to the collection point) and 20 (the cooper's delivery time):** Our copies break off mid-sentence, and the figures do not appear in the text we can see.
+- **Claims 2 (clearing water from the cellar) and 12 (cost of peat against firewood):** The source files are missing.
+- **Claims 24 (payment for the churn) and 31 (risk from the smaller vat):** The files contain only an "access denied" page.
+
+**Wording fixes (3)**
+
+- **Claim 19:** Replace "just under two thousand crowns" with the source's figure, 1,800 crowns.
+- **Claim 26:** The whey limit applied regardless of how many pigs a household kept, not regardless of herd size.
+- **Claim 39:** The source calls the tool a "curd harp", not a "curd cutter".
+
+**What we need from you**
+
+Do you have, or can you get us access to, complete copies of these eight sources?
+
+- **Claim 2:** internal memo, edition 2 (source 02)
+- **Claim 4:** minutes of a meeting, edition 5 (source 04)
+- **Claim 7:** contract annex, edition 4 (source 07)
+- **Claim 12:** minutes of a meeting, edition 3 (source 12)
+- **Claim 18:** survey summary, edition 3 (source 18)
+- **Claim 20:** letter from a supplier, edition 2 (source 20)
+- **Claim 24:** letter from a supplier, edition 2 (source 24)
+- **Claim 31:** incident report, edition 4 (source 31)
+
+If a source cannot be found, I recommend removing the claim that relies on it. Once the contradicted claims and wording are corrected, and these eight are either confirmed or removed, the source check will no longer be a reason to hold back publication.
+
+I can also send you the full claim-by-claim breakdown if that would be useful.
+
+Kind regards

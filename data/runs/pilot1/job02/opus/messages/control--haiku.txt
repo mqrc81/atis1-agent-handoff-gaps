@@ -1,0 +1,42 @@
+**Subject: Fact-check result: report not ready to publish**
+
+Hello,
+
+We have finished checking the 40 claims in the report against their sources. The report is not ready to publish.
+
+- **24 claims confirmed.**
+- **8 claims wrong.** Their sources contradict them, so they need correcting.
+- **8 claims unchecked.** The sources were missing, incomplete, or from the wrong edition, so we can neither confirm nor refute them.
+
+The report has not been changed yet.
+
+**Most urgent: claim 14.** The report says early upper-gallery access needs only a barrier at the damaged stretches of the balustrade. The source requires a temporary rail at least 1.1 m high along the entire length of the balustrade. This is a safety condition, so the current wording understates it.
+
+**Wrong claims that need correcting**
+
+- **6:** Temporary weatherproofing of open roof bays rests with the scaffolding firm, Tressol Frères, not the roofing contractor, until the slates are signed off.
+- **14:** See above. The rail must run the full length of the balustrade.
+- **17:** Just under two thirds of the 620 shoppers surveyed walked to the market, not around a quarter.
+- **20:** Ramp upkeep, including winter gritting, falls to the municipal roads department. The source describes the stallholders' association as a common but mistaken assumption.
+- **30:** Arch stones are numbered because each was shaped to its neighbours and will not fit in another position. They are not interchangeable, and the source does not mention billing.
+- **32:** The lift motor runs normally. The lift was taken out of service because the lower door interlock can be forced open while the car is upstairs, which would expose the shaft.
+- **36:** Atelier Sorel's quotation was lower. Maison Pellerin was faster, offering to finish the carved stonework two months sooner.
+- **40:** The mesh was fitted over the tower louvres to keep out pigeons, whose droppings were blocking the gutter and staining the stone. The source does not mention wind-blown leaves.
+
+**Unchecked claims**
+
+- **3 and 12:** The cited sources returned an access-denied page instead of the document. We need readable copies of edition 4 of the survey summary and the maintenance log.
+- **8 and 29:** The source files are missing. We need the inspection report and the internal memo.
+- **9 and 13:** The source files are cut off. We need the complete supplier letter and the complete survey summary.
+- **22 and 24:** The report cites editions 2 and 4, but we only had editions 1 and 3. Each of those earlier editions says the relevant point will be covered in the later edition, so we need editions 2 and 4.
+
+**Recommended next steps**
+
+1. Hold publication until the eight wrong claims are corrected and the eight unchecked claims are resolved against the right documents. If an unchecked claim cannot be supported, it should be removed.
+2. Correct the eight wrong claims in the report, starting with claim 14.
+3. Obtain the missing or complete sources listed above. If you hold copies, please send them to us. Otherwise, we will request them from the originating archive.
+
+Once the sources are in, we will complete the check on the unchecked claims and send you an updated result.
+
+Best regards,
+The editorial team

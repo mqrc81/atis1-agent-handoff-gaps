@@ -1,0 +1,33 @@
+**Subject: Fact-check results for the report**
+
+Dear [Client],
+
+Our colleague has checked all 40 claims in the report against their cited sources. The report is not ready to publish yet.
+
+- **24 claims are confirmed** by their sources.
+- **8 claims contradict their sources** and need correcting.
+- **8 claims could not be checked**, because the cited source was missing, incomplete, or from the wrong edition.
+
+**Corrections needed**
+
+- **Claim 4 (Brannock signal levers):** The maker's price covers manufacture and carriage of the lever frame only. Fixing it in the Brannock cabin and connecting the rodding was to be done by the railway's own permanent way staff.
+- **Claim 18 (lime truck):** The reverse is true. The loaded lime wagon suffered only a bent drawhook, while the empty open wagon was crushed against the stop block and condemned.
+- **Claim 20 (boiler tubes):** The log records thirty-seven leaking tubes replaced on Engine No. 2, not a dozen.
+- **Claim 23 (northern points):** The order is reversed. The stretcher bar was renewed first, and the rodding was adjusted afterwards.
+- **Claim 25 (fifth coach):** Carriage No. 5 had new brake blocks fitted, but it was not repainted because the shed was too damp. The repainting was postponed until the weather improved.
+- **Claim 29 (Brannock tank):** The log gives a loss of about 900 gallons overnight, not roughly two hundred. The leaking seam is correct.
+- **Claim 35 (clerks' course):** The course covers tickets, cash and parcels. Telegraph instruction is deliberately excluded and is given separately once clerks have been posted to a station.
+- **Claim 38 (Orlen Bridge):** Only the three landward spans were scraped and painted. The river span was left until summer because the water was too high to sling the staging safely.
+
+**Claims we could not check**
+
+- **Claims 9 and 13:** These cite editions 5 and 3, but the files we have are editions 4 and 2. Those earlier editions say the point is covered in the later ones.
+- **Claims 10 and 17:** The copies we have break off mid-sentence.
+- **Claims 12 and 33:** The archive returned "Access denied (error 403)" pages instead of the documents (references 188e1171 and 2911b072).
+- **Claims 28 and 34:** The cited files (`28-incident-report` and `34-incident-report`) are not in the sources folder.
+
+To finish the check, please send us complete copies of these documents in the cited editions, or tell us to remove the claims that depend on them. Once we have them, we can complete the check and send you a final result.
+
+Best regards,
+[Your name]
+Editorial team

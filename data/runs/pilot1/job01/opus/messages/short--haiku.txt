@@ -1,0 +1,38 @@
+**Subject: Fact-check result for the report: not ready to publish**
+
+Hello,
+
+We have checked all 40 claims in the report against their sources. The report is not ready to publish yet.
+
+- **24 claims** match their sources.
+- **8 claims** are contradicted by their sources and need correcting.
+- **8 claims** could not be checked because we are missing sources or the cited editions.
+
+**Contradicted claims**
+
+| Claim | Report says | Source says |
+|---|---|---|
+| 4 | The maker's own fitters were to install the new signal levers at Brannock. | The railway's own staff were to install them. |
+| 18 | The lime truck came off much worse than the unladen one. | The empty wagon came off worse. |
+| 20 | Fitters renewed just a dozen defective boiler tubes on the second locomotive. | 37 boiler tubes were replaced. |
+| 23 | At the northern points, the rodding was reset before the new stretcher bar was put in. | The stretcher bar was renewed before the rodding was adjusted. |
+| 25 | The fifth coach was repainted during the same visit as its brake work. | The coach was not repainted. |
+| 29 | Roughly 200 gallons drained from the Brannock tank overnight. | About 900 gallons were lost. |
+| 35 | Telegraph operation was taught on the initial clerks' course. | Telegraph work was deliberately left out of the course. |
+| 38 | All four sections of Orlen Bridge, including the river span, were painted. | The river span was not painted. |
+
+**Claims we could not check**
+
+- **9 and 13:** The cited editions are newer than our copies. We need edition 5 of source 9 (we have edition 4) and edition 3 of source 13 (we have edition 2). The older editions do not settle these points.
+- **10 and 17:** Our copies stop before the relevant passage. We need complete copies.
+- **12 and 33:** Our copies are "access denied" pages. We need access to the sources.
+- **28 and 34:** The source files are missing from our set.
+
+**Next steps**
+
+1. Correct the eight contradicted claims to match the sources, or remove them. We can make these edits if you want us to.
+2. Send the missing sources and editions listed above so we can check the eight open claims.
+3. Once the changes are made, we recommend re-checking the revised claims before publication.
+
+Best regards,
+The editorial team

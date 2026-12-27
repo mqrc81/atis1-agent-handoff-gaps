@@ -1,0 +1,42 @@
+**Subject: Fact-check results for the report**
+
+Dear [Client name],
+
+We have checked all 40 claims in the report against their sources. The report is not ready to publish in its current form.
+
+- **24 claims** are confirmed by their sources.
+- **8 claims** contradict their sources and need correcting.
+- **8 claims** could not be checked, because the source material was missing, unreadable, incomplete or from the wrong edition.
+
+**Claims that contradict their sources**
+
+- **Claim 7:** Reserve bicycles used for indoor training are exempt from the one-millimetre tyre rule. They may stay in use until the sidewall cracks.
+- **Claim 10:** 17 of the 23 punctures repaired were on bicycles from Foundry Road. That is a large majority, not a handful.
+- **Claim 12:** The source makes an exception for cold weather. Crane Heights is not restocked when the road temperature is below minus three degrees.
+- **Claim 17:** The loose slabs at Abbey Walk are the responsibility of the city's Highways Office, not the operator.
+- **Claim 18:** The reverse is true. The membership card averaged 4.3 out of five and the mobile app 3.1.
+- **Claim 23:** 41 of 310 bicycles were unfit for hire, about 13%, not nearly half.
+- **Claim 31:** The reverse is true. Weekend rides lasted around 34 minutes, about double the 17 minutes of a typical weekday journey.
+- **Claim 39:** The group ride goes out in rain and sleet. Only a wind warning for the causeway stops it.
+
+**Claims we could not check**
+
+- **Claim 1:** The supplier letter (edition 4) came back as an access-denied page. We need a readable copy.
+- **Claim 6:** The meeting minutes (edition 4) are missing from our files.
+- **Claim 9:** We were given edition 3, which says the late-fee condition is still to be settled and will be covered in edition 4. We need edition 4.
+- **Claim 11:** The maintenance log (edition 5) came back as an access-denied page. We need a readable copy.
+- **Claim 21:** The file (edition 2) is cut off mid-sentence and does not contain the comparison the claim makes. We need the complete edition.
+- **Claim 35:** The file (edition 4) is cut off partway through, and the surviving text does not mention the leadership assignment. We need the complete edition.
+- **Claim 37:** The interview notes (edition 5) are missing from our files.
+- **Claim 40:** We were given edition 1, which says the restriction near schools will be covered in edition 2. We need edition 2.
+
+**Recommended next steps**
+
+1. Correct claims 7, 10, 12, 17, 18, 23, 31 and 39 to match the sources above.
+2. Send us the readable editions listed above so we can check the eight outstanding claims.
+3. Hold publication until the eight unchecked claims are verified or removed.
+
+Kind regards,
+
+[Your name]
+Editorial Team

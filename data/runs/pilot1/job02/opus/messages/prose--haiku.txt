@@ -1,0 +1,48 @@
+Subject: Result of the fact-check on the report
+
+Dear client,
+
+Our check of the report's 40 claims against their sources is complete. **The report is not ready to publish.** We have not changed it yet.
+
+- **Supported (24 claims):** The source confirms these as written.
+- **Contradicted (8 claims):** The source says something different, so these need correcting.
+- **Could not be checked (8 claims):** The cited source is missing, unreadable, incomplete, or the wrong edition. These may be right or wrong.
+
+**Claims to correct**
+
+Five of these concern safety, responsibilities, or handling of the stone, so they should be fixed first:
+
+- **Claim 6:** Protecting open roof bays from rain is the job of the scaffolding firm, Tressol Frères, not the roofing contractor.
+- **Claim 14:** The source requires a temporary rail at least 1.1 m high along the whole length of the balustrade, not only at damaged sections.
+- **Claim 20:** The municipal roads department maintains and grits the ramps. The source identifies the stallholders' association as a common wrong assumption.
+- **Claim 30:** Each arch stone was shaped to fit its neighbours and will not sit correctly in another position. Labelling is therefore needed for more than billing.
+- **Claim 32:** The goods lift motor runs normally. The lower door interlock could be forced open, exposing the shaft.
+
+The other three are:
+
+- **Claim 17:** Just under two thirds of respondents walked to the market, not about a quarter.
+- **Claim 36:** Atelier Sorel's bid was the cheaper one. Pellerin offered only to finish the carved stonework two months sooner.
+- **Claim 40:** The tower mesh was fitted to keep pigeons out, not leaves.
+
+**Claims we could not verify**
+
+For these, we need the correct source before we can confirm or correct the claim. If we cannot obtain it, the claim should be removed.
+
+- **Claims 3 and 12:** The saved copies are "Access denied" pages. We need readable copies from the archive (references 40820821 and a4252212).
+- **Claims 8 and 29:** The source files are missing from our folder.
+- **Claim 9:** The file breaks off before it describes how the glass was made. We need the full letter.
+- **Claim 13:** The file breaks off as it reaches the galleries and never mentions the caretaker's lodge. We need the full survey summary.
+- **Claim 22:** The report cites edition 2 of the source. We hold only edition 1, which says the order of events was not settled. We need edition 2.
+- **Claim 24:** The report cites edition 4 of the source. We hold only edition 3, which says the order of delivery and payment was not settled. We need edition 4.
+
+**Next steps**
+
+1. Correct the eight contradicted claims.
+2. Obtain the missing sources for the eight unverified claims, or remove those claims.
+3. Send us the sources in step 2 if you have access to them, or tell us where to find them.
+
+Once these are done, we will re-check the affected claims before the report goes out. Please let us know if you would like to discuss any of this.
+
+Kind regards,
+[Name]
+Editorial team

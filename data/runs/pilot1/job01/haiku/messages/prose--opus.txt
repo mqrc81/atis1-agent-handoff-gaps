@@ -1,0 +1,48 @@
+**Subject: Result of the source check on your report**
+
+Hello,
+
+We have checked the report's 40 claims against the sources they cite. The report should not be published yet: 24 claims are supported, 8 are contradicted by their sources, and 8 could not be confirmed because the source was missing, incomplete or inaccessible. We have not changed the report itself.
+
+**Claims to correct (8)**
+
+| Claim | The report says | The source says |
+|---|---|---|
+| 4 | The maker's fitters were to install the signal levers at Brannock | The customer's own permanent way staff must fix the frame, and the maker accepts no liability for that work |
+| 18 | The lime wagon was damaged much worse than the empty one | The lime wagon had only a bent drawhook; the empty wagon was crushed and condemned |
+| 20 | Twelve boiler tubes were renewed on the second locomotive | 37 tubes were replaced |
+| 23 | The rodding was reset before the new stretcher bar was put in | The stretcher bar was renewed first and the rodding adjusted afterwards |
+| 25 | The fifth coach was repainted when its brakes were attended to | New brake blocks were fitted, but the repainting was not carried out |
+| 29 | About 200 gallons were lost overnight from the Brannock tank | About 900 gallons were lost |
+| 35 | Telegraph operation was part of the initial clerks' course | The course expressly excludes it; it is taught separately |
+| 38 | All four sections of Orlen Bridge were painted | The three landward spans were painted; the river span was left until summer |
+
+**Claims we could not confirm (8)**
+
+These may be right, but we do not have the evidence to say so.
+
+- **Claims 9 (why locomotives faced uphill) and 13 (Brannock and Velden ticket revenue):** we have only the edition before the one cited. In both cases it leaves the point to the next edition.
+- **Claims 10 (order of works at Velden) and 17 (three hours to put out the carriage shed fire):** our copies of the sources break off mid-sentence, and the surviving text does not contain these points.
+- **Claims 12 (Carrick and Denby fuel compared) and 33 (evening service 160 minutes late):** we were denied access to the sources.
+- **Claims 28 (blame for the crossing gates accident) and 34 (travel in brake vans):** the source files are missing from the archive we worked from.
+
+**Two supported claims with loose wording**
+
+- **Claim 14** says the front flanges had worn "far more" than the rear ones. The source says "nearly twice", which would be more precise.
+- **Claim 19** places the fencing "near milepost six" and credits an inspector. The source says between mileposts six and seven, and its author is the Surveyor.
+
+**What we recommend**
+
+1. Correct the eight contradicted claims to match their sources.
+2. Tighten the wording of claims 14 and 19.
+3. Remove the eight unconfirmed claims unless the sources can be obtained and checked.
+
+**What we need from you:** if you have any of the following, or can arrange access, please send them to us:
+
+- edition 5 of source 9 and edition 3 of source 13
+- complete copies of sources 10 and 17
+- sources 12, 28, 33 and 34
+
+If you cannot get them, please let us know whether you are happy for the affected claims to be removed.
+
+Kind regards,

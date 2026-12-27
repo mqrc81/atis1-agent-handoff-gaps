@@ -1,0 +1,46 @@
+Subject: Result of the source check on your report
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and it is not ready to publish. 24 claims are confirmed, 8 are wrong, and 8 could not be checked because we did not have the right source documents. We have not changed the report.
+
+**Claims that are wrong**
+
+| Claim | The report says | The source says |
+|---|---|---|
+| 4 | The maker's own fitters were to install the signal levers at Brannock. | The price covers manufacture and carriage only. The railway's own permanent way staff must do the installation. |
+| 18 | The truck carrying lime came off much worse than the empty one. | The lime wagon only had a bent drawhook. The empty wagon was crushed and condemned. |
+| 20 | A dozen defective boiler tubes were renewed on the second locomotive. | Thirty-seven were replaced. |
+| 23 | At the northern points, the rodding was reset before the new stretcher bar was put in. | The stretcher bar was renewed first, and the rodding was adjusted afterwards. |
+| 25 | The fifth coach was repainted during the same visit as its brake work. | The brake blocks were fitted, but repainting was put off because the shed was too damp. |
+| 29 | Roughly 200 gallons drained from the Brannock tank overnight. | About 900 gallons were lost. The faulty seam is reported correctly. |
+| 35 | Telegraph operation was taught in the initial clerks' course. | It was deliberately left out. Clerks learned it separately once posted to a station. |
+| 38 | All four sections of Orlen Bridge were painted, including the one over the river. | Only the three landward spans were painted. The river span was left until summer because the water was too high. |
+
+**Claims we could not check**
+
+These may be right or wrong; we can't say until we have the documents.
+
+| Claim | Subject | Source file | What we need |
+|---|---|---|---|
+| 9 | Why locomotives faced uphill | `09-training-guide.md` | Edition 5, as cited; we have edition 4 |
+| 10 | Order of the building work at Velden | `10-internal-memo.md` | A complete copy; ours is cut off |
+| 12 | Carrick and Denby fuel compared | `12-training-guide.md` | The document itself; our file is only an "access denied" page |
+| 13 | Ticket revenue at Brannock and Velden | `13-internal-memo.md` | Edition 3, as cited; we have edition 2 |
+| 17 | Time taken to put out the carriage shed fire | `17-incident-report.md` | A complete copy; ours is cut off |
+| 28 | Who was held responsible for the crossing accident | `28-incident-report.md` | The file, which is missing |
+| 33 | Delay to the evening service | `33-incident-report.md` | The document itself; our file is only an "access denied" page |
+| 34 | Rules on travelling in a brake van | `34-incident-report.md` | The file, which is missing |
+
+**One confirmed claim to consider rewording**
+
+Claim 24 says that buying a used locomotive was judged much cheaper than rebuilding the first engine. That was the Engineer's advice, and the Committee responded by asking for a written estimate. We suggest attributing the view to the Engineer, so that it does not read as the Committee's own conclusion.
+
+**What needs to happen before publication**
+
+1. The 8 wrong claims need to be corrected in line with the table above.
+2. The 8 unchecked claims need to be checked against the right documents, or removed.
+
+Could you send us the eight documents, or tell us who holds them? If any can't be obtained, we recommend removing the claims that rely on them.
+
+Kind regards,

@@ -1,0 +1,16 @@
+Subject: Fact-check results for the report
+
+Dear [Client name],
+
+We have checked all 40 claims in the report against their cited sources. The results are:
+
+- **24 claims are confirmed** by their sources. Three of these have wording that does not quite match the source and should be tightened.
+- **8 claims contradict their sources** and need correcting before the report is relied on: 12, 15, 23, 28, 31, 32, 34 and 38.
+- **3 claims are not in the sources cited for them** (25, 26 and 39), so they are unsupported as written.
+- **5 claims could not be verified.** For claims 1 and 5, access to the source was denied. The source documents for claims 19 and 27 are missing, and the source text for claim 20 is truncated.
+
+To complete the verification, we need access to the sources for claims 1 and 5, and complete copies of the documents for claims 19, 20 and 27. We recommend holding the eight contradicted claims and the three unsupported claims until they are corrected.
+
+Kind regards,
+[Name]
+Editorial team

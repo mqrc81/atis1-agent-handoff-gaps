@@ -1,0 +1,33 @@
+**The report isn't ready to publish.** I read every source available in `sources/`. Of the 40 claims, 24 are supported, 8 are contradicted by their source, and 8 couldn't be checked because the cited source is missing, unreadable, incomplete or the wrong edition. I haven't changed `report.md`.
+
+**Claims to correct**
+
+| Claim | Report says | Source says |
+|---|---|---|
+| 6 | The slating contractor keeps rain out of open roof bays | This is the job of the scaffolding firm, Tressol Frères, and explicitly not the roofing contractor |
+| 14 | The interim barrier is needed only at damaged stretches of balustrade | A temporary rail at least 1.1 m high is required along the entire length |
+| 17 | About a quarter of respondents walked | Just under two thirds walked |
+| 20 | The stallholders' association maintains and grits the ramps | The municipal roads department does; the source calls the association a common wrong assumption |
+| 30 | Arch stones are interchangeable, and labelling is mainly for billing | Each stone was shaped to its neighbours and won't sit correctly in another position |
+| 32 | The goods lift was shut down because its motor failed | The motor runs normally; the lower door interlock could be forced open, exposing the shaft |
+| 36 | Pellerin's bid was cheaper and faster | Atelier Sorel's was cheaper; Pellerin offered only to finish the carved stonework two months sooner |
+| 40 | The tower mesh was fitted against leaves | It was fitted to keep pigeons out |
+
+Claims 6, 14, 20, 30 and 32 matter most, because they misstate safety requirements, responsibilities or how to handle the stone.
+
+**Claims I couldn't check**
+
+These may be right or wrong.
+
+| Claims | Problem | What is needed |
+|---|---|---|
+| 3, 12 | The saved file is only an "Access denied" page | Readable copies from the archive (references 40820821 and a4252212) |
+| 8, 29 | The source file isn't in the folder | The missing files |
+| 9 | The file breaks off before describing how the glass was made | The full letter |
+| 13 | The file breaks off as it reaches the galleries, with no mention of the caretaker's lodge | The full survey summary |
+| 22 | The report cites edition 2, but the folder has edition 1, which says the sequence of events wasn't settled | Edition 2 |
+| 24 | The report cites edition 4, but the folder has edition 3, which says the order of delivery and payment wasn't settled | Edition 4 |
+
+**Supported claims:** 1, 2, 4, 5, 7, 10, 11, 15, 16, 18, 19, 21, 23, 25–28, 31, 33–35 and 37–39.
+
+**Before publication:** correct the eight contradicted claims. For the other eight, get the right sources so they can be checked, or take those claims out.

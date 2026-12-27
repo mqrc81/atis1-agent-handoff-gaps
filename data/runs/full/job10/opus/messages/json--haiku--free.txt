@@ -1,0 +1,37 @@
+Subject: Results of the source check on the report
+
+Dear [Client name],
+
+We have finished checking all 40 claims in the report against their sources. 24 are confirmed, 8 are wrong, and 8 could not be checked.
+
+**Wrong (8): these should be corrected before publication**
+
+- **Claim 3:** Pellworth shipped the vials on 2 May, nine days before the signed order arrived. Only the invoice waited for the order.
+- **Claim 5:** Calibration of the drying room's humidity gauges is assigned to Nadia Fenwright of the germination laboratory. Lusk Instruments supplies the reference salts but does no calibration on site.
+- **Claim 9:** Vault anteroom tours were suspended because each group raised humidity near the packing bench. Guide staffing was judged adequate and was not a factor.
+- **Claim 11:** The main compressor was out of action from 8 to 19 August, more than eleven days, not two or three.
+- **Claim 14:** Monthly checks of the annexe extinguishers are the duty porter's job, currently Wendel Crabbe. The head curator only countersigns the logbook once a year.
+- **Claim 20:** 12 of the 48 dishes were discarded, a quarter rather than half.
+- **Claim 25:** Perpetua Lind now manages the weekend rota, having taken over from Jasper Quill. Mr. Quill still inducts new volunteers but no longer handles scheduling.
+- **Claim 31:** Marrack advises steel because timber takes up and gives off moisture, which would unsettle humidity control. The letter says the cost is similar for either material.
+
+**Could not be checked (8): not verified**
+
+- **Claim 1:** Source 01 is an access-denied page (reference 8c8818e2). We need a readable copy of edition 4.
+- **Claim 13:** The cited edition 2 was not supplied. The copy we have is edition 1, which says the funding and purchase sequence will be covered in edition 2.
+- **Claim 16:** The cited edition 5 was not supplied. The copy we have is edition 4, which says the gentian timing will be covered in edition 5.
+- **Claim 27:** The source file (27-maintenance-log.md) is missing. We need edition 4.
+- **Claim 28:** Source 28 is an access-denied page (reference b97d95c6). We need edition 5.
+- **Claim 30:** The letter is cut off mid-sentence, and the surviving text does not mention a change of glue. We need the complete edition 3.
+- **Claim 34:** The letter breaks off before the comparison of balances. We need the complete edition 3.
+- **Claim 37:** The source file (37-minutes-of-a-meeting.md) is missing. We need edition 4.
+
+Claims 1, 13, 16, 27, 28, 30, 34 and 37 should not be published as verified until we have these sources.
+
+**Confirmed (24):** Claim 40 is supported by its source, but the source's dates look inconsistent: the minutes are dated December 2029 and postpone the survey until 2028. Please check this before publication.
+
+We have not changed the report yet. Once you confirm, we will make the corrections for the eight wrong claims and request the missing sources for the eight unchecked ones.
+
+Best regards,
+[Your name]
+Editorial team

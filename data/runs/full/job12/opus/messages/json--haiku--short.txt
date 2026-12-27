@@ -1,0 +1,1 @@
+Our check of the report's 40 claims is complete: 24 confirmed, 8 incorrect (5, 8, 14, 18, 19, 24, 25, 26) and 8 unverified because sources were missing or incomplete (1, 10, 11, 28, 29, 32, 34, 40). Please hold publication until these are corrected or verified.

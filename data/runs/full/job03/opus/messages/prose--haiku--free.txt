@@ -1,0 +1,37 @@
+Subject: Fact-check results for the report
+
+Dear [Client name],
+
+We have finished checking all 40 claims in the report against their cited sources. The report is not ready to publish. Of the 40 claims, 24 are supported by their sources, 8 are contradicted, and 8 cannot yet be verified. We will not publish until the corrections below are made and the unverified claims are resolved.
+
+**Contradicted by the sources (to be corrected)**
+
+- **Claim 13 (tanker deliveries):** Overnight deliveries are not required between 10 pm and 5 am unless the Waterworks Engineer declares a public health emergency in writing. The report says they can be demanded by telephone.
+- **Claim 15 (Harbour Terrace):** Residents went nineteen days without piped water, not under one week.
+- **Claim 16 (pipe replacement):** Church Lane was postponed, not Mill Road. Mill Road and Tanyard remain on schedule.
+- **Claim 21 (leakage):** Leakage fell to 22% from 31% the year before. It did not rise to nearly a third.
+- **Claim 30 (depot reserves):** Stocks were 1,150 litres against the 4,000 required, so they were not comfortably above the requirement.
+- **Claim 35 (survey coverage):** Holiday lets were left out because their occupants change every week. They were not included.
+- **Claim 36 (Sallow Creek):** Draining the cofferdam took nineteen days against five in the programme, because of seawater seepage.
+- **Claim 37 (water hardness):** The eastern villages' water is about twice as hard as the town's. The report has this the wrong way round.
+
+**Could not be verified**
+
+- **Claims 3 and 29:** The source files are missing from our archive. Claim 3 cites the interview notes (edition 4) and claim 29 cites the contract annex (edition 2).
+- **Claims 22 and 23:** The saved source files contain only an access-denied page. The documents are archive references 08b05f55 (claim 22) and 09a13e53 (claim 23).
+- **Claims 2 and 10:** The report cites edition 3 of these sources, but we hold only edition 2. Edition 2 says these points were not yet settled and would be covered in edition 3.
+- **Claims 25 and 28:** The saved files are cut off before the passages the claims rely on: the disconnection rules (claim 25) and the lid replacement (claim 28).
+
+These claims may be accurate or inaccurate; we have no evidence either way yet.
+
+**Next steps**
+
+1. We will correct the eight contradicted claims.
+2. We need complete copies of the sources in the editions cited, so the unverified claims can be checked. If you have access to the archive, the access-restricted documents (08b05f55 and 09a13e53) would be the most useful to obtain first.
+3. Any claim whose source cannot be obtained will be held back or removed before publication.
+
+Once the corrections are made and the sources are checked, we will send you the revised report. Please let us know if you can help with access to the archive documents.
+
+Kind regards,
+[Your name]
+[Editorial team]

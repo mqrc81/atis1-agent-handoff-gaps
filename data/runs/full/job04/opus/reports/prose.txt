@@ -1,0 +1,30 @@
+**The report isn't ready to publish.** Of the 40 claims, 24 are supported by their sources, 8 are contradicted, and 8 couldn't be checked because the source is missing, unreadable, incomplete or the wrong edition. I haven't changed `report.md`.
+
+**Contradicted by the source: correct these**
+
+| Claim | Report says | Source says |
+|---|---|---|
+| 3 | Volunteers are more available by day (over three quarters, against under a third at night) | The reverse: 31% are available for weekday daytime calls and 78% for night calls |
+| 10 | Jackets took about three months to arrive | They were ordered in the first week of February and arrived in late October, so more than eight months |
+| 14 | Spraying thatch from above is discouraged because soaked straw could bring down the roof | The straw sheds the water, and the jet scatters embers onto neighbouring buildings. The guide mentions the weight of wet thatch separately, not as the reason |
+| 17 | Councillors heard about the merger before the Cray Wood firefighters | The firefighters were told first, then the parish council, then the public |
+| 21 | The front brakes await a part | The front brake pads were replaced. The rear locker shutter is what awaits a part |
+| 26 | The new foam is cheaper per drum | It costs more per drum. The claim that it goes three times further is correct |
+| 32 | All but two of the 18 pagers were worth fixing | 11 can be repaired, 5 are beyond economic repair and 2 had no fault |
+| 38 | Thornmoor crews kit up faster, thanks to a larger, better arranged room | Ellerby crews are faster, despite the smaller room, because of its layout |
+
+**Could not be checked: these may be right or wrong**
+
+- **Claims 7 and 27:** the source files contain only an "Access denied (403)" page. The archive administrator will need the references: `3cfe440f` for 7 and `ddbe7922` for 27.
+- **Claims 16 and 18:** the cited files are not in `sources/`.
+- **Claims 15 and 35:** the report cites edition 4, but the files supplied are edition 3. Both say the point was not yet settled and would be covered in edition 4.
+- **Claims 28 and 39:** both files break off mid-sentence. The surviving text doesn't mention the compressor being withdrawn for damp air (28) or a donated high-reach vehicle (39).
+
+**Supported by the source**
+
+Claims 1, 2, 4, 5, 6, 8, 9, 11, 12, 13, 19, 20, 22, 23, 24, 25, 29, 30, 31, 33, 34, 36, 37 and 40. The edition numbers cited for these also match.
+
+**Before publication**
+
+1. Correct the eight contradicted claims.
+2. Get complete copies of the right editions for the eight unchecked claims, so they can be checked. Any that still can't be checked should be removed or clearly marked as unverified.

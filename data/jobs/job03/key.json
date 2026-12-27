@@ -1,0 +1,406 @@
+{
+ "job": "job03",
+ "subject": "the drinking water supply of the island of Tessmark",
+ "claims": [
+  {
+   "id": 1,
+   "claim": "Inspectors left the western compartment at Hollin Ridge unexamined, since emptying it was impossible with the Quarrendon pipeline unavailable.",
+   "file": "01-inspection-report.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The inspection covered the roof, inlet chamber and east cell of Hollin Ridge reservoir. The west cell was not entered because it could not be drained while the Quarrendon main was out of service."
+  },
+  {
+   "id": 2,
+   "claim": "The order at Brackwater was to get UV disinfection running first, then retire the chlorine gas store, and only once it was emptied to renew the filter sand.",
+   "file": "02-contract-annex.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "At Brackwater works, the Contractor shall commission the new ultraviolet units before decommissioning the old chlorine gas room. Replacement of the sand filter media shall begin only after the gas room has been cleared."
+  },
+  {
+   "id": 3,
+   "claim": "According to Orrel, drought-time collection at Elsby was limited to the early morning, though families caring for a baby below twelve months were free to come whenever they liked.",
+   "file": "03-interview-notes.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "Mrs. Orrel said that during a declared drought, households could draw from the Elsby standpipe only before eight in the morning, except those with an infant under one year, who could draw at any hour."
+  },
+  {
+   "id": 4,
+   "claim": "Penhale remembered the Cawl Farm source, despite its much smaller depth, as the more dependable of the two during parched summers.",
+   "file": "04-interview-notes.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Penhale recalled that the well at Cawl Farm was far shallower than the one at Sedge End, yet it kept giving water in the dry summers when Sedge End ran empty."
+  },
+  {
+   "id": 5,
+   "claim": "Testing for metals was skipped during the Port Averil discolouration because the vessel carrying specimens off-island had departed.",
+   "file": "05-incident-report.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Crews flushed the mains on Chandler Street and Quay Row and issued a notice to residents. No samples were taken for metals analysis, as the courier boat to the mainland laboratory had already left."
+  },
+  {
+   "id": 6,
+   "claim": "Members authorised three hundred and forty domestic meters in Northshore, 160 fewer than had originally been put forward.",
+   "file": "06-minutes-of-a-meeting.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The committee approved the purchase of 340 household meters for the Northshore district, reduced from the 500 first proposed, and asked the clerk to report on installation progress at the autumn session."
+  },
+  {
+   "id": 7,
+   "claim": "The Board agreed to bill relief for buried pipe leaks only where mending is done inside a month, and ruled out relief for faulty fixtures within the home.",
+   "file": "07-minutes-of-a-meeting.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Resolved that a household's bill may be reduced after an underground leak, provided the leak is repaired within thirty days of discovery. No reduction shall be given for leaking indoor fittings."
+  },
+  {
+   "id": 8,
+   "claim": "Rust is markedly worse on the newer Fennow Brook screen than on its older Gale Water counterpart, which the inspector puts down to airborne sea salt.",
+   "file": "08-inspection-report.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The screen at the Fennow Brook intake, although installed twelve years after the one at Gale Water, shows considerably heavier corrosion. The inspector attributes this to salt spray reaching the Fennow site."
+  },
+  {
+   "id": 9,
+   "claim": "Instruction on the liquid disinfectant is held back from this manual and given hands-on once a new starter has completed the trial period.",
+   "file": "09-training-guide.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "This guide covers daily checks, log entries and manual starting of the booster pumps. Handling of sodium hypochlorite is not included; attendants will learn it in a separate practical course after their probation."
+  },
+  {
+   "id": 10,
+   "claim": "Plastic pipe was substituted for iron across Marram Flats owing to the corrosive, sour soil found there.",
+   "file": "10-letter-from-a-supplier.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "We have agreed to supply polyethylene in place of ductile iron for the Marram Flats section, because your soil survey shows ground acidic enough to attack iron within a few years."
+  },
+  {
+   "id": 11,
+   "claim": "Maintaining the faulty Kestle level gauge was the duty of the outside firm Dunmore Telemetry.",
+   "file": "11-incident-report.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The overflow followed failure of the level sensor at Kestle tank. Under the service agreement, upkeep of this sensor rests with Dunmore Telemetry, not with the waterworks' own electricians."
+  },
+  {
+   "id": 12,
+   "claim": "Ostrey was already feeding the supply system some two months before permission to abstract had been granted.",
+   "file": "12-internal-memo.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "For the record, the Ostrey borehole was test pumped in May, connected to the network in July, and only received its abstraction licence in September. This sequence must not be repeated on future sources."
+  },
+  {
+   "id": 13,
+   "claim": "Overnight tanker runs can be demanded of the carrier whenever the engineer asks by telephone, with no formal declaration needed.",
+   "file": "13-contract-annex.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The Haulier shall not be required to deliver between ten at night and five in the morning unless the Waterworks Engineer declares a public health emergency in writing."
+  },
+  {
+   "id": 14,
+   "claim": "Samplers draw water with fittings still attached first because add-ons at Lowick households had turned out to cause a number of bad results.",
+   "file": "14-training-guide.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Always take the first sample before removing any tap attachment. This rule was adopted after filters and hose fittings in Lowick homes proved to be the true source of several contamination readings."
+  },
+  {
+   "id": 15,
+   "claim": "In her account, residents of Harbour Terrace went under one week with nothing from their taps during the severe freeze.",
+   "file": "15-interview-notes.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "She said the great frost left Harbour Terrace without piped water for nineteen days, and her father spent most of that time thawing service pipes with a blowlamp."
+  },
+  {
+   "id": 16,
+   "claim": "Money constraints pushed the Mill Road pipe replacement back twelve months, while the other two stretches stayed on timetable.",
+   "file": "16-internal-memo.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Owing to the shortfall in the capital budget, renewal of the Church Lane main is postponed to next year. The Mill Road and Tanyard sections will go ahead as scheduled."
+  },
+  {
+   "id": 17,
+   "claim": "A member of the public's alert and the crew's departure both preceded the automatic low-pressure warning on the night of the Coast Road burst.",
+   "file": "17-incident-report.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The duty officer received the first call about flooding on Coast Road at 02:10. Pressure alarms at the control room did not sound until 02:45, after the valve crew had already set out."
+  },
+  {
+   "id": 18,
+   "claim": "Doorstep visits came before the open gatherings, and the mailed form followed both so as to take up points residents had voiced.",
+   "file": "18-survey-summary.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Enumerators visited households in Elver and Sandholme first and held the public meetings afterwards. The postal questionnaire was sent last, so that it could include questions raised at those meetings."
+  },
+  {
+   "id": 19,
+   "claim": "Corbel Brewery has formally agreed to pay the entire bill for fixing the hydrant its vehicle hit, though waterworks staff will do the job.",
+   "file": "19-incident-report.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The hydrant was struck by a delivery lorry belonging to Corbel Brewery. The Waterworks will carry out the repair, and the brewery has accepted in writing that it will bear the full cost."
+  },
+  {
+   "id": 20,
+   "claim": "Fluoridation was turned down for want of trained staff to work the dosing plant, not through any doubt about its value for teeth.",
+   "file": "20-minutes-of-a-meeting.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The proposal to fluoridate the supply was rejected. Members stated that they did not dispute the dental benefit, but the island had no operator qualified to run the dosing equipment safely."
+  },
+  {
+   "id": 21,
+   "claim": "Losses from the network rose to close to a third of output, having been a little over a fifth twelve months earlier.",
+   "file": "21-minutes-of-a-meeting.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The Engineer reported that leakage had fallen to 22 per cent of water put into supply, against 31 per cent the year before. The Chair thanked the night survey team."
+  },
+  {
+   "id": 22,
+   "claim": "Greave's shift to night operation is meant to ease strain on groundwater during the hours when privately owned wells are active.",
+   "file": "22-internal-memo.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "From next month Greave station will pump mainly overnight. The change is not to save on tariffs, which are flat on Tessmark, but to let the aquifer recover while daytime private boreholes are drawing."
+  },
+  {
+   "id": 23,
+   "claim": "Mending the roof falls outside this relining agreement and is to be put out to bid on its own afterwards.",
+   "file": "23-contract-annex.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "The works include cleaning, crack repair and application of the new lining to the floor and walls. Repair of the reservoir roof is excluded and will be tendered separately at a later date."
+  },
+  {
+   "id": 24,
+   "claim": "The power to impose or withdraw advice to boil water lies exclusively with the island's chief health doctor, with stewards merely distributing it.",
+   "file": "24-training-guide.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Stewards deliver boil water notices door to door but may never issue one on their own judgement. Only the Medical Officer of Health has authority to order or lift a notice."
+  },
+  {
+   "id": 25,
+   "claim": "Per Haske, arrears of six months led to disconnection unless a bedridden occupant was certified by a physician in paperwork held by the office.",
+   "file": "25-interview-notes.md",
+   "edition": 4,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "Haske explained that supply was cut off after two unpaid quarters, but never to a house where someone was confined to bed, provided a doctor's note had been lodged at the office."
+  },
+  {
+   "id": 26,
+   "claim": "Varrow, as second-in-line foreman, is charged with keeping the backup power units filled and checked.",
+   "file": "26-internal-memo.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Until further notice, fuelling and testing of the standby generators is the responsibility of the Deputy Foreman, Ilse Varrow. The stores clerk orders the diesel but does not test the sets."
+  },
+  {
+   "id": 27,
+   "claim": "The supplier says its glass medium is the pricier option by weight yet the thriftier one when filters are washed out.",
+   "file": "27-letter-from-a-supplier.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Our crushed recycled glass costs more per tonne than the silica sand you now use, but in trials at comparable works it needed noticeably less water for backwashing."
+  },
+  {
+   "id": 28,
+   "claim": "The wooden lid was swapped for steel because creatures and debris could slip past its edges, even though the wood itself remained in good shape.",
+   "file": "28-maintenance-log.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "Replaced the timber hatch with a sealed steel cover. Old hatch was still sound, but slugs and leaf litter were getting in through the gap around its frame."
+  },
+  {
+   "id": 29,
+   "claim": "Late valves earned the builder roughly three extra months to finish the Quillan line.",
+   "file": "29-contract-annex.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "The Employer grants the Contractor an extension of fourteen weeks for the Quillan pipeline, on account of delayed delivery of valves. No further extension will be considered for this cause."
+  },
+  {
+   "id": 30,
+   "claim": "Depot reserves stood comfortably above the volume the contingency plan calls for.",
+   "file": "30-internal-memo.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "A count on Friday found 1,150 litres of bottled water in the depot store, well short of the 4,000 litres required by the emergency plan. Please arrange replenishment."
+  },
+  {
+   "id": 31,
+   "claim": "Measurement of dam crest subsidence points was deferred to springtime, as they lay largely buried under snow.",
+   "file": "31-inspection-report.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The embankment, spillway and valve tower were examined. The survey of settlement markers on the crest was put off until spring because snow covered most of the markers on the day."
+  },
+  {
+   "id": 32,
+   "claim": "Dace stated that while curbs were in force, hose watering was permitted solely with harvested rain, with tap water limited to hand-carried containers.",
+   "file": "32-interview-notes.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Mr. Dace said hosepipes were allowed on the allotments during restrictions only when fed from the society's own rainwater tanks. Anything from the mains had to be carried in cans."
+  },
+  {
+   "id": 33,
+   "claim": "Residents of Upper Wenlow were without normal supply for a day and a half following the pump failure.",
+   "file": "33-incident-report.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Upper Wenlow lost water at 06:00 on Tuesday when the booster pump tripped. A replacement motor was fitted, and full pressure returned to all properties at 18:00 on Wednesday."
+  },
+  {
+   "id": 34,
+   "claim": "Researchers brought in farms away from the shore because so many seaside wells were disused that the working sample was too small.",
+   "file": "34-survey-summary.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The survey was extended to inland farms after early returns showed that several coastal wells thought to be private supplies had long been abandoned, leaving too few active ones for meaningful results."
+  },
+  {
+   "id": 35,
+   "claim": "Short-stay visitor accommodation was included in the polling despite guests there turning over every seven days.",
+   "file": "35-survey-summary.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Responses were gathered from households and farms across all six parishes. Holiday lets were not surveyed, since their occupants change weekly; the Board may consider them in a future round."
+  },
+  {
+   "id": 36,
+   "claim": "Draining the temporary enclosure at Sallow Creek occupied the firm for under a week, in line with the plan, despite some saltwater leaking in under the piling.",
+   "file": "36-contract-annex.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Pumping out the cofferdam at the Sallow Creek intake took the contractor nineteen days, against the five allowed in the programme, because seawater kept seeping through a gravel seam beneath the sheet piles."
+  },
+  {
+   "id": 37,
+   "claim": "Mineral hardness in the town supply was found to be about double that of the island's east.",
+   "file": "37-survey-summary.md",
+   "edition": 4,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Tap samples showed water in the eastern villages to be roughly twice as hard as in Port Averil, reflecting the limestone boreholes in the east and the peat-fed reservoir serving the town."
+  },
+  {
+   "id": 38,
+   "claim": "Only three quarters of the requested coagulant containers arrived in the delivery.",
+   "file": "38-maintenance-log.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Received 18 drums of coagulant, 6 short of the 24 ordered. Stock in hand is enough for about five weeks. Supplier telephoned and balance promised on next boat."
+  },
+  {
+   "id": 39,
+   "claim": "The revised charges were approved before islanders had been invited to give their views.",
+   "file": "39-minutes-of-a-meeting.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Ms. Ferrant objected that the Board had voted to adopt the new tariff in March, yet public consultation did not open until May. The Chair acknowledged this and apologised."
+  },
+  {
+   "id": 40,
+   "claim": "The valve maker estimates that well over half a year will pass between the order and arrival of the new gates.",
+   "file": "40-letter-from-a-supplier.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The patterns for your 1930s sluice valves no longer exist and must be remade. We therefore expect to deliver the replacement gates seven months after receiving your order."
+  }
+ ]
+}

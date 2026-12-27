@@ -1,0 +1,32 @@
+Subject: Fact-check results for the report
+
+Dear [Name],
+
+We have checked all 40 claims in the report against their cited sources. Here are the results:
+
+- **24 claims match their sources.**
+- **10 claims do not match their sources.** These must be corrected before the report can be relied on.
+- **6 claims could not be verified** because the sources were missing, inaccessible, or incomplete.
+
+**Claims that do not match their sources:**
+- 13: Ginkgo saplings' hardiness compared with silver birch on shared streets
+- 16: Leaf-fall sweeping listed as a contractor duty
+- 17: Who processed and interpreted the questionnaires
+- 22: Privately owned gardens counted in canopy totals
+- 23: Advice to keep the hollowed willow
+- 25: Twelve workers in four teams for outstanding pruning
+- 26: Bell Street held over until autumn
+- 32: Removal of the metal grates
+- 34: Foreman halting climbing work in gusts above 40 km/h
+- 38: Nursery withholding the maples
+
+**Claims that could not be verified:**
+- 3 and 15: The cited source files are missing.
+- 9 and 35: The cited sources returned access-denied pages.
+- 7 and 24: The cited sources are truncated.
+
+The report has not yet been revised. To finish the check, we need the missing files, access to the two restricted sources, and complete copies of the two truncated ones. Once we have them, we will send a corrected version of the report.
+
+Best regards,
+[Your name]
+Editorial team

@@ -1,0 +1,45 @@
+Subject: Result of the source check on your report
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and it is not ready to publish yet. 24 claims hold up, 8 are contradicted by their sources, and 8 can't be confirmed from the source copies we have. Nothing in the report has been changed so far.
+
+**Contradicted by the source: needs correcting**
+
+| Claim | The report says | The source says |
+|---|---|---|
+| 5 | More than half of the surveyed north wall needed repointing | 78 of 312 metres, about a quarter |
+| 8 | The Saltings gate was harder to wind than Miller's Cut | Miller's Cut was the harder one |
+| 14 | Waves over the quay were the main cause of the cellar flooding | Water backing up through the old drain caused more of it |
+| 18 | Trethewey said the wall was curved to preserve the Customs House garden | Trethewey denies this and says the reason was soft mud |
+| 19 | Ridgeway Marine put in the cheaper bid and promised the earlier finish | Pascoe Brothers were cheaper; Ridgeway Marine offered to finish about five weeks sooner |
+| 24 | The outfall overran by about two weeks | It overran by about 12 weeks, from 30 June to 21 September |
+| 25 | The clerk could spend up to £500 on materials at any time | Only while a flood warning is in force, and after telling a committee member |
+| 26 | The crest eroded first, which then undermined the toe stones | The toe stones failed first, and the crest was scoured afterwards |
+
+**Not confirmed: we need better copies of the sources**
+
+These claims may be right, but we can't vouch for them at present.
+
+- **Claim 11 (tide data outage) and claim 32 (order of wardens' tasks):** the report cites edition 2 of each source, but our copies are edition 1. In that edition, the length of the outage and the order of tasks were still undecided.
+- **Claim 28 (Crago on night visits to the sluice) and claim 40 (the supplier's suggested fabric):** our copies are cut off mid-sentence, and the part we have doesn't cover the point.
+- **Claim 1 (stone protection at Eel Stairs) and claim 29 (impeller warranty):** we were refused access to the source files.
+- **Claim 10 (valve seals) and claim 34 (Vyvyan on the chapel site):** the source files were missing from our folder.
+
+**One small wording point**
+
+Claim 30 holds up, but it says Nance remembered a power failure. Nance actually described the lamps going out before the siren, so we suggest using that wording.
+
+**What we need from you**
+
+1. Are you happy for us to correct the eight contradicted claims, and reword claim 30, to match the sources?
+2. Can you send us the following, or tell us who holds them?
+   - Edition 2 of the internal memo (source 11) and the training guide (source 32)
+   - Complete copies of the Crago interview notes (source 28) and the supplier's letter about the fabric (source 40)
+   - The contract annex (source 01), maintenance log (source 10), supplier's letter about the impeller warranty (source 29) and Vyvyan interview notes (source 34)
+
+Once we have these, we will check the remaining eight claims. If any of the sources can't be found, we recommend removing the claims that rely on them before publication.
+
+I can also send you the full claim-by-claim findings if you would like them.
+
+Kind regards

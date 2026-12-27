@@ -1,0 +1,31 @@
+Dear [client contact],
+
+We have finished checking the 40 claims in the report against their cited sources. Of these, 24 are confirmed, 8 are contradicted by their sources, and 8 could not be verified. The report has not yet been amended, so it should not be relied on until the points below are resolved.
+
+**Contradicted by the sources (need correction):**
+
+- **Claim 5:** 78 m of the 312 m north wall (about a quarter) needed repointing, not more than half.
+- **Claim 8:** Miller's Cut needs far more effort to wind than Saltings. The report reverses this.
+- **Claim 14:** Water backing up through the old surface drain caused far more cellar flooding than waves overtopping the quay. The report reverses this.
+- **Claim 18:** Trethewey denies that the curve was for the Customs House garden. He says it was needed because trial pits found soft black mud along the straight line.
+- **Claim 19:** Pascoe Brothers submitted the lower tender. Ridgeway Marine offered to finish about five weeks sooner, not the cheaper bid.
+- **Claim 24:** The outfall was due 30 June and was completed 21 September, about 12 weeks late, not about two.
+- **Claim 25:** The clerk may spend up to £500 without a vote only while a flood warning is in force and a committee member has been told beforehand. It is not "at any time."
+- **Claim 26:** The toe stones were dislodged first, the turf then slumped, and only afterwards did overtopping scour the crest. The report reverses this sequence.
+
+**Could not be verified (need source access or correction):**
+
+- **Claims 1 and 29:** The cited source files returned "access denied" (403), so their content and editions could not be checked.
+- **Claims 10 and 34:** The cited files are not in the source set.
+- **Claims 28 and 40:** The cited files are truncated before the claimed content appears.
+- **Claims 11 and 32:** The cited sources do not contain the claimed content. They say only that the matter "had not been settled." They also cite edition 2, but the files we hold are edition 1.
+
+**Confirmed with a caveat:**
+
+- **Claim 30:** The witness says the lamps went out before the siren and that he later saw water over the quay. He does not say "power failure," so that wording is an inference and should be presented as such.
+
+Once the eight contradicted claims are corrected and we have access to the sources for the unverified ones, we can re-check them. Please tell us whether you would like us to proceed with the corrections.
+
+Kind regards,
+[Name]
+[Editorial team]

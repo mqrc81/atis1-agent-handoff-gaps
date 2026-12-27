@@ -1,0 +1,27 @@
+**The report isn't ready to publish.** Of the 40 claims, 24 are supported by their sources, 8 are contradicted, and 8 couldn't be checked because the source is missing, unreadable, cut off or the wrong edition. I haven't changed `report.md`.
+
+**Contradicted: correct before publishing**
+
+| Claim | Report says | Source says |
+|---|---|---|
+| 2 | The Heron's rudder was rebuilt in about a week | It took nearly seven weeks; the shipwright was correcting the "one week" belief |
+| 4 | The Kittiwake was more corroded than the Grebe | The Grebe was markedly worse, despite being nine years younger |
+| 13 | One person was pulled from the lake | Three were recovered, one of whom had a broken wrist |
+| 20 | The new coating is cheaper per tin | It costs more per tin, but lasted about twice as long in trials |
+| 26 | The Fallow Point stop was dropped for low use | Passenger numbers were healthy; silting had made it too shallow for the larger boats |
+| 28 | The watchman was kept because of thefts | Theft is rare; the insurers require someone on site while boilers are banked |
+| 36 | Pressure was cut because the boiler tubes were thin | The tubes are satisfactory; the safety valve is obsolete and no tested spring can be had |
+| 38 | Sailing-time questions were cut from the survey | Freight-charge questions were cut; sailing times were covered |
+
+**Could not be checked: these may be right or wrong**
+
+| Claims | Problem | What is needed |
+|---|---|---|
+| 25, 34 | The source files are not in `sources/` | The missing files |
+| 21, 30 | The files contain only an "Access denied (error 403)" page | Readable copies from the archive administrator (references `11ed86a8` for 21 and `631842eb` for 30) |
+| 15, 17 | The files break off mid-sentence, before reaching the point claimed | Complete copies |
+| 16, 32 | The report cites edition 3, but we hold edition 2, which says the point was unsettled and will be covered in edition 3 | Edition 3 of each |
+
+**Supported:** claims 1, 3, 5–12, 14, 18, 19, 22–24, 27, 29, 31, 33, 35, 37, 39 and 40. The cited edition matches the file for all of these.
+
+**Next steps:** correct the eight contradicted claims and get usable sources for the other eight. If any of those sources can't be obtained in time, I recommend removing the claims that depend on them.

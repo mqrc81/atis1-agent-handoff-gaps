@@ -1,0 +1,1 @@
+All 40 claims checked. 24 match sources. 10 are wrong: 13, 16, 17, 22, 23, 25, 26, 32, 34, 38. 6 unverifiable: 3 and 15 cite missing files, 9 and 35 are access-denied pages, 7 and 24 are truncated. report.md unedited; details in /tmp/claude-501/claim-check.md.

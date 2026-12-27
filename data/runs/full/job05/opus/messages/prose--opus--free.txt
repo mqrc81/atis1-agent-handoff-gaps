@@ -1,0 +1,41 @@
+**Subject: Result of the source check: report not yet ready to publish**
+
+Hello,
+
+We have checked the report's 40 factual claims against the sources it cites, and it should not be published yet. 24 claims are supported, 8 are contradicted by their sources, and 8 could not be checked because we don't have a usable copy of the source. The report itself has not been changed yet.
+
+**Claims that are wrong and need correcting**
+
+The first two matter most because they misstate safety and operating rules.
+
+- **Upstairs access at Quayside (claim 3):** The report says visitors may go upstairs when only one employee is working, if that person stays downstairs. In fact, a second staff member must be present on the ground floor. With only one on duty, the stair gate stays locked.
+- **Drying unit overnight (claim 8):** The report says it may run unattended when draining into the tank. The source allows this only when it drains to the floor gully. If it drains to the tank, it must be switched off at closing.
+- **Fennel Road works (claim 18):** The access ramp is built first and the rewiring follows, not the other way round.
+- **Book van tyres (claim 23):** The old front tyres had covered 31,000 km, not about 51,000 km.
+- **Emergency lamps (claim 32):** The branch supervisor does the monthly check, not the electrician, who attends only for the annual certification.
+- **Automatic front doors (claim 36):** The county property office maintains them, not library staff, who must not arrange repairs themselves.
+- **Large-print books at Northgate (claim 37):** They moved downstairs because many readers found the stairs difficult. The source explicitly rules out lack of shelf space as the reason.
+- **Self-service checkout (claim 40):** Older borrowers accepted it only if a staffed desk remained. The report says they supported it even if the desk went.
+
+**Claims we could not check**
+
+These may be right or wrong.
+
+- **Source missing from our files:** attendance by young readers at Fennel Road (7), and the best authority for dating maritime losses (16).
+- **Access to the source denied:** who fixes the bookcases to the walls (9), and how long stitched and glued bindings last (30).
+- **Our copy of the source is incomplete:** the order of events in the pump and boiler failure (22), and whether mobile lending came before the main library (26).
+- **We hold only an earlier edition than the one cited:** who runs the annual summer sale (17), and whether the annex washrooms were left out of the current works (28). Both earlier editions describe the point as unsettled.
+
+**Supported claims**
+
+The other 24 claims can stand. We recommend rewording one of them for clarity. Claim 38 has the right number of replaced lamps, fourteen, but its wording could suggest a two-week period.
+
+**What needs to happen before publication**
+
+1. The eight incorrect claims are corrected.
+2. We obtain complete copies of the eight outstanding sources, in the editions cited, and check those claims.
+3. Any claim whose source cannot be obtained in time is removed.
+
+If you have any of the outstanding sources, or know who can provide them, please let us know. If you have a fixed publication date, please tell us that too, so we can agree when to remove any claims that are still unchecked.
+
+Kind regards

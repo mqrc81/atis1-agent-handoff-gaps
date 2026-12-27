@@ -1,0 +1,44 @@
+**Subject: Result of the source check: report not ready to publish**
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and it should not be published yet. Eight claims are contradicted by their sources and need correcting, and another eight could not be verified because we lack a usable copy of the cited source. The other 24 are supported, though two of those need a small wording change. We have not changed the report itself.
+
+**Claims to correct (8)**
+
+- **16, leaf fall:** The contract annex expressly excludes clearing fallen leaves from the contractor's duties. It stays with street cleansing.
+- **17, questionnaires:** Ward volunteers handed out the questionnaires. Polytechnic students analysed them, under Dr Castellan.
+- **22, canopy totals:** Private gardens were excluded from the totals, not included.
+- **23, hollowed willow:** The inspector did recommend cutting it back hard, but because of a bat roost. The source does not say the roots are holding up the riverbank.
+- **25, pruning backlog:** The extra workforce is six people in two crews of three, not twelve in four teams.
+- **26, autumn deferral:** Lantern Street is the one deferred. Bell Street goes ahead as planned.
+- **32, metal grates:** They were removed because the trunks had thickened and the grates were cutting into the bark, not because pedestrians were tripping.
+- **38, withheld trees:** The nursery is holding back whitebeams, not maples.
+
+**Claims we could not verify (8)**
+
+These may be right or wrong.
+
+| Claim | Subject | Source needed | Problem |
+|---|---|---|---|
+| 3 | Watering of young trees by the Ellerby Road depot | Meeting minutes (source 03, edition 2) | File missing |
+| 7 | Order in which districts were surveyed | Survey summary (source 07, edition 3) | Our copy ends before the relevant section |
+| 9 | Length of the Cathedral Walk radar checks | Inspection report (source 09, edition 3) | Access denied |
+| 13 | Ginkgo and silver birch hardiness | Survey summary (source 13, edition 3) | We only have edition 2, which defers the comparison to edition 3 |
+| 15 | Planting within four metres of an entrance | Meeting minutes (source 15, edition 5) | File missing |
+| 24 | Who pays for pavement heave | Contract annex (source 24, edition 4) | Our copy ends before the relevant clause |
+| 34 | Stopping climbing work in gusts above 40 km/h | Interview notes (source 34, edition 3) | We only have edition 2, in which the condition for stopping work was not yet settled |
+| 35 | Time taken to count the roadside trees | Survey summary (source 35, edition 5) | Access denied |
+
+**Small wording changes (2)**
+
+- **2, Cordwainer Street:** The switch to field maple was a variation recorded by the client under the contract, so "the parties switched" overstates it as a joint decision.
+- **18, drip bags:** The memo asks for an order of 145 bags to be raised. It does not confirm that they were bought.
+
+**What we need from you**
+
+Could you send us complete copies of the eight sources in the table, in the editions listed, or tell us who holds them? We can then check those claims. Any that still cannot be verified should be removed from the report before publication.
+
+The eight corrections and two wording changes don't depend on those sources and can be made now.
+
+Kind regards

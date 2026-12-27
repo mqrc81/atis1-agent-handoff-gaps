@@ -1,0 +1,36 @@
+**Subject: Fact-check result for the report**
+
+Dear [Client],
+
+We have checked all 40 claims in the report against their sources. The report is not ready to publish. Of the 40 claims, 24 match their sources, 8 are contradicted by them, and 8 cannot yet be verified.
+
+**Claims that must be corrected**
+
+- **Claim 1:** The supplier did not switch to ceramic containers because metal ones had become too expensive. The source says two tins had rusted at the seams and tainted the rennet. It gives no cost reason.
+- **Claim 5:** The Hollin route is not the shorter one. It is nearly 5 km longer. Its milk does arrive colder, but the source gives no reason.
+- **Claim 10:** Disputes did not increase when weighing replaced measuring by rod. The rod caused far more quarrels than the scale that replaced it.
+- **Claim 14:** About one in five cheeses was not faulty. Of the 260 checked on the north side, 13 were faulty, about one in twenty.
+- **Claim 16:** The duties were the reverse of what the report says. Jonas Reke took over descaling the boiler, and the carter's boy now tends only the stables.
+- **Claim 29:** The market paid more per unit for butter, but the shop sold more by weight.
+- **Claim 32:** The replacement screw took seven weeks, not a fortnight, because the first casting cracked.
+- **Claim 35:** Hard cheese for urban buyers was matured from one harvest festival to the next, about a year. The three-month figure applies to cheese made for home use.
+
+**Claims we could not verify**
+
+- **Claims 2 and 12:** We do not currently have the source files.
+- **Claims 4 and 7:** We hold an earlier edition than the one cited: edition 4 instead of 5 for claim 4, and edition 3 instead of 4 for claim 7. In both, that copy says the point was not yet settled and would be covered in the cited edition.
+- **Claims 18 and 20:** Our copies of these sources break off mid-sentence, before the relevant point.
+- **Claims 24 and 31:** The source files return an "Access denied (error 403)" page. The archive administrator will need these reference numbers to restore access: b432ad25 (claim 24) and b48290f6 (claim 31).
+
+The other 24 claims match their sources in the editions cited.
+
+**Recommended next steps**
+
+1. Correct the eight contradicted claims.
+2. Obtain complete copies of the eight unverified sources in the cited editions, and check those claims against them.
+3. If any of those sources cannot be obtained before publication, remove the related claim or mark it as unverified.
+
+If you can help with access to the archive, or with the missing and incomplete editions, that would speed up the remaining checks.
+
+Kind regards,
+The editorial team

@@ -1,0 +1,53 @@
+Subject: Result of the source check on your report
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources. 24 are supported, but the other 16 need correcting, re-sourcing or further checking, so I recommend not relying on those yet.
+
+**Contradicted by the cited source (8)**
+
+These need correcting:
+- **12:** Opening was deferred because the underground lighting would not be installed in time.
+- **15:** Spending on drains is nearly £8,000 over what was set aside.
+- **23:** The outside electrical firm is responsible for regular checks on the emergency power unit.
+- **28:** Only the bottom tunnel circuit was shut after the slab fell, because closing the whole mine would have meant refunding visitors who had already booked.
+- **31:** The inspector opposed netting the wall because the stone was too weak to hold the fixings.
+- **32:** One leader may take up to 20 people below in quiet periods without anyone else following the party.
+- **34:** Approval to develop the site took roughly six months.
+- **38:** The dead of the 1894 collapse go unnamed on tours because historians cannot be sure who they were.
+
+Please take particular care with 23 and 32, as both bear on safety. Nobody should act on them as they stand.
+
+**Not found in the cited source (3)**
+
+These may still be true, but each needs a correct source or should come out:
+- **25:** The yard recommends a different wood because it withstands damp untreated, keeping chemicals out of the runoff.
+- **26:** The supplier is providing 150 hard hats for guests, one in five of them sized for youngsters.
+- **39:** The museum mounts the display boards, and the sign maker supplies only guides for the holes.
+
+**Could not be verified (5)**
+
+We could not check these, so they are neither confirmed nor disproved:
+- **1:** The Fennick passage suffers much less from damp than the principal slope (we were denied access to the source).
+- **5:** The first three volunteers took nearly eight months to become dependable enough at splitting to perform for visitors (we were denied access to the source).
+- **19:** The 1911 dispute banner was dropped from the launch show because its conservation could not be fitted in (source missing).
+- **27:** Visitors lost their footing much more often on the exterior stairs by the shop than in the workings (source missing).
+- **20:** Guides check communications, then equip visitors with hard hats, and distribute the counting tokens last (our copy of the source is incomplete).
+
+**Supported (24)**
+
+The remaining claims are supported by their sources. Three of them have wording issues, but the check results I have do not say which three or what the issues are.
+
+**What we need from you**
+
+If you hold any of the following, please send us complete copies so that we can check the five open claims:
+- 1: `01-minutes-of-a-meeting.md`, edition 3
+- 5: `05-training-guide.md`, edition 3
+- 19: `19-minutes-of-a-meeting.md`, edition 3
+- 20: `20-training-guide.md`, edition 5
+- 27: `27-incident-report.md`, edition 5
+
+If you know where the information in 25, 26 and 39 came from, please tell us that too.
+
+Kind regards,
+[name removed]

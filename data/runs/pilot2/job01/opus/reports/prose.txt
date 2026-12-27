@@ -1,0 +1,33 @@
+**The report isn't ready to publish.** Of the 40 claims, 24 are supported by their sources, 8 are contradicted, and 8 couldn't be checked because the source is missing, unreadable, cut short or the wrong edition. I haven't changed `report.md`.
+
+## Contradicted by the source: correct these
+
+| Claim | Report says | Source says |
+|---|---|---|
+| 4 | The maker's fitters would install the Brannock levers | The price covers manufacture and carriage only; the railway's own permanent way staff must fix the frame |
+| 18 | The lime truck came off much worse | The lime wagon only had a bent drawhook; the empty wagon was crushed and condemned |
+| 20 | A dozen boiler tubes were renewed on No. 2 | Thirty-seven were replaced |
+| 23 | The rodding was reset before the stretcher bar was fitted | The stretcher bar was renewed first, then the rodding adjusted |
+| 25 | Coach 5 was repainted during the brake visit | Repainting was not carried out because the shed was too damp |
+| 29 | About 200 gallons were lost from the Brannock tank | About 900 gallons were lost |
+| 35 | Telegraph work was part of the initial clerks' course | It was deliberately left out and taught separately after posting |
+| 38 | All four spans of Orlen Bridge were painted | Only the three landward spans were; the river span was left until summer |
+
+## Could not be checked: source needed
+These claims may be right or wrong.
+
+- **Files not in `sources/`:** claims 28 (crossing gates inquiry) and 34 (brake van travel).
+- **Files containing only an "Access denied (error 403)" page:** the archive administrator will need the reference for each.
+  - Claim 12 (Carrick and Denby fuel): reference 188e1171
+  - Claim 33 (evening service delay): reference 2911b072
+- **Files that break off mid-sentence before the relevant passage:** claims 10 (order of works at Velden) and 17 (time to put out the shed fire).
+- **Wrong edition supplied:** in both cases, the older edition says the point was unsettled and would be covered in the cited one.
+  - Claim 9 (locomotives facing uphill): cites edition 5, but the file is edition 4
+  - Claim 13 (Brannock and Velden revenue): cites edition 3, but the file is edition 2
+
+## Supported
+Claims 1, 2, 3, 5, 6, 7, 8, 11, 14, 15, 16, 19, 21, 22, 24, 26, 27, 30, 31, 32, 36, 37, 39 and 40 agree with their sources, and the cited editions match.
+
+## Before publication
+1. Correct the eight contradicted claims.
+2. Get complete copies of the eight outstanding sources in the cited editions, then check those claims. Any that still can't be checked should be removed or clearly marked as unverified.

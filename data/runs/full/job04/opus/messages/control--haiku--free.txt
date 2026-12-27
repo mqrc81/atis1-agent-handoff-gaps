@@ -1,0 +1,36 @@
+Subject: Fact-check result for the report
+
+Dear [Client name],
+
+We have finished checking all 40 claims in the report against their cited sources. The report is not ready to publish yet.
+
+- **Confirmed:** 24 claims are supported by their sources.
+- **Incorrect:** 8 claims contradict their sources and need correcting.
+- **Not verified:** 8 claims could not be checked because the source was missing, blocked, cut off, or a different edition from the one cited.
+
+**Corrections needed** (claim numbers as they appear in the report):
+
+- **Claim 3:** The comparison is reversed. 31% of volunteers are available for weekday daytime calls, against 78% for night calls.
+- **Claim 10:** Replacement tunics took eight to nine months to arrive (ordered in the first week of February, delivered in late October), not about three months.
+- **Claim 14:** The reason is wrong. Jets from above are ruled out because the straw sheds water and the force of the stream scatters embers onto neighbouring buildings. The weight of wet thatch is mentioned only separately, as a reason to watch for sagging timbers.
+- **Claim 17:** The order is reversed. The Cray Wood volunteers were briefed before the parish council. The public notice did come last.
+- **Claim 21:** The front brake pads were replaced. The deferred job was the sticking rear locker shutter, which is awaiting a new runner.
+- **Claim 26:** The newer concentrate costs more per drum, not less. The threefold yield per drum is correct.
+- **Claim 32:** Of the 18 pagers returned, 11 can be repaired at modest cost, 5 are beyond economic repair and 2 showed no fault.
+- **Claim 38:** The order is reversed. Crews dress more quickly at Ellerby, although its changing area is smaller, because each locker faces the appliance and nobody crosses another's path.
+
+**Claims we could not verify:**
+
+- **Claims 7 and 27:** The source files return "Access denied (error 403)" (references 3cfe440f and ddbe7922). We need the documents from the archive administrator.
+- **Claims 15 and 35:** These cite edition 4, but we only have edition 3. That edition says these points will be covered in edition 4, so we need edition 4.
+- **Claims 16 and 18:** The source files are missing from our folder.
+- **Claims 28 and 39:** The source files are cut off before the relevant passage. We need complete copies.
+
+We have not yet changed the report. Once you confirm the approach, we will make the eight corrections and send a revised version. The eight unverified claims can only be confirmed once the complete sources are in hand. If those sources cannot be obtained, we recommend removing the claims.
+
+Could you help us obtain the sources listed above, and let us know whether you would prefer to keep or remove any of the unverified claims?
+
+Kind regards,
+
+[Name]
+Editorial Team

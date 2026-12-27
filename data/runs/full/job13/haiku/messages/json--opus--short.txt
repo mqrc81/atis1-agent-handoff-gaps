@@ -1,0 +1,1 @@
+Please don't publish the report yet. Of its 40 claims, 24 match their sources. Eight are contradicted (12, 15, 19, 26, 30, 33, 36, 37), five are unsupported by the cited files (8, 17, 20, 24, 35), and three couldn't be checked because sources were unavailable (18, 23, 38).

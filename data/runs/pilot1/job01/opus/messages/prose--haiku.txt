@@ -1,0 +1,43 @@
+**Subject: Fact-check result for the report**
+
+Dear [Client name],
+
+We have checked all 40 claims in the report against their cited sources. The report is not ready to publish yet.
+
+- **24 claims are supported** by their sources.
+- **8 claims are contradicted** by their sources and need correcting.
+- **8 claims could not be checked** because the source is missing, unreadable, cut short, or the wrong edition.
+
+**Claims to correct (8)**
+
+- **Claim 4:** The maker's fitters were not to install the Brannock signal levers. The price covers manufacture and carriage only. The railway's own permanent way staff must fix the frame and connect the rodding.
+- **Claim 18:** The lime truck came off less badly than the empty one, not worse. The lime truck had a bent drawhook, while the empty wagon was crushed and condemned.
+- **Claim 20:** Thirty-seven boiler tubes were replaced on the second locomotive, not twelve.
+- **Claim 23:** At the northern points, the stretcher bar was renewed first and the rodding adjusted afterwards. The report has this the other way round.
+- **Claim 25:** Coach 5 was not repainted during its brake visit, because the shed was too damp.
+- **Claim 29:** About 900 gallons drained from the Brannock tank, not 200.
+- **Claim 35:** Telegraph operation was deliberately left out of the initial clerks' course and taught separately after posting.
+- **Claim 38:** Only the three landward spans of Orlen Bridge were painted. The river span was left until summer.
+
+**Claims that could not be checked (8)**
+
+- **Claims 9 and 13:** The source files are the wrong editions. We need edition 5 for claim 9 and edition 3 for claim 13.
+- **Claims 10 and 17:** The source files break off mid-sentence. We need complete copies.
+- **Claims 12 and 33:** The source files show only an "Access denied" page (references 188e1171 and 2911b072). We need access from the archive administrator.
+- **Claims 28 and 34:** The source files are not in our materials and need to be supplied.
+
+**Claims supported by their sources (24)**
+
+Claims 1, 2, 3, 5, 6, 7, 8, 11, 14, 15, 16, 19, 21, 22, 24, 26, 27, 30, 31, 32, 36, 37, 39 and 40.
+
+**Options**
+
+1. **Full check before publication (recommended):** We correct the eight contradicted claims and obtain the eight missing sources, then re-check the affected claims. The report keeps all 40 claims.
+2. **Publish sooner:** We correct the eight contradicted claims and remove the eight unchecked claims. The introduction refers to "40 claims," so that figure would also need changing.
+
+Please let us know which option you prefer. We will hold publication until we hear from you.
+
+Kind regards,
+
+[Your name]
+Editorial team

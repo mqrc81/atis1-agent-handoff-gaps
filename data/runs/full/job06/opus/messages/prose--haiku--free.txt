@@ -1,0 +1,42 @@
+**Subject: Fact-check results for the report**
+
+Dear [Client name],
+
+We have checked all 40 claims in the report against their cited sources. The report is not ready to publish. Of the 40 claims, 24 are supported by their sources, 8 are contradicted and must be corrected, and 8 cannot be checked with the material we currently hold.
+
+**Claims to correct before publication**
+
+| Claim | Report says | Source says |
+|---|---|---|
+| 12 | Opening was deferred because underground lighting would not be ready in time. | The county will not finish widening the access lane until May, and coaches cannot pass the chapel corner. |
+| 15 | Drainage spending is nearly £8,000 over budget. | The overspend was £18,600. |
+| 23 | The outside electrical contractor carries out the regular generator checks. | Monthly testing is the site engineer's duty. The contractor maintains only the underground circuits. |
+| 28 | The whole mine stayed open to avoid refunds. | The slab came from a local joint with no apparent link to the roof elsewhere. Afternoon visitors were in fact offered refunds. |
+| 31 | The inspector opposed mesh because the rock was too weak to hold fixings. | The rock is sound enough. Mesh would hide the historic chalk tallies. |
+| 32 | One leader may take up to 20 people below during quiet periods with nobody following. | The limit is 15 per guide. Up to 20 is allowed only with a second trained person at the rear carrying a radio. |
+| 34 | Planning approval took about six months. | It took about two and a half years, from January 2023 to July 2025. |
+| 38 | The 1894 dead go unnamed on tours because historians cannot be sure who they were. | Descendants asked for this. The source expressly rules out uncertain records as the reason. |
+
+Claim 32 is the most serious, because it misstates a safety rule. It should be corrected first.
+
+**Claims we could not check**
+
+- **Claims 1 and 5:** The source files contain only an "Access denied (403)" page. We need accessible copies from the archive (references e9b65f2e and b78cc89b).
+- **Claims 19 and 27:** The source files are missing. We need them.
+- **Claims 20 and 25:** The source files break off mid-sentence, before the point the report makes. We need complete copies.
+- **Claims 26 and 39:** The report cites edition 3 of the supplier letters, but we hold only edition 2. That edition says the point was not settled and will be covered in edition 3. We need edition 3 of both letters.
+
+Until these sources are obtained, these claims should be removed or clearly marked as unverified.
+
+**Next steps**
+
+1. Correct the eight contradicted claims.
+2. Send us the missing sources listed above so we can check the remaining claims.
+3. For any claim whose source cannot be obtained, we will either remove it or mark it as unverified.
+
+Once the corrections are made, we will re-check the affected claims before anything is published.
+
+Kind regards,
+
+[Name]
+Editorial Team

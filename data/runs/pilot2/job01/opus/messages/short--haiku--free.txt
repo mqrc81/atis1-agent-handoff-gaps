@@ -1,0 +1,24 @@
+**Subject: Fact-check results for the report**
+
+Dear client,
+
+We have finished checking all 40 claims in the report against their sources. The report is not ready to publish. Of the 40 claims, 24 are supported by their sources. The other 16 need attention first.
+
+**Contradicted by their sources (8 claims):** Claims 4, 18, 20, 23, 25, 29, 35 and 38 do not match what the sources say. These must be corrected or removed before publication.
+
+**Could not be checked (8 claims):**
+- **Claims 28 and 34:** the source documents are missing from our files.
+- **Claims 12 and 33:** we were denied access to the sources.
+- **Claims 10 and 17:** the sources we received are cut off before the relevant passage.
+- **Claims 9 and 13:** we checked against an earlier edition of the source, which does not settle the point either way.
+
+**What we need from you:**
+1. The missing sources for claims 28 and 34 (incident report and contract documents).
+2. Access to the sources for claims 12 and 33 (training guide and incident report).
+3. Complete copies of the sources for claims 10 and 17 (internal memo and incident report).
+4. The current edition of the sources for claims 9 and 13 (training guide and internal memo).
+
+Once we have these, we will re-check the 16 open claims and send you a revised report. For the eight contradicted claims, we can propose corrected wording for your review.
+
+Kind regards,
+The editorial team

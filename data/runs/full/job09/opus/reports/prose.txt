@@ -1,0 +1,30 @@
+**The report isn't ready to publish.** I checked all 40 claims against their named sources: 24 are supported, 8 are contradicted, and 8 couldn't be verified. I haven't changed `report.md`.
+
+## Contradicted by the source: correct before publishing
+
+| Claim | Report says | Source says |
+|---|---|---|
+| 16 | Clearing leaf fall is the contractor's duty | It is expressly excluded and stays with the city's street cleansing department |
+| 17 | Ward volunteers analysed the questionnaires under Castellan | Volunteers only distributed them; Valdorne Polytechnic students did the analysis under Castellan |
+| 22 | Private gardens are counted in the canopy totals | They are left out because the aerial imagery couldn't reliably distinguish them |
+| 23 | Keep the willow because its roots hold up the bank | Keep and pollard it because bats are roosting in the upper trunk; old timber piling retains the bank |
+| 25 | Twelve extra workers in four teams | Two additional three-person crews, so six people |
+| 26 | Bell Street is held over until autumn | Lantern Street is deferred; Bell Street goes ahead in spring |
+| 32 | Grates were removed because pedestrians tripped | They were cutting into the bark as the trunks thickened |
+| 38 | The maples are being withheld | Twenty-five whitebeams are held back until next season; the maples are being delivered |
+
+## Could not be verified
+These claims may be right or wrong; the sources I had don't settle them.
+
+- **Source missing (3, 15):** neither file is in `sources/`.
+- **Access denied (9, 35):** the saved files contain only a 403 error page. The archive administrator will need the references: `0d99a70a` for claim 9 and `dcc90fb8` for claim 35.
+- **Source cut off (7, 24):** both files stop mid-sentence. The surviving text doesn't give the survey order for claim 7 or say who pays for pavement repairs for claim 24.
+- **Wrong edition (13, 34):** the report cites edition 3, but the folder has edition 2. In both cases, edition 2 says the point was unsettled and would be covered in edition 3.
+
+## Supported
+Claims 1, 2, 4, 5, 6, 8, 10, 11, 12, 14, 18, 19, 20, 21, 27, 28, 29, 30, 31, 33, 36, 37, 39 and 40 match their sources in substance, and the cited editions match.
+
+## Next steps
+1. Correct the eight contradicted claims.
+2. Get complete copies of sources 3, 7, 9, 15, 24 and 35, plus edition 3 of sources 13 and 34, so those claims can be checked.
+3. If any of these can't be obtained in time, remove the claims that rely on them or mark them as unverified.

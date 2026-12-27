@@ -1,0 +1,1 @@
+report.md: 23 of 40 claims supported. 8 contradicted by their sources (3, 5, 11, 15, 20, 25, 26, 31). 5 unsupported by cited source (18, 24, 27, 29, 30). 4 unverifiable (06, 36 access-denied; 16, 40 missing). Do not publish yet. Details: verification-results.md.

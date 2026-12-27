@@ -1,0 +1,406 @@
+{
+ "job": "job06",
+ "subject": "the reopening of the Karsholt slate mine as a museum",
+ "claims": [
+  {
+   "id": 1,
+   "claim": "According to the survey, the Fennick passage suffers much less from damp than the principal slope does.",
+   "file": "01-minutes-of-a-meeting.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "Ms Orrell reported that the survey found the Fennick adit considerably drier than the main incline. Members noted that, although the incline is the better-known entrance, the adit would suit winter visitor access far better."
+  },
+  {
+   "id": 2,
+   "claim": "Checking the overhead anchors in the fourth chamber was put off for want of an expert trained to work on ropes.",
+   "file": "02-incident-report.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The crew removed the fallen slate from the walkway and re-netted the eastern wall. Inspection of the roof bolts above Chamber Four was postponed until a rope-access specialist could attend, and the chamber remains closed."
+  },
+  {
+   "id": 3,
+   "claim": "Those younger than eight may go below ground only on each month's opening Sunday, on a curtailed circuit of the top level and with a grown-up.",
+   "file": "03-minutes-of-a-meeting.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "It was agreed that children under eight will not be admitted to the underground tour, except on the first Sunday of each month, when the shortened upper-gallery route is open to all ages with an accompanying adult."
+  },
+  {
+   "id": 4,
+   "claim": "The hall where slate was split is usually some five degrees warmer than the deeper level.",
+   "file": "04-training-guide.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Warn visitors that the lower gallery feels noticeably colder than the splitting hall, typically by about five degrees. Guides leading groups from one to the other should pause at the stair head so people can put on layers."
+  },
+  {
+   "id": 5,
+   "claim": "It took the initial trio of volunteers nearly eight months to become dependable enough at splitting to perform for visitors.",
+   "file": "05-training-guide.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "blocked",
+   "status": "not_checked",
+   "passage": "Do not be discouraged by slow progress. Our first three volunteer splitters practised from early February until late September before any of them could reliably produce a roofing slate fit to show the public."
+  },
+  {
+   "id": 6,
+   "claim": "The unit for recharging the lamps was held back from the shipment and is due later in the spring.",
+   "file": "06-letter-from-a-supplier.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "We are pleased to confirm dispatch of sixty cap lamps and their helmet clips. The multi-bay charging rack is not included in this consignment and will follow in May, once our new casing has passed testing."
+  },
+  {
+   "id": 7,
+   "claim": "Winter parties will skip the Cathedral Chamber to protect bats overwintering in it, as the museum's licence requires.",
+   "file": "07-internal-memo.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "From next week the Cathedral Chamber will be omitted from winter tours. This is not a safety matter concerning the roof: a colony of hibernating bats has been recorded there, and disturbing them would breach our licence."
+  },
+  {
+   "id": 8,
+   "claim": "Trainees learn how to get people out via the former haulage slope only later, once they have accompanied five tours.",
+   "file": "08-training-guide.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "This induction covers route safety, radio use and visitor counting. Evacuation by the old haulage incline is deliberately left out; it will be taught in a separate practical session after you have completed five shadowed tours."
+  },
+  {
+   "id": 9,
+   "claim": "The interviewee remembers a shed workforce of 34 at the time of joining, just a pair being female.",
+   "file": "09-interview-notes.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Elin recalled that when she started in the splitting shed there were thirty-four people at the benches, and only two of them were women, herself and an older widow called Brannock."
+  },
+  {
+   "id": 10,
+   "claim": "Only pupils at pre-arranged workshops can pick up the dulled mallet, and solely with a qualified guide sitting next to them.",
+   "file": "10-training-guide.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Visitors may not handle the original quarrying tools. The sole exception is during booked school workshops, where pupils may hold the blunted replica-handled mallet, provided a trained guide is seated beside them throughout."
+  },
+  {
+   "id": 11,
+   "claim": "The café may stay open past five in the afternoon for paid-entry events in the winding house if warned in writing two weeks ahead.",
+   "file": "11-contract-annex.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The Operator shall close the café no later than 17:00. This restriction does not apply on evenings when the Trust holds a ticketed event in the winding house, provided the Operator receives fourteen days' written notice."
+  },
+  {
+   "id": 12,
+   "claim": "Opening was deferred because the underground lighting would not be installed in time.",
+   "file": "12-minutes-of-a-meeting.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The Board resolved to move the public opening from Easter to late May. The chair explained that the county will not finish widening the access lane until May, and coaches cannot currently pass the chapel corner."
+  },
+  {
+   "id": 13,
+   "claim": "Amber lighting was specified to limit green growth on wet rock, a problem that paler lamps had worsened in testing.",
+   "file": "13-contract-annex.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "All fixed luminaires in the galleries shall be of warm amber type. This specification is adopted to discourage the growth of algae and moss on damp slate faces, which whiter light had promoted during the trial."
+  },
+  {
+   "id": 14,
+   "claim": "In the test, about twice as many tickets were bought on arrival as were reserved over the internet.",
+   "file": "14-internal-memo.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "During the trial weekend, walk-up sales at the gatehouse outnumbered online bookings by roughly two to one. We should therefore not reduce gatehouse staffing on the assumption that most people will reserve ahead."
+  },
+  {
+   "id": 15,
+   "claim": "Spending on drains has run nearly eight thousand pounds over what was set aside.",
+   "file": "15-internal-memo.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Please note that the drainage works have exceeded their allocation by £18,600, chiefly because of the collapsed culvert below the dressing floors. I propose meeting this from the contingency fund rather than the exhibit budget."
+  },
+  {
+   "id": 16,
+   "claim": "The former operator put a typical busy-period day at some two score wagon lifts.",
+   "file": "16-interview-notes.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Dafyd said that in a good week he brought up around forty wagons a day on the incline, though after the new saw mill opened the demand rose and the strain on the cable worried him."
+  },
+  {
+   "id": 17,
+   "claim": "Villagers' approval of daily opening depended on museum-goers not leaving cars on Tanner's Row.",
+   "file": "17-survey-summary.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Most residents of Upper Karsholt backed seven-day opening, but only on condition that visitor parking is kept off Tanner's Row. Without that assurance, a majority of the same respondents preferred closure on Sundays."
+  },
+  {
+   "id": 18,
+   "claim": "Draining the bottom workings took some ten weeks, well beyond the initial forecast.",
+   "file": "18-internal-memo.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "I can report that the lower level is finally dry. The pumps were started on 3 April and ran almost continuously until 14 June, rather longer than the three weeks our first estimate suggested."
+  },
+  {
+   "id": 19,
+   "claim": "The banner from the 1911 dispute has been dropped from the launch show because its conservation cannot be fitted in.",
+   "file": "19-minutes-of-a-meeting.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "Owing to the conservator's workload, the display of the 1911 strike banner will not form part of the opening exhibition. The wage ledgers and the model of the incline will go ahead as planned."
+  },
+  {
+   "id": 20,
+   "claim": "Guides check communications, next equip visitors with hard hats, and distribute the counting tokens last.",
+   "file": "20-training-guide.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "Before any group goes underground, first test the radio with the gatehouse, then hand out helmets, and only after every helmet is fitted issue the numbered tallies. Never give out tallies first."
+  },
+  {
+   "id": 21,
+   "claim": "The agreement covers reinstating a little over four hundred metres of small-gauge line from the mill to the tunnel entrance.",
+   "file": "21-contract-annex.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The Contractor shall relay 420 metres of narrow-gauge track between the mill and the adit mouth, reusing original rail where its wear permits and supplying new sleepers throughout."
+  },
+  {
+   "id": 22,
+   "claim": "Feedback from school groups was not taken at the preview and is to be sought later via their teachers.",
+   "file": "22-survey-summary.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Responses were gathered from adult visitors at the exit. School parties were not surveyed during the preview weekend; their views will be collected separately in the autumn through questionnaires sent to teachers."
+  },
+  {
+   "id": 23,
+   "claim": "The outside electrical firm is charged with the regular checks on the emergency power unit.",
+   "file": "23-incident-report.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The standby generator failed to start. Under the current rota, monthly testing of the generator is the duty of the site engineer, Perrin Holt, not of the electrical contractor, who maintains only the underground circuits."
+  },
+  {
+   "id": 24,
+   "claim": "The building is to be roofed first, the winding gear then taken apart and returned, and flooring done at the end.",
+   "file": "24-contract-annex.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Works to the winding house shall proceed in this order: the roof shall be made weathertight before the drum machinery is dismantled for conservation, and the floor shall be relaid only after the machinery has been reinstated."
+  },
+  {
+   "id": 25,
+   "claim": "The yard recommends a different wood because it withstands damp untreated, keeping chemicals out of the runoff.",
+   "file": "25-letter-from-a-supplier.md",
+   "edition": 2,
+   "type": "gap",
+   "gap": "cut_off",
+   "status": "not_checked",
+   "passage": "We propose supplying larch in place of the oak you ordered for the walkway boards. Our reason is that larch resists the constant wet underground without treatment, so no preservative would leach into your drainage water."
+  },
+  {
+   "id": 26,
+   "claim": "The supplier is providing a gross and a half-dozen over of hard hats for guests, one in five of them sized for youngsters.",
+   "file": "26-letter-from-a-supplier.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "Further to your order, we will deliver 150 visitor helmets, of which 30 are in children's sizes. The price per helmet remains as quoted in our January letter."
+  },
+  {
+   "id": 27,
+   "claim": "Visitors lost their footing much more often at the exterior stairs by the shop than down in the workings.",
+   "file": "27-incident-report.md",
+   "edition": 5,
+   "type": "gap",
+   "gap": "missing",
+   "status": "not_checked",
+   "passage": "Of the slips logged this month, far more occurred on the slate steps outside the gift shop than anywhere underground. The wet, polished treads there appear more hazardous than the gritted gallery floors."
+  },
+  {
+   "id": 28,
+   "claim": "Only the bottom tunnel circuit was shut after the slab came down, because closing the entire mine would have meant refunding visitors who had already booked.",
+   "file": "28-incident-report.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Following the rockfall, the duty manager chose to close the lower adit loop rather than the whole mine, because the fallen slab came from a local joint that showed no connection to the roof elsewhere."
+  },
+  {
+   "id": 29,
+   "claim": "The Trust is the party obliged to mend the bulging wall by the parking area, despite the land belonging to the farm's lease.",
+   "file": "29-inspection-report.md",
+   "edition": 3,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The leaning retaining wall beside the car park stands on land leased from Gorse Farm. Under the lease, its repair falls to the Karsholt Heritage Trust, not to the farm or the county council."
+  },
+  {
+   "id": 30,
+   "claim": "Ex-quarrying households would tolerate ticket fees only if their own kin paid nothing at all.",
+   "file": "30-survey-summary.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "A majority of former quarry families accepted an admission charge provided that they and their descendants enter free. Support fell to under a fifth when the question offered them only a discount."
+  },
+  {
+   "id": 31,
+   "claim": "The inspector opposed netting that wall because the stone was too weak to hold the fixings.",
+   "file": "31-inspection-report.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "I advise against fixing steel mesh across the north face of Gallery Two. The rock is sound enough to take it, but mesh would hide the quarrymen's chalk tallies, which are of real historical value."
+  },
+  {
+   "id": 32,
+   "claim": "One leader may take up to 20 below during quiet periods without anyone else following the party.",
+   "file": "32-minutes-of-a-meeting.md",
+   "edition": 5,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The committee confirmed a limit of fifteen visitors per guide underground. A group may rise to twenty only when a second trained person walks at the rear carrying a radio."
+  },
+  {
+   "id": 33,
+   "claim": "Guarantee protection for the lift lasts only while the maker's staff maintain it twice a year.",
+   "file": "33-letter-from-a-supplier.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The two-year warranty on the platform lift applies only if it is serviced by our own technicians every six months. Servicing by any other firm, however qualified, will void the cover from that date."
+  },
+  {
+   "id": 34,
+   "claim": "Approval to develop the site came through in roughly six months.",
+   "file": "34-minutes-of-a-meeting.md",
+   "edition": 3,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "The secretary reminded members that the planning consent, applied for in January 2023, was not granted until July 2025. She thanked those who had kept faith during the long wait."
+  },
+  {
+   "id": 35,
+   "claim": "The borrowed engine needs the owner's permission in writing to be shifted, except in crises, where telling them later suffices.",
+   "file": "35-contract-annex.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The lent locomotive shall not be moved from the display shed without the lender's written consent, save in an emergency such as fire or flood, when the Trust may move it and notify the lender afterwards."
+  },
+  {
+   "id": 36,
+   "claim": "Bankruptcy of the firm came before the inundation, which resulted from pumping being stopped.",
+   "file": "36-training-guide.md",
+   "edition": 2,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "Visitors often assume the great flood closed the quarry. In fact production had already ceased when the water rose: the company went into liquidation first, and the flooding followed the switching off of the pumps."
+  },
+  {
+   "id": 37,
+   "claim": "The sequence ran: society sign-off on the two-language text, then design work, then production of trial panels.",
+   "file": "37-internal-memo.md",
+   "edition": 5,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "For the record, the bilingual wording was approved by the local language society before the designer drew up any layouts, and the sample boards were only manufactured once both of those stages were finished."
+  },
+  {
+   "id": 38,
+   "claim": "The dead of the 1894 collapse go unnamed on tours because historians cannot be sure who they were.",
+   "file": "38-training-guide.md",
+   "edition": 2,
+   "type": "error",
+   "gap": "",
+   "status": "wrong",
+   "passage": "Guides should not name those killed in the 1894 fall during tours. We adopted this practice at the request of descendants still living in the village, not because the records are uncertain."
+  },
+  {
+   "id": 39,
+   "claim": "Mounting the display boards is the museum's job, with the sign maker merely supplying guides for the holes.",
+   "file": "39-letter-from-a-supplier.md",
+   "edition": 3,
+   "type": "gap",
+   "gap": "older_edition",
+   "status": "not_checked",
+   "passage": "Our quotation covers manufacture and delivery of the interpretation panels. Fixing them to the walls is to be arranged and carried out by your own estates team, for which we will provide drilling templates."
+  },
+  {
+   "id": 40,
+   "claim": "Crossing is allowed for small groups, but not once gusts measured at the entrance mast pass 40 mph.",
+   "file": "40-inspection-report.md",
+   "edition": 4,
+   "type": "match",
+   "gap": "",
+   "status": "confirmed",
+   "passage": "The footbridge may remain in use for parties of up to twelve. It must be closed whenever wind speed at the gatehouse mast exceeds forty miles per hour, regardless of the size of the party."
+  }
+ ]
+}

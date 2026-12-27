@@ -1,0 +1,44 @@
+Subject: Result of the source check on your report
+
+Hello,
+
+We have checked the report's 40 claims against the sources they cite, and it should not be published as it stands. 23 claims are supported, one needs a small wording change, eight are contradicted by their sources, and eight could not be verified. Nothing in the report has been changed yet.
+
+**Claims that are wrong and need correcting**
+
+| Claim | The report says | The source says |
+|---|---|---|
+| 5 | The hoist must pass both the static load test and the moving trial before the second instalment is paid | Only the static load test must be passed first; the moving trial comes after that payment |
+| 12 | The water line trench was finished in under a month | It took eleven weeks |
+| 16 | The rescuers tested the radio link with the valley post but left the medical pack behind | They skipped the radio check and took the medical pack |
+| 22 | The warden is responsible for the weather log | Nadia Kofler says it is their own job |
+| 23 | The old stove is removed before the new one is fitted and inspected | The old stove stays in use until the new one is installed and passed |
+| 31 | The temporary bridge stood for about half a year | It stood for fourteen months |
+| 32 | The two-part stretcher was chosen mainly because it was the cheapest | It was chosen mainly because two people can carry it, and it was not the cheapest |
+| 40 | The two-person night roster was introduced after Reber resigned | It was adopted before Reber gave notice |
+
+**Claims we could not verify**
+
+These may be correct, but we did not have the text needed to confirm them.
+
+- **Incomplete source:** Our copies break off before the relevant passage for claim 2 (six and a half hours to bring the injured skier down) and claim 21 (the rule on night access to the northern gully).
+- **Cited edition not in the archive:** We have only an earlier edition for claim 15 (no landing pad charges for flights carrying an injured person or search animal) and claim 24 (who inspects and retires the ropes). In both cases, it says the point was not yet settled and would be covered in the next edition, which is the one the report cites.
+- **Source file missing:** This affects claim 9 (chimney repair is outside the roofer's contract) and claim 10 (how long the first search dog and Amsel took to qualify).
+- **Access denied:** We could not open the sources for claim 25 (the extinguishers and drying room door at the inspection) and claim 34 (the order of cabling, insulation and wall panels).
+
+**Wording change**
+
+Claim 28 says the hut was unreachable for "well over two weeks". The source says 17 days, so we recommend "over two weeks".
+
+**What we need from you**
+
+1. **Corrections:** Are you happy for us to correct the eight wrong claims to match their sources and make the wording change to claim 28?
+2. **Missing sources:** Can you send us any of the following, or arrange access to them?
+   - Complete copies of `02-incident-report.md` (edition 4) and `21-incident-report.md` (edition 2)
+   - `15-contract-annex.md` (edition 5) and `24-letter-from-a-supplier.md` (edition 3)
+   - `09-contract-annex.md` (edition 4) and `10-training-guide.md` (edition 2)
+   - `25-inspection-report.md` (edition 4) and `34-contract-annex.md` (edition 4)
+
+We recommend removing any of these eight claims that still cannot be verified before publication.
+
+Kind regards

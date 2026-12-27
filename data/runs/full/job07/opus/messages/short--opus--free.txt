@@ -1,0 +1,41 @@
+Subject: Result of the source check: report not ready to publish
+
+Hello,
+
+We have checked the report's 40 claims against their cited sources, and it is not ready to publish. The sources support 24 claims and contradict 8. We could not check the other 8.
+
+**Contradicted by the source**
+
+These need to be corrected or removed before publication:
+
+- **Claim 2:** Reconstructing the Heron's steering blade was finished within about a week.
+- **Claim 4:** Underwater rusting was considerably worse on the older boat, the Kittiwake, than on the Grebe.
+- **Claim 13:** After the fog collision, the ferry's crew pulled a single person from the lake, who had a fractured wrist.
+- **Claim 20:** The merchant argued that its coating is cheaper per tin than the current varnish and lasts longer.
+- **Claim 26:** The Fallow Point midday stop was withdrawn because too few people were using it.
+- **Claim 28:** The watchman's job was preserved because of a spate of thefts at the quay.
+- **Claim 36:** The inspector lowered the permitted pressure because the boiler tubes had worn dangerously thin.
+- **Claim 38:** Questions about sailing times were cut from the survey before it went to press.
+
+**Could not be checked**
+
+These claims may be right or wrong. We could not check them because of problems with the sources:
+
+- **Source missing**
+  - **Claim 25:** Securing the two side braces is compulsory only when the crane is raising more than a ton. (Inspection report, edition 5)
+  - **Claim 34:** Water was getting in through the hull joint even before the vessel ran aground. (Inspection report, edition 3)
+- **Access denied**
+  - **Claim 21:** The old and new forms of ticket were honoured side by side for about four months. (Internal memo, edition 4)
+  - **Claim 30:** Blame for the unwedged wagon wheels rested with the company's loader rather than the driver. (Incident report, edition 2)
+- **Source cut off**
+  - **Claim 15:** The pier at Orrin was already standing when the landowner's lease was finally executed. (Contract annex, edition 4)
+  - **Claim 17:** The boiler firm sent the new tubes off well before the ferry company's money arrived. (Letter from a supplier, edition 2)
+- **Wrong edition supplied** (the report cites edition 3, but we had only edition 2)
+  - **Claim 16:** The committee consented to the searchlight only once the order had already been placed. (Minutes of a meeting)
+  - **Claim 32:** Wet weather meant the Bittern went back to work with its smokestack still unpainted. (Maintenance log)
+
+**What we need from you**
+
+If you hold any of these eight sources, please send us complete copies in the editions listed, or arrange access to the two that are restricted. We can then check the remaining claims. Any that still cannot be checked should be left out of the published report or clearly marked as unverified.
+
+Kind regards

@@ -1,0 +1,8 @@
+{
+ "seconds": 72,
+ "discarded": 0,
+ "cost": 0.0326299,
+ "tokens_out": 18356,
+ "tool_calls": 43,
+ "last_message": "DONE"
+}
