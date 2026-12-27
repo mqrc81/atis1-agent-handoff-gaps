@@ -1,13 +1,13 @@
-"""The main comparisons (PROTOCOL.md, section 6), written before the full run.
+"""The main comparisons (docs/PROTOCOL.md, section 6), written before the full run.
 
-    python3 analyse.py full
+    uv run python -m handoff_gaps.analyse full
 """
 import itertools
 import random
 import sys
 
-from common import SEED
-from score import load_readings, share
+from .common import SEED
+from .score import load_readings, share
 
 MAIN = {
     "Limit on the report: 50 words against prose": (

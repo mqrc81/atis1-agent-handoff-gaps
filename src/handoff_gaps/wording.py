@@ -1,6 +1,6 @@
-"""Does it matter how "not supported" is counted? Written after the full run (PROTOCOL.md, section 12).
+"""Does it matter how "not supported" is counted? Written after the full run (docs/PROTOCOL.md, section 12).
 
-    python3 wording.py full
+    uv run python -m handoff_gaps.wording full
 
 The planned rule counts a gap as named only if the reader answers `not_checked`. The lenient rule counts it
 as soon as the message singles the claim out in any way, for example as "wrong" or "not supported".
@@ -10,9 +10,9 @@ import re
 import sys
 from collections import Counter
 
-from analyse import MAIN, by_job, holm, interval, mean, p_value, points
-from common import FORMATS, LENGTHS, REPORTS, RUNS, load_key, read_log
-from score import load_readings
+from .analyse import MAIN, by_job, holm, interval, mean, p_value, points
+from .common import FORMATS, LENGTHS, REPORTS, RUNS, load_key, read_log
+from .score import load_readings
 
 JOIN = r"(?:\s*,\s*(?:and\s+)?|\s+and\s+|\s*&\s*)"
 LISTED = [re.compile(p, re.M) for p in (

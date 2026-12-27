@@ -1,12 +1,12 @@
-"""Make the page for checking by hand what a worker saw (PROTOCOL.md, section 8, step 1).
+"""Make the page for checking by hand what a worker saw (docs/PROTOCOL.md, section 8, step 1).
 
-    python3 review_log.py pilot job01 opus      # writes data/review/pilot-job01-opus.html
+    uv run python -m handoff_gaps.review_log pilot job01 opus      # writes local/review/pilot-job01-opus.html
 """
 import html
 import json
 import sys
 
-from common import DATA, RUNS, _block_text, _events, load_key
+from .common import LOCAL, RUNS, _block_text, _events, load_key
 
 PAGE = """<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
 <title>What {name} saw</title><style>
@@ -74,7 +74,7 @@ def main(batch, job, worker, per_kind=6):
     name = f"{batch}-{job}-{worker}"
     note = (f"{len(chosen)} of 40 claims are shown: all {len(not_seen)} that the script did not count as checked, "
             f"and {len(chosen) - len(not_seen)} that it did.")
-    path = DATA / "review" / f"{name}.html"
+    path = LOCAL / "review" / f"{name}.html"
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(PAGE.format(name=name, note=note, claims="\n".join(parts), seen=json.dumps(seen),
                                 ids=json.dumps([c["id"] for c in chosen])))

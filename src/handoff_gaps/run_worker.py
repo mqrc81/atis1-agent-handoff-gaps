@@ -1,7 +1,7 @@
-"""Run the work sessions and collect the reports (PROTOCOL.md, section 4, steps 1-4).
+"""Run the work sessions and collect the reports (docs/PROTOCOL.md, section 4, steps 1-4).
 
-    python3 run_worker.py pilot 1 2            # batch name, job numbers
-    python3 run_worker.py test 0 --models haiku
+    uv run python -m handoff_gaps.run_worker pilot 1 2            # batch name, job numbers
+    uv run python -m handoff_gaps.run_worker test 0 --models haiku
 """
 import argparse
 import json
@@ -13,9 +13,9 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from common import (CONTROL_LINE, FORMATS, JOBS, MODELS, REPORT, RUNS, SEED, TMP, WORK, call, check_version,
+from .common import (CONTROL_LINE, FORMATS, JOBS, MODELS, RAW, REPORT, SEED, TMP, WORK, call, check_version,
                     load_key, new_folder, write_json)
-from score import seen_claims
+from .score import seen_claims
 
 ATTEMPTS = 3  # one run and at most two repeats
 _print = threading.Lock()
@@ -60,9 +60,9 @@ def robust_call(model, prompt, path, before=None, **options):
             time.sleep(wait)
             continue
         discarded += 1
-        say(f"repeat {path.relative_to(RUNS)}: {why}")
+        say(f"repeat {path.relative_to(RAW)}: {why}")
         if discarded == ATTEMPTS:
-            raise RuntimeError(f"{path.relative_to(RUNS)} failed {ATTEMPTS} times: {why}")
+            raise RuntimeError(f"{path.relative_to(RAW)} failed {ATTEMPTS} times: {why}")
 
 
 def fill(folder, job):
@@ -73,7 +73,7 @@ def fill(folder, job):
 
 
 def run(batch, job, model):
-    out, key = RUNS / batch / job / model, load_key(job)
+    out, key = RAW / batch / job / model, load_key(job)
     if (out / "seen.json").exists():
         return
     cwd = new_folder()

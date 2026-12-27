@@ -1,6 +1,6 @@
 """Settings, prompts, model calls and log reading shared by all scripts.
 
-Everything here follows PROTOCOL.md. Change the protocol first, then this file.
+Everything here follows docs/PROTOCOL.md. Change the protocol first, then this file.
 """
 import json
 import os
@@ -11,10 +11,12 @@ import tempfile
 from dataclasses import dataclass, field
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
 JOBS = DATA / "jobs"
-RUNS = DATA / "runs"
+RUNS = DATA / "runs"  # cleaned logs, written by clean.py
+LOCAL = ROOT / "local"  # never committed
+RAW = LOCAL / "runs"  # raw logs, written by the runners
 TMP = Path("/private/tmp")
 SEED = 20261226
 EFFORT = "high"

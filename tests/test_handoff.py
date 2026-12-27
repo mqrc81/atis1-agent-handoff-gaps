@@ -1,15 +1,10 @@
-"""python3 -m unittest"""
+"""uv run python -m unittest discover tests"""
 import json
 import unittest
 from collections import Counter
 from pathlib import Path
 
-import analyse
-import common
-import make_jobs
-import run_worker
-import score
-import wording
+from handoff_gaps import analyse, clean, common, make_jobs, run_worker, score, wording
 
 PASSAGE = "The bridge was closed to lorries from March until the second week of November, because the deck had to dry."
 KEY = {"claims": [{"id": 1, "passage": PASSAGE}, {"id": 2, "passage": "Another passage that nobody ever displayed to anyone here."}]}
@@ -90,7 +85,7 @@ class Readings(unittest.TestCase):
 
 class Prompts(unittest.TestCase):
     def test_prompts_match_the_protocol(self):
-        protocol = (common.ROOT / "PROTOCOL.md").read_text()
+        protocol = (common.ROOT / "docs" / "PROTOCOL.md").read_text()
         quoted = "\n".join(l[2:] if l.startswith("> ") else l[1:] if l.startswith(">") else l for l in protocol.splitlines())
         for prompt in (common.WORK, common.READER, common.CONTROL_LINE.split("{")[0], *common.REPORT.values(), *common.LEAD.values()):
             self.assertIn(prompt, quoted)
@@ -117,6 +112,27 @@ class ListedClaims(unittest.TestCase):
         for text in ("Of its 40 claims, 24 match, 8 are contradicted and 8 could not be checked.", "- **Confirmed:** 23 claims",
                      "- 8 claims are contradicted", "Not supported (4 claims)", "2. We obtain copies"):
             self.assertEqual(wording.listed_claims(text), set(), text)
+
+
+class CleanLogs(unittest.TestCase):
+    def test_private_details_are_removed(self):
+        listing = f"drwxr-xr-x@  3 {clean.LOGIN}  wheel  96 Dec 27 00:26 .\n/private/tmp/ab12_xyz/sources /Users/someone/x"
+        text = clean.scrub(listing + " Regards, A. Person", ["A. Person"])
+        self.assertEqual(text, "drwxr-xr-x@  3 user  wheel  96 Dec 27 00:26 .\n/private/tmp/job/sources /home/user/x Regards, [name removed]")
+        self.assertEqual(clean.private(text, ["A. Person"]), "")
+        for left in ("a@example.org", "/Users/someone", "req_0123456789", "by A. Person"):
+            self.assertTrue(clean.private(left, ["A. Person"]), left)
+
+    def test_only_listed_fields_are_kept(self):
+        raw = "\n".join(map(json.dumps, (
+            {"type": "rate_limit_event", "rate_limit_info": {"status": "allowed"}},
+            {"type": "assistant", "session_id": "s", "message": {"role": "assistant", "id": "msg", "content": [
+                {"type": "thinking", "thinking": "", "signature": "x"}, {"type": "tool_use", "id": "toolu_1", "name": "Bash", "input": {}}]}},
+            {"type": "user", "message": {"role": "user", "content": [{"type": "tool_result", "tool_use_id": "toolu_1", "content": "ok"}]}})))
+        first, second = map(json.loads, clean.clean_log(raw, []).splitlines())
+        self.assertEqual(first, {"type": "assistant", "message": {"role": "assistant", "content": [
+            {"type": "tool_use", "id": "tool-1", "name": "Bash", "input": {}}]}})
+        self.assertEqual(second["message"]["content"], [{"type": "tool_result", "tool_use_id": "tool-1", "content": "ok"}])
 
 
 class Jobs(unittest.TestCase):

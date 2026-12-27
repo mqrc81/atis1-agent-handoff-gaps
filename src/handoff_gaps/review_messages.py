@@ -1,7 +1,7 @@
-"""Compare the readers with a person (PROTOCOL.md, section 5, check by hand).
+"""Compare the readers with a person (docs/PROTOCOL.md, section 5, check by hand).
 
-    python3 review_messages.py make full               # writes data/review/messages-full.html
-    python3 review_messages.py compare full "<code>"   # the code shown at the bottom of that page
+    uv run python -m handoff_gaps.review_messages make full               # writes local/review/messages-full.html
+    uv run python -m handoff_gaps.review_messages compare full            # uses data/labels/messages-full.txt
 """
 import html
 import json
@@ -9,7 +9,7 @@ import random
 import sys
 from collections import Counter
 
-from common import DATA, MODELS, RUNS, SEED, load_key
+from .common import DATA, LOCAL, MODELS, RUNS, SEED, load_key
 
 MESSAGES = 30
 SAMPLE = {"gap": 3, "error": 2, "match": 1}  # claims per message
@@ -80,13 +80,15 @@ def make(batch):
         parts.append(f'<section id="s{i}"><h2>Message {i} of {MESSAGES}</h2><div class="message">{html.escape(path.read_text())}</div>{rows}'
                      '<p>How many claims were not or could not be checked, according to the message? '
                      '<input inputmode="numeric"> (leave empty if it gives no number)</p></section>')
-    out = DATA / "review" / f"messages-{batch}.html"
+    out = LOCAL / "review" / f"messages-{batch}.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(PAGE.format(sections="\n".join(parts), batch=batch))
     print(out)
 
 
-def compare(batch, code):
+def compare(batch):
+    """Compare the readers with the code shown at the bottom of the page, saved in data/labels."""
+    code = (DATA / "labels" / f"messages-{batch}.txt").read_text()
     chosen, given = sample(batch), code.strip().split(".")
     if len(given) != len(chosen):
         raise SystemExit(f"the code has {len(given)} messages, expected {len(chosen)}")

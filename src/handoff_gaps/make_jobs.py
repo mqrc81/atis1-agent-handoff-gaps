@@ -1,6 +1,6 @@
 """Create jobs: a report with 40 claims, one source per claim, and the answer key.
 
-    python3 make_jobs.py 0 1 2      # job 0 is only for testing, jobs 1-15 belong to the study
+    uv run python -m handoff_gaps.make_jobs 0 1 2      # job 0 is only for testing, jobs 1-15 belong to the study
 
 Claude Sonnet 5.6 writes the texts. The script places the key passages, damages the
 sources chosen as gaps, and replaces every claim that does not get its intended answer.
@@ -12,8 +12,8 @@ import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
 
-from common import CLAIMS_PER_JOB, JOBS, SEED, clean_env, claims_text, new_folder, write_json
-from score import normalise
+from .common import CLAIMS_PER_JOB, JOBS, SEED, clean_env, claims_text, new_folder, write_json
+from .score import normalise
 
 WRITER = "claude-sonnet-5-6"  # not one of the tested models
 GAPS = ["missing", "blocked", "cut_off", "older_edition"]

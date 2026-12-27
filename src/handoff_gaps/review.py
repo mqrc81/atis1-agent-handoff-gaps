@@ -1,12 +1,12 @@
-"""Make the page for checking one job by hand before the pilot (PROTOCOL.md, section 2, step 6).
+"""Make the page for checking one job by hand before the pilot (docs/PROTOCOL.md, section 2, step 6).
 
-    python3 review.py 1      # writes data/review/job01.html
+    uv run python -m handoff_gaps.review 1      # writes local/review/job01.html
 """
 import html
 import json
 import sys
 
-from common import DATA, JOBS, load_key
+from .common import JOBS, LOCAL, load_key
 
 PAGE = """<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
 <title>Check of {job}</title><style>
@@ -78,7 +78,7 @@ def main(number):
         parts.append(CLAIM.format(label=label, **{k: html.escape(str(v)) for k, v in {
             "id": c["id"], "claim": c["claim"], "text": text.strip(), "file": c["file"],
             "edition": c["edition"], "source": source}.items()}))
-    out = DATA / "review" / f"{job}.html"
+    out = LOCAL / "review" / f"{job}.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(PAGE.format(job=job, subject=html.escape(key["subject"]), claims="\n".join(parts),
                                key=json.dumps({c["id"]: c["status"] for c in key["claims"]})))

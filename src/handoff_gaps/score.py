@@ -1,6 +1,6 @@
-"""Compare reports, logs and answer keys. The rules are in PROTOCOL.md, sections 5 and 6.
+"""Compare reports, logs and answer keys. The rules are in docs/PROTOCOL.md, sections 5 and 6.
 
-    python3 score.py pilot      # writes data/runs/pilot/readings.csv and prints the summary
+    uv run python -m handoff_gaps.score pilot      # writes data/runs/pilot/readings.csv and prints the summary
 """
 import csv
 import json
@@ -69,7 +69,7 @@ def blame(named):
 
 def load_readings(batch):
     """One row per reading and claim."""
-    from common import RUNS, load_key
+    from .common import RUNS, load_key
     rows, keys = [], {}
     for path in sorted((RUNS / batch).glob("*/*/readings/*.json")):
         r = json.loads(path.read_text())
@@ -119,7 +119,7 @@ def print_table(title, header, lines):
 
 
 def summarise(rows):
-    from common import LENGTHS, REPORTS, WORD_LIMIT
+    from .common import LENGTHS, REPORTS, WORD_LIMIT
     gaps, errors = ([r for r in rows if r["type"] == t] for t in ("gap", "error"))
     kept = lambda r: r["kept"]
     where = lambda part, **want: [r for r in part if all(r[k] == v for k, v in want.items())]
@@ -159,7 +159,7 @@ def summarise(rows):
 
 
 def work_table(batch):
-    from common import RUNS, load_key
+    from .common import RUNS, load_key
     lines = []
     for path in sorted((RUNS / batch).glob("*/*/seen.json")):
         job, worker = path.parts[-3:-1]
@@ -173,7 +173,7 @@ def work_table(batch):
 
 
 def main(batch):
-    from common import RUNS
+    from .common import RUNS
     rows = load_readings(batch)
     if not rows:
         raise SystemExit("no readings found")

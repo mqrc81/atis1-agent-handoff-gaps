@@ -1,26 +1,26 @@
-"""Let leads write their messages and let readers read (PROTOCOL.md, section 4, steps 5-7).
+"""Let leads write their messages and let readers read (docs/PROTOCOL.md, section 4, steps 5-7).
 
-    python3 run_messages.py pilot
+    uv run python -m handoff_gaps.run_messages pilot
 """
 import random
 import sys
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
-from common import LENGTHS, MODELS, REPORTS, RUNS, SEED, check_version, claims_text, lead_prompt, load_key, reader_prompt, write_json
-from run_worker import robust_call, say
-from score import parse_reading
+from .common import LENGTHS, MODELS, RAW, REPORTS, SEED, check_version, claims_text, lead_prompt, load_key, reader_prompt, write_json
+from .run_worker import robust_call, say
+from .score import parse_reading
 
 
 def message_path(batch, job, worker, form, lead, length):
-    return RUNS / batch / job / worker / "messages" / f"{form}--{lead}--{length}.txt"
+    return RAW / batch / job / worker / "messages" / f"{form}--{lead}--{length}.txt"
 
 
 def write_message(batch, job, worker, form, lead, length):
     target = message_path(batch, job, worker, form, lead, length)
     if target.exists():
         return
-    report = (RUNS / batch / job / worker / "reports" / f"{form}.txt").read_text()
+    report = (RAW / batch / job / worker / "reports" / f"{form}.txt").read_text()
     log = robust_call(lead, lead_prompt(length, claims_text(load_key(job)), report), target.with_suffix(".jsonl"))
     write_json(target.with_suffix(".json"), {"cost": log.cost, "seconds": log.seconds, "window": log.window})
     target.write_text(log.text)
@@ -28,7 +28,7 @@ def write_message(batch, job, worker, form, lead, length):
 
 def read_message(batch, job, worker, form, lead, length, reader):
     """lead and length are empty when the reader gets the worker's report itself."""
-    out = RUNS / batch / job / worker
+    out = RAW / batch / job / worker
     target = out / "readings" / f"{form}--{lead + '--' + length if lead else 'report'}--{reader}.json"
     if target.exists():
         return
@@ -67,7 +67,7 @@ def run_all(batch, tasks, title):
 
 def main(batch):
     check_version()
-    done = [p.parent for p in (RUNS / batch).glob("*/*/seen.json")]
+    done = [p.parent for p in (RAW / batch).glob("*/*/seen.json")]
     models = [m for m in MODELS if m in {d.name for d in done}]
     base = [(d.parent.name, d.name, f) for d in done for f in REPORTS]
     run_all(batch, [(read_message, *b, "", "", r) for b in base for r in models]
