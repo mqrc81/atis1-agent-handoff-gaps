@@ -222,7 +222,7 @@ The runs use an existing Claude subscription. The second pilot used $7 at API pr
 | 5. Pilot | Results for 2 jobs, then stop | Done |
 | 6. Full run | Raw logs, `RESULTS.md` | Done |
 | 7. Labelling by hand | `review_messages.py`, 30 final messages | Done, 97% agreement with each reader |
-| 8. Analysis and write-up | Report, presentation, published logs | Open |
+| 8. Analysis and write-up | Report, presentation, published logs | Report and presentation done, logs open |
 
 Before logs are published, a script removes user names, home folder paths and account details.
 

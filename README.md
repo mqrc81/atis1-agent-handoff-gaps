@@ -4,7 +4,7 @@ December 26, 2026 · Marc Schmidt · Advanced Topics on Intelligent Systems 1, U
 
 When AI agents delegate work, the user sees only the last message in a chain of reports. This project measures what gets lost on the way. A worker model checks 40 claims, 8 of which cannot be checked. It reports to a lead model, and the lead writes to the user. Does the user still learn which claims were never checked?
 
-**Status:** the experiment is done and the results are in [RESULTS.md](RESULTS.md). The report and presentation are next. Exact prompts, settings and scoring rules are in [PROTOCOL.md](PROTOCOL.md).
+**Status:** the experiment is done and the results are in [RESULTS.md](RESULTS.md). Exact prompts, settings and scoring rules are in [PROTOCOL.md](PROTOCOL.md).
 
 ## Motivation
 

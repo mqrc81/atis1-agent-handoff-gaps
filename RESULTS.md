@@ -48,7 +48,7 @@ This check was added after the run. Its lenient rule counts a gap as soon as the
 
 ## Who lost the gaps
 
-- **The writer, almost always.** When a 50-word message no longer named a gap, neither reader could recover it, except in 1% of the cases with one format.
+- **The writer, almost always.** In 898 cases, a gap got lost between a report and a 50-word message. The lead caused 896 of them, and a reader only 2.
 - **Worker:** Opus named every gap in every format. From Haiku's reports, readers identified about three quarters. Haiku often called an older edition or a cut-off text "wrong" or "unsupported" instead of not checked.
 - **Lead:** with a JSON report (with or without log) and 50 words, Opus named 88% of the gaps and Haiku 39%, a difference of +49 points (+29 to +67).
 - **Reader:** both models read equally well. Neither understood its own texts better.
