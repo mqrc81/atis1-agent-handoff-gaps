@@ -15,4 +15,4 @@ requires = ["uv_build>=0.14.0,<0.15"]
 build-backend = "uv_build"
 
 [tool.uv.build-backend]
-module-name = "handoff_gaps"
+module-name = "agent_handoff_gaps"

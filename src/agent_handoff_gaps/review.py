@@ -1,6 +1,6 @@
 """Make the page for checking one job by hand before the pilot (docs/PROTOCOL.md, section 2, step 6).
 
-    uv run python -m handoff_gaps.review 1      # writes local/review/job01.html
+    uv run python -m agent_handoff_gaps.review 1      # writes local/review/job01.html
 """
 import html
 import json

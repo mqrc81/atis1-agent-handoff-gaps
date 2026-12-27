@@ -1,6 +1,6 @@
 """Create jobs: a report with 40 claims, one source per claim, and the answer key.
 
-    uv run python -m handoff_gaps.make_jobs 0 1 2      # job 0 is only for testing, jobs 1-15 belong to the study
+    uv run python -m agent_handoff_gaps.make_jobs 0 1 2      # job 0 is only for testing, jobs 1-15 belong to the study
 
 Claude Sonnet 5.6 writes the texts. The script places the key passages, damages the
 sources chosen as gaps, and replaces every claim that does not get its intended answer.

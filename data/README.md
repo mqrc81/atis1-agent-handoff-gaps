@@ -23,10 +23,10 @@ Each run has one folder per job and worker model:
 The scripts need [uv](https://docs.astral.sh/uv/) and no other packages. Run them from the root of the repository:
 
 ```bash
-uv run python -m handoff_gaps.analyse full                   # the three main comparisons
-uv run python -m handoff_gaps.score full                     # all tables, also for pilot2
-uv run python -m handoff_gaps.wording full                   # the lenient rule
-uv run python -m handoff_gaps.review_messages compare full   # agreement with the labels
+uv run python -m agent_handoff_gaps.analyse full                   # the three main comparisons
+uv run python -m agent_handoff_gaps.score full                     # all tables, also for pilot2
+uv run python -m agent_handoff_gaps.wording full                   # the lenient rule
+uv run python -m agent_handoff_gaps.review_messages compare full   # agreement with the labels
 uv run python -m unittest discover tests
 ```
 
@@ -37,13 +37,13 @@ uv run python -m unittest discover tests
 This needs macOS, Claude Code 2.1.357 and a Claude account. The main run used about $47 at API prices.
 
 ```bash
-uv run python -m handoff_gaps.run_worker myrun 3 4 5   # work sessions and reports for jobs 3 to 5
-uv run python -m handoff_gaps.run_messages myrun       # messages and readings
-uv run python -m handoff_gaps.clean myrun              # from local/runs (raw, ignored by git) to data/runs
-uv run python -m handoff_gaps.score myrun
+uv run python -m agent_handoff_gaps.run_worker myrun 3 4 5   # work sessions and reports for jobs 3 to 5
+uv run python -m agent_handoff_gaps.run_messages myrun       # messages and readings
+uv run python -m agent_handoff_gaps.clean myrun              # from local/runs (raw, ignored by git) to data/runs
+uv run python -m agent_handoff_gaps.score myrun
 ```
 
-New jobs are written with `uv run python -m handoff_gaps.make_jobs 16`.
+New jobs are written with `uv run python -m agent_handoff_gaps.make_jobs 16`.
 
 ## What was removed from the logs
 

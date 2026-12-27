@@ -1,7 +1,7 @@
 """Compare the readers with a person (docs/PROTOCOL.md, section 5, check by hand).
 
-    uv run python -m handoff_gaps.review_messages make full               # writes local/review/messages-full.html
-    uv run python -m handoff_gaps.review_messages compare full            # uses data/labels/messages-full.txt
+    uv run python -m agent_handoff_gaps.review_messages make full               # writes local/review/messages-full.html
+    uv run python -m agent_handoff_gaps.review_messages compare full            # uses data/labels/messages-full.txt
 """
 import html
 import json

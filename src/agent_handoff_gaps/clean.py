@@ -1,6 +1,6 @@
 """Copy raw logs from local/runs to data/runs without private details.
 
-    uv run python -m handoff_gaps.clean full
+    uv run python -m agent_handoff_gaps.clean full
 
 Only the fields listed in `clean_event` are kept. That drops session and request IDs, timestamps, the plan's
 usage limits and encrypted reasoning. In the remaining text, the login name, the home folder, temporary folders

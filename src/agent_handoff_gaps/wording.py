@@ -1,6 +1,6 @@
 """Does it matter how "not supported" is counted? Written after the full run (docs/PROTOCOL.md, section 12).
 
-    uv run python -m handoff_gaps.wording full
+    uv run python -m agent_handoff_gaps.wording full
 
 The planned rule counts a gap as named only if the reader answers `not_checked`. The lenient rule counts it
 as soon as the message singles the claim out in any way, for example as "wrong" or "not supported".

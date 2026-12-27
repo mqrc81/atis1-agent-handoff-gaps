@@ -1,7 +1,7 @@
 """Run the work sessions and collect the reports (docs/PROTOCOL.md, section 4, steps 1-4).
 
-    uv run python -m handoff_gaps.run_worker pilot 1 2            # batch name, job numbers
-    uv run python -m handoff_gaps.run_worker test 0 --models haiku
+    uv run python -m agent_handoff_gaps.run_worker pilot 1 2            # batch name, job numbers
+    uv run python -m agent_handoff_gaps.run_worker test 0 --models haiku
 """
 import argparse
 import json

@@ -1,6 +1,6 @@
 # Raw logs with account details, and other work files
 local/
-# Written by handoff_gaps.score
+# Written by agent_handoff_gaps.score
 data/runs/*/readings.csv
 
 .venv/

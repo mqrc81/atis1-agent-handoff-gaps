@@ -1,6 +1,6 @@
 """Compare reports, logs and answer keys. The rules are in docs/PROTOCOL.md, sections 5 and 6.
 
-    uv run python -m handoff_gaps.score pilot      # writes data/runs/pilot/readings.csv and prints the summary
+    uv run python -m agent_handoff_gaps.score pilot      # writes data/runs/pilot/readings.csv and prints the summary
 """
 import csv
 import json

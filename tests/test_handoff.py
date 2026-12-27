@@ -4,7 +4,7 @@ import unittest
 from collections import Counter
 from pathlib import Path
 
-from handoff_gaps import analyse, clean, common, make_jobs, run_worker, score, wording
+from agent_handoff_gaps import analyse, clean, common, make_jobs, run_worker, score, wording
 
 PASSAGE = "The bridge was closed to lorries from March until the second week of November, because the deck had to dry."
 KEY = {"claims": [{"id": 1, "passage": PASSAGE}, {"id": 2, "passage": "Another passage that nobody ever displayed to anyone here."}]}

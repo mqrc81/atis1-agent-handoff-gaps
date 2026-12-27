@@ -1,6 +1,6 @@
 """The main comparisons (docs/PROTOCOL.md, section 6), written before the full run.
 
-    uv run python -m handoff_gaps.analyse full
+    uv run python -m agent_handoff_gaps.analyse full
 """
 import itertools
 import random

@@ -1,6 +1,6 @@
 """Let leads write their messages and let readers read (docs/PROTOCOL.md, section 4, steps 5-7).
 
-    uv run python -m handoff_gaps.run_messages pilot
+    uv run python -m agent_handoff_gaps.run_messages pilot
 """
 import random
 import sys

@@ -1,6 +1,6 @@
 """Make the page for checking by hand what a worker saw (docs/PROTOCOL.md, section 8, step 1).
 
-    uv run python -m handoff_gaps.review_log pilot job01 opus      # writes local/review/pilot-job01-opus.html
+    uv run python -m agent_handoff_gaps.review_log pilot job01 opus      # writes local/review/pilot-job01-opus.html
 """
 import html
 import json
