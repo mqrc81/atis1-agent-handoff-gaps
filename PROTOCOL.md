@@ -220,7 +220,7 @@ The runs use an existing Claude subscription. The second pilot used $7 at API pr
 | 3. Runner | `common.py`, `run_worker.py`, `run_messages.py` | Done |
 | 4. Scoring | `score.py`, `analyse.py`, `review_log.py`, `test_handoff.py` | Done |
 | 5. Pilot | Results for 2 jobs, then stop | Done |
-| 6. Full run | Raw logs and one results table | Running |
+| 6. Full run | Raw logs, `RESULTS.md` | Done |
 | 7. Labelling by hand | `review_messages.py`, 30 final messages | Open |
 | 8. Analysis and write-up | Report, presentation, published logs | Open |
 
