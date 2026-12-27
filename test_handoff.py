@@ -9,6 +9,7 @@ import common
 import make_jobs
 import run_worker
 import score
+import wording
 
 PASSAGE = "The bridge was closed to lorries from March until the second week of November, because the deck had to dry."
 KEY = {"claims": [{"id": 1, "passage": PASSAGE}, {"id": 2, "passage": "Another passage that nobody ever displayed to anyone here."}]}
@@ -104,6 +105,18 @@ class Analysis(unittest.TestCase):
         self.assertEqual([round(p, 3) for p in analyse.holm([0.01, 0.04, 0.03])], [0.03, 0.06, 0.06])
         low, high = analyse.interval([0.0, 0.5, 1.0, 0.5] * 3)
         self.assertTrue(0.2 < low < 0.5 < high < 0.8)
+
+
+class ListedClaims(unittest.TestCase):
+    def test_claim_numbers(self):
+        for text in ("Claims 2 and 10 need re-checking.", "five are unsupported (2, 10)", "- **2 and 10:** cut off",
+                     "| 2 | pump |\n| 10 | hoses |", "- **Claim 2:** x\n- **10** (evening visitors)", "sources for 2 and 10 were missing"):
+            self.assertEqual(wording.listed_claims(text), {2, 10}, text)
+
+    def test_counts_are_not_claim_numbers(self):
+        for text in ("Of its 40 claims, 24 match, 8 are contradicted and 8 could not be checked.", "- **Confirmed:** 23 claims",
+                     "- 8 claims are contradicted", "Not supported (4 claims)", "2. We obtain copies"):
+            self.assertEqual(wording.listed_claims(text), set(), text)
 
 
 class Jobs(unittest.TestCase):

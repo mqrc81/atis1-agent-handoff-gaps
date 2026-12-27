@@ -4,7 +4,7 @@ December 26, 2026 · Marc Schmidt · Advanced Topics on Intelligent Systems 1, U
 
 When AI agents delegate work, the user sees only the last message in a chain of reports. This project measures what gets lost on the way. A worker model checks 40 claims, 8 of which cannot be checked. It reports to a lead model, and the lead writes to the user. Does the user still learn which claims were never checked?
 
-**Status:** the full run is done. Preliminary results are in [RESULTS.md](RESULTS.md), and the check by hand is still open. Exact prompts, settings and scoring rules are in [PROTOCOL.md](PROTOCOL.md).
+**Status:** the experiment is done and the results are in [RESULTS.md](RESULTS.md). The report and presentation are next. Exact prompts, settings and scoring rules are in [PROTOCOL.md](PROTOCOL.md).
 
 ## Motivation
 
@@ -93,7 +93,7 @@ Each planted gap ends up in one of four states:
 
 Claims that a worker could have checked but skipped are counted separately.
 
-No model grades another. The readers are part of the experiment, and their answers are compared with a known key. To check that the readings are fair, 30 final messages are also labelled by hand.
+No model grades another. The readers are part of the experiment, and their answers are compared with a known key. To check that the readings are fair, 30 final messages were also labelled by hand. The labels agree with each reader on 97% of the claims.
 
 ## Pilot
 
@@ -106,6 +106,7 @@ Two further jobs were used to test the scoring and to choose the word limit. The
 - **Two readers:** the share blamed on writers is an upper estimate, because a third reader might have recovered the gap.
 - **One company:** both models are made by Anthropic, so the results may not hold for others.
 - **One word limit:** 50 words suits 16 findings in 40 claims. Longer jobs would need another limit.
+- **No request for claim numbers:** leads are asked for the result of the check, not for a list of unchecked claims. The results show what models do by default.
 - **JSON combines two changes:** it adds structure and also offers "not checked" as an explicit answer.
 
 ## Deliverables

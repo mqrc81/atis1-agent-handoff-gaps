@@ -221,7 +221,7 @@ The runs use an existing Claude subscription. The second pilot used $7 at API pr
 | 4. Scoring | `score.py`, `analyse.py`, `review_log.py`, `test_handoff.py` | Done |
 | 5. Pilot | Results for 2 jobs, then stop | Done |
 | 6. Full run | Raw logs, `RESULTS.md` | Done |
-| 7. Labelling by hand | `review_messages.py`, 30 final messages | Open |
+| 7. Labelling by hand | `review_messages.py`, 30 final messages | Done, 97% agreement with each reader |
 | 8. Analysis and write-up | Report, presentation, published logs | Open |
 
 Before logs are published, a script removes user names, home folder paths and account details.
@@ -288,3 +288,7 @@ Some leads added a note after the message, which broke the limit and named the g
 - **New jobs only.** The main results use the 13 jobs that were not in the pilot.
 - **Sample for the check by hand.** Marc judges 6 claims per message instead of all 40, which would have been 1,200 decisions.
 - **Tests and precision.** The exact test is now named, and the precision table takes into account that messages name all gaps or none.
+
+### Addition after the full run, 2026-12-27
+
+- **Lenient rule.** The check by hand showed that messages often list claims as "not supported", which Marc read as not checked and the readers did not. `wording.py` therefore repeats the main comparisons with a rule that counts every gap the message singles out. This was not planned. The planned rule and the main results are unchanged.

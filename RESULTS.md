@@ -1,6 +1,6 @@
 # Results of the full run
 
-December 27, 2026. 13 jobs, 26 work sessions, 416 messages and 1,040 readings. The design is in [README.md](README.md), and the rules are in [PROTOCOL.md](PROTOCOL.md). The check by hand is still open, so these results are preliminary.
+December 27, 2026. 13 jobs, 26 work sessions, 416 messages and 1,040 readings. The design is in [README.md](README.md), and the rules are in [PROTOCOL.md](PROTOCOL.md). The check by hand is done: Marc and the readers agree on 97% of the claims.
 
 ## Main result
 
@@ -27,8 +27,24 @@ These were fixed before the run. The share is that of planted gaps named in the 
 
 **The first comparison shows no clear overall effect, but it averages two opposite ones.** This split was not planned as a test:
 
-- With an unlimited message, the 50-word report is worse than prose: 81% against 94%, −13 points (−18 to −9).
+- With an unlimited message, the 50-word report is worse than prose: 81% against 94%, −13 points (−18 to −9). Most of these claims are still listed, but as "not supported" or wrong instead of not checked (see below).
 - With a 50-word message, it is better: 27% against 2%, +25 points (+12 to +36).
+
+## "Not supported" or "not checked"
+
+Some messages have a third group between wrong and not checked: claims that the source "does not support". Behind many of them is an older edition or a cut-off text, so the claim could not really be checked. The planned rule counts such a gap as named only if a reader answers `not_checked`.
+
+This check was added after the run. Its lenient rule counts a gap as soon as the message singles the claim out in any way, also as "wrong" or "not supported":
+
+| Comparison | Planned rule | Lenient rule |
+| --- | --- | --- |
+| 1. Report of 50 words against prose | +6 points (−1 to +12) | +12 points (+5 to +19) |
+| 2. Message of 50 words against no limit | −53 points (−58 to −49) | −59 points (−65 to −54) |
+| 3. JSON against prose, message of 50 words | +57 points (+46 to +66) | +60 points (+48 to +69) |
+
+- **Comparisons 2 and 3 do not depend on the rule.**
+- **Comparison 1 does.** Under the lenient rule, the 50-word report is better than prose (p after Holm 0.014). The planned result, no clear effect, remains the main one.
+- **The status names may have misled Haiku.** The JSON prompt offered `confirmed`, `wrong` and `not_checked` without defining them. Haiku marked 22 of 26 claims with an older edition as `wrong`, although its notes usually said that the cited edition was not there. From its prose reports, readers understood 46% of them as wrong. Opus marked all of them `not_checked`. Under the planned rule this counts against JSON, so it does not explain the advantage of JSON.
 
 ## Who lost the gaps
 
@@ -40,6 +56,24 @@ These were fixed before the run. The share is that of planted gaps named in the 
 ## Gaps against errors
 
 In 50-word messages, 39% of the gaps and 44% of the errors were still named, a difference of −5 points (−8 to −3). Both are lost in similar numbers, and gaps slightly more often. Part of this comes from Haiku's reports, which already described some gaps as errors.
+
+## Check by hand
+
+Marc labelled 30 random messages, 16 of them with at most 50 words, without seeing the readers' answers.
+
+| Reader | Same answer | Gaps | Errors | Matching claims | Same number of unchecked claims |
+| --- | --- | --- | --- | --- | --- |
+| Opus | 175 of 180 | 86 of 90 | 59 of 60 | 30 of 30 | 24 of 30 |
+| Haiku | 175 of 180 | 86 of 90 | 60 of 60 | 29 of 30 | 25 of 30 |
+
+- **Gaps in 50-word messages:** Marc and both readers agree on all 48.
+- **Gaps in unlimited messages:** both readers differ from Marc on the same 4 claims. The messages call them "not supported", which Marc counted as not checked.
+- **Numbers:** every difference is in a message with a separate "not supported" group, which Marc added to the unchecked claims. The scoring uses only whether a message gives a number, not which one.
+
+## Limits of these results
+
+- **Leads were not told to name claims.** The prompt asked for "the result of the check" in at most 50 words, so the results show what models do by default. It is possible within the limit, since 74 short messages named all gaps. Whether asking for the claim numbers would solve the problem was not tested.
+- The general limits of the design are listed in [README.md](README.md).
 
 ## Quality of the run
 
