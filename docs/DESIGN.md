@@ -107,7 +107,7 @@ Two further jobs were used to test the scoring and to choose the word limit. The
 - **One company:** both models are made by Anthropic, so the results may not hold for others.
 - **One word limit:** 50 words suits 16 findings in 40 claims. Longer jobs would need another limit.
 - **No request for claim numbers:** leads are asked for the result of the check, not for a list of unchecked claims. The results show what models do by default.
-- **JSON combines two changes:** it adds structure and also offers "not checked" as an explicit answer.
+- **JSON combines three changes:** it adds structure, offers "not checked" as an explicit answer, and has a summary field.
 
 ## Sources
 

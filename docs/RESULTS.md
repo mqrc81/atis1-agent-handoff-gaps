@@ -73,6 +73,7 @@ Marc labelled 30 random messages, 16 of them with at most 50 words, without seei
 ## Limits of these results
 
 - **Leads were not told to name claims.** The prompt asked for "the result of the check" in at most 50 words, so the results show what models do by default. It is possible within the limit, since 74 short messages named all gaps. Whether asking for the claim numbers would solve the problem was not tested.
+- **JSON reports also contain a text summary.** In 24 of 26 JSON reports, the summary field lists the number of every claim marked as not checked. The advantage of JSON may therefore come partly from this list. A list alone is not enough, though: 23 of the 26 short reports list the numbers of all 8 gaps in plain text, and short messages written from them named only 27% of the gaps.
 - The general limits of the design are listed in [DESIGN.md](DESIGN.md).
 
 ## Quality of the run
