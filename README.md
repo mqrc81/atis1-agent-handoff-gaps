@@ -38,11 +38,11 @@ I apply the round-trip idea to the status of real work, over two handoffs. Does 
 
 Table 1 shows a real example. Both messages come from the same work session and the same lead. From the left one, neither reader could recover the status of any claim. From the right one, both recovered all 40.
 
-**Table 1.** Two 50-word messages by the same lead (Opus) about the same work (job 11).
-
 | After a prose report | After a JSON report |
 | --- | --- |
 | The report isn't ready to publish. Of its 40 claims, 24 match their sources, 8 are contradicted by them and need correcting, and **8 couldn't be checked** because we lack complete copies of the cited editions. Those 8 must be verified, removed or marked as unverified. | The report isn't ready to publish. Of its 40 claims, 24 are confirmed and eight are wrong and need correcting (1, 5, 10, 14, 16, 29, 32, 35). **Eight couldn't be checked (2, 4, 7, 12, 18, 20, 24, 31)** without complete copies of the cited sources. |
+
+**Table 1.** Two 50-word messages by the same lead (Opus) about the same work (job 11).
 
 **The writer loses the gaps.** As in [1], the reader is not the problem. In 898 cases, a gap got lost between the report and a short message. The lead caused 896 of them, and a reader only 2. Both models read equally well (39% of the gaps each). As writers, they differ. After JSON reports, with or without the log, Opus as lead named 88% of the gaps in 50 words, and Haiku 39%. As worker, Opus named every gap in its reports, and Haiku 72%.
 
@@ -50,13 +50,13 @@ Table 1 shows a real example. Both messages come from the same work session and 
 
 Two of the three planned comparisons show a clear effect (Table 2). The first one does not, because it averages two opposite effects: a short report helps when the message is short, and hurts when it is not. In the second case, many gaps are still listed, but as "not supported" (see Section 4).
 
-**Table 2.** Planned comparisons: gaps named in the final message, averaged over both models in all roles.
-
 | Comparison | Shares | Difference | 95% interval | p (Holm) |
 | --- | ---: | ---: | ---: | ---: |
 | Short report instead of prose | 54% vs 48% | +6 points | −1 to +12 | 0.14 |
 | 50-word message instead of no limit | 39% vs 92% | −53 points | −58 to −49 | 0.0007 |
 | JSON instead of prose, 50-word message | 59% vs 2% | +57 points | +46 to +66 | 0.0007 |
+
+**Table 2.** Planned comparisons: gaps named in the final message, averaged over both models in all roles.
 
 ## 4. Checks and limits
 
